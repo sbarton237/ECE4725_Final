@@ -19,7 +19,7 @@ sounds = {}
 channels = {}
 
 for i, p in enumerate(parts):
-	sounds[p] = pygame.mixer.Sound(dir + song + "_" + p + ".wav")
+	sounds[p] = pygame.mixer.Sound(dir + song + "/" + song + "_" + p + ".wav")
 	channels[p] = pygame.mixer.Channel(i)
 
 start = False
