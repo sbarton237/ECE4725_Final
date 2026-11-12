@@ -1,6 +1,6 @@
 import pygame
 import json
-import Rpi.GPIO as GPIO
+import RPi.GPIO as GPIO
 
 WHITE = (255, 255, 255)
 BLUE = (255, 255, 0)
@@ -21,7 +21,7 @@ lcd.fill((0, 0, 0))
 clock = pygame.time.Clock()
 font = pygame.font.Font(None, 30)
 
-with open('Roxanne\\lyrics.json') as f:
+with open('home/pi/Final/Roxanne/lyrics.json') as f:
     lyrics = json.load(f)
 
 def make_lines(lyrics, font, screen_width, y_pos):
@@ -36,7 +36,7 @@ def make_lines(lyrics, font, screen_width, y_pos):
 
         for w in line["words"]:
             inactive = font.render(w["text"], True, WHITE)
-            active = font.render(w["text", True, BLUE])
+            active = font.render(w["text"], True, BLUE)
 
             width = inactive.get_width()
             words_data.append({"start": w["start"], "end": w["end"], "inactive": inactive, "active": active, "width": width})
