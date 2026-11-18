@@ -1,0 +1,671 @@
+[
+  {
+    "line_start": 0,
+    "line_end": 8774,
+    "words": [
+      {"text":"Is","start":0,"end":698},
+      {"text":"this","start":698,"end":1721},
+      {"text":"the","start":1721,"end":2594},
+      {"text":"real","start":2594,"end":3617},
+      {"text":"life?","start":3617,"end":4639},
+      {"text":"Is","start":4639,"end":5338},
+      {"text":"this","start":5338,"end":6361},
+      {"text":"just","start":6361,"end":7383},
+      {"text":"fantasy?","start":7383,"end":8774}
+    ]
+  },
+  {
+    "line_start": 8774,
+    "line_end": 17116,
+    "words": [
+      {"text":"Caught","start":8774,"end":10053},
+      {"text":"in","start":10053,"end":10751},
+      {"text":"a","start":10751,"end":11228},
+      {"text":"landslide,","start":11228,"end":12725},
+      {"text":"no","start":12725,"end":13424},
+      {"text":"escape","start":13424,"end":14702},
+      {"text":"from","start":14702,"end":15725},
+      {"text":"reality","start":15725,"end":17116}
+    ]
+  },
+  {
+    "line_start": 17116,
+    "line_end": 26379,
+    "words": [
+      {"text":"Open","start":17116,"end":18138},
+      {"text":"your","start":18138,"end":19161},
+      {"text":"eyes,","start":19161,"end":20184},
+      {"text":"look","start":20184,"end":21206},
+      {"text":"up","start":21206,"end":21905},
+      {"text":"to","start":21905,"end":22603},
+      {"text":"the","start":22603,"end":23476},
+      {"text":"skies","start":23476,"end":24633},
+      {"text":"and","start":24633,"end":25506},
+      {"text":"see","start":25506,"end":26379}
+    ]
+  },
+  {
+    "line_start": 26379,
+    "line_end": 34168,
+    "words": [
+      {"text":"I'm","start":26379,"end":27077},
+      {"text":"just","start":27077,"end":28100},
+      {"text":"a","start":28100,"end":28577},
+      {"text":"poor","start":28577,"end":29599},
+      {"text":"boy,","start":29599,"end":30472},
+      {"text":"I","start":30472,"end":30949},
+      {"text":"need","start":30949,"end":31972},
+      {"text":"no","start":31972,"end":32671},
+      {"text":"sympathy","start":32671,"end":34168}
+    ]
+  },
+  {
+    "line_start": 34168,
+    "line_end": 40024,
+    "words": [
+      {"text":"Because","start":34168,"end":35559},
+      {"text":"I'm","start":35559,"end":36258},
+      {"text":"easy","start":36258,"end":37280},
+      {"text":"come,","start":37280,"end":38303},
+      {"text":"easy","start":38303,"end":39325},
+      {"text":"go","start":39325,"end":40024}
+    ]
+  },
+  {
+    "line_start": 40024,
+    "line_end": 44476,
+    "words": [
+      {"text":"Little","start":40024,"end":41302},
+      {"text":"high,","start":41302,"end":42325},
+      {"text":"little","start":42325,"end":43603},
+      {"text":"low","start":43603,"end":44476}
+    ]
+  },
+  {
+    "line_start": 44476,
+    "line_end": 55902,
+    "words": [
+      {"text":"Any","start":44476,"end":45349},
+      {"text":"way","start":45349,"end":46222},
+      {"text":"the","start":46222,"end":47095},
+      {"text":"wind","start":47095,"end":48117},
+      {"text":"blows","start":48117,"end":49274},
+      {"text":"doesn't","start":49274,"end":50552},
+      {"text":"really","start":50552,"end":51830},
+      {"text":"matter","start":51830,"end":53108},
+      {"text":"to","start":53108,"end":53807},
+      {"text":"me,","start":53807,"end":54505},
+      {"text":"to","start":54505,"end":55204},
+      {"text":"me","start":55204,"end":55902}
+    ]
+  },
+  {
+    "line_start": 55902,
+    "line_end": 60575,
+    "words": [
+      {"text":"Mama,","start":55902,"end":56925},
+      {"text":"just","start":56925,"end":57947},
+      {"text":"killed","start":57947,"end":59225},
+      {"text":"a","start":59225,"end":59703},
+      {"text":"man","start":59703,"end":60575}
+    ]
+  },
+  {
+    "line_start": 60575,
+    "line_end": 72222,
+    "words": [
+      {"text":"Put","start":60575,"end":61448},
+      {"text":"a","start":61448,"end":61926},
+      {"text":"gun","start":61926,"end":62799},
+      {"text":"against","start":62799,"end":64190},
+      {"text":"his","start":64190,"end":65063},
+      {"text":"head,","start":65063,"end":66085},
+      {"text":"pulled","start":66085,"end":67364},
+      {"text":"my","start":67364,"end":68062},
+      {"text":"trigger,","start":68062,"end":69453},
+      {"text":"now","start":69453,"end":70326},
+      {"text":"he's","start":70326,"end":71199},
+      {"text":"dead","start":71199,"end":72222}
+    ]
+  },
+  {
+    "line_start": 72222,
+    "line_end": 77319,
+    "words": [
+      {"text":"Mama,","start":72222,"end":73245},
+      {"text":"life","start":73245,"end":74267},
+      {"text":"had","start":74267,"end":75140},
+      {"text":"just","start":75140,"end":76163},
+      {"text":"begun","start":76163,"end":77319}
+    ]
+  },
+  {
+    "line_start": 77319,
+    "line_end": 85706,
+    "words": [
+      {"text":"But","start":77319,"end":78192},
+      {"text":"now","start":78192,"end":79065},
+      {"text":"I've","start":79065,"end":79938},
+      {"text":"gone","start":79938,"end":80961},
+      {"text":"and","start":80961,"end":81834},
+      {"text":"thrown","start":81834,"end":83112},
+      {"text":"it","start":83112,"end":83810},
+      {"text":"all","start":83810,"end":84683},
+      {"text":"away","start":84683,"end":85706}
+    ]
+  },
+  {
+    "line_start": 85706,
+    "line_end": 93247,
+    "words": [
+      {"text":"Mama,","start":85706,"end":86728},
+      {"text":"ooh,","start":86728,"end":87601},
+      {"text":"didn't","start":87601,"end":88758},
+      {"text":"mean","start":88758,"end":89780},
+      {"text":"to","start":89780,"end":90479},
+      {"text":"make","start":90479,"end":91501},
+      {"text":"you","start":91501,"end":92374},
+      {"text":"cry","start":92374,"end":93247}
+    ]
+  },
+  {
+    "line_start": 93247,
+    "line_end": 101239,
+    "words": [
+      {"text":"If","start":93247,"end":93946},
+      {"text":"I'm","start":93946,"end":94644},
+      {"text":"not","start":94644,"end":95517},
+      {"text":"back","start":95517,"end":96540},
+      {"text":"again","start":96540,"end":97696},
+      {"text":"this","start":97696,"end":98719},
+      {"text":"time","start":98719,"end":99741},
+      {"text":"tomorrow","start":99741,"end":101239}
+    ]
+  },
+  {
+    "line_start": 101239,
+    "line_end": 110406,
+    "words": [
+      {"text":"Carry","start":101239,"end":102395},
+      {"text":"on,","start":102395,"end":103093},
+      {"text":"carry","start":103093,"end":104250},
+      {"text":"on","start":104250,"end":104948},
+      {"text":"as","start":104948,"end":105647},
+      {"text":"if","start":105647,"end":106345},
+      {"text":"nothing","start":106345,"end":107736},
+      {"text":"really","start":107736,"end":109014},
+      {"text":"matters","start":109014,"end":110406}
+    ]
+  },
+  {
+    "line_start": 110406,
+    "line_end": 115918,
+    "words": [
+      {"text":"Too","start":110406,"end":111279},
+      {"text":"late,","start":111279,"end":112301},
+      {"text":"my","start":112301,"end":113000},
+      {"text":"time","start":113000,"end":114022},
+      {"text":"has","start":114022,"end":114895},
+      {"text":"come","start":114895,"end":115918}
+    ]
+  },
+  {
+    "line_start": 115918,
+    "line_end": 126546,
+    "words": [
+      {"text":"Sends","start":115918,"end":117074},
+      {"text":"shivers","start":117074,"end":118465},
+      {"text":"down","start":118465,"end":119488},
+      {"text":"my","start":119488,"end":120187},
+      {"text":"spine,","start":120187,"end":121343},
+      {"text":"body's","start":121343,"end":122499},
+      {"text":"aching","start":122499,"end":123777},
+      {"text":"all","start":123777,"end":124650},
+      {"text":"the","start":124650,"end":125523},
+      {"text":"time","start":125523,"end":126546}
+    ]
+  },
+  {
+    "line_start": 126546,
+    "line_end": 132577,
+    "words": [
+      {"text":"Goodbye,","start":126546,"end":127937},
+      {"text":"everybody,","start":127937,"end":129434},
+      {"text":"I've","start":129434,"end":130307},
+      {"text":"got","start":130307,"end":131180},
+      {"text":"to","start":131180,"end":131879},
+      {"text":"go","start":131879,"end":132577}
+    ]
+  },
+  {
+    "line_start": 132577,
+    "line_end": 141838,
+    "words": [
+      {"text":"Gotta","start":132577,"end":133733},
+      {"text":"leave","start":133733,"end":134889},
+      {"text":"you","start":134889,"end":135762},
+      {"text":"all","start":135762,"end":136635},
+      {"text":"behind","start":136635,"end":137914},
+      {"text":"and","start":137914,"end":138787},
+      {"text":"face","start":138787,"end":139809},
+      {"text":"the","start":139809,"end":140682},
+      {"text":"truth","start":140682,"end":141838}
+    ]
+  },
+  {
+    "line_start": 141838,
+    "line_end": 148532,
+    "words": [
+      {"text":"Mama,","start":141838,"end":142861},
+      {"text":"ooh","start":142861,"end":143734},
+      {"text":"(any","start":143734,"end":144607},
+      {"text":"way","start":144607,"end":145480},
+      {"text":"the","start":145480,"end":146353},
+      {"text":"wind","start":146353,"end":147376},
+      {"text":"blows)","start":147376,"end":148532}
+    ]
+  },
+  {
+    "line_start": 148532,
+    "line_end": 152061,
+    "words": [
+      {"text":"I","start":148532,"end":149009},
+      {"text":"don't","start":149009,"end":150032},
+      {"text":"wanna","start":150032,"end":151188},
+      {"text":"die","start":151188,"end":152061}
+    ]
+  },
+  {
+    "line_start": 152061,
+    "line_end": 160529,
+    "words": [
+      {"text":"I","start":152061,"end":152538},
+      {"text":"sometimes","start":152538,"end":154035},
+      {"text":"wish","start":154035,"end":155058},
+      {"text":"I'd","start":155058,"end":155756},
+      {"text":"never","start":155756,"end":156912},
+      {"text":"been","start":156912,"end":157935},
+      {"text":"born","start":157935,"end":158958},
+      {"text":"at","start":158958,"end":159656},
+      {"text":"all","start":159656,"end":160529}
+    ]
+  },
+  {
+    "line_start": 160529,
+    "line_end": 167180,
+    "words": [
+      {"text":"I","start":160529,"end":161006},
+      {"text":"see","start":161006,"end":161879},
+      {"text":"a","start":161879,"end":162356},
+      {"text":"little","start":162356,"end":163634},
+      {"text":"silhouetto","start":163634,"end":165132},
+      {"text":"of","start":165132,"end":165830},
+      {"text":"a","start":165830,"end":166307},
+      {"text":"man","start":166307,"end":167180}
+    ]
+  },
+  {
+    "line_start": 167180,
+    "line_end": 175139,
+    "words": [
+      {"text":"Scaramouche,","start":167180,"end":168677},
+      {"text":"Scaramouche,","start":168677,"end":170175},
+      {"text":"will","start":170175,"end":171197},
+      {"text":"you","start":171197,"end":172070},
+      {"text":"do","start":172070,"end":172769},
+      {"text":"the","start":172769,"end":173642},
+      {"text":"Fandango?","start":173642,"end":175139}
+    ]
+  },
+  {
+    "line_start": 175139,
+    "line_end": 183247,
+    "words": [
+      {"text":"Thunderbolt","start":175139,"end":176636},
+      {"text":"and","start":176636,"end":177509},
+      {"text":"lightning,","start":177509,"end":179006},
+      {"text":"very,","start":179006,"end":180029},
+      {"text":"very","start":180029,"end":181052},
+      {"text":"frightening","start":181052,"end":182549},
+      {"text":"me","start":182549,"end":183247}
+    ]
+  },
+  {
+    "line_start": 183247,
+    "line_end": 192979,
+    "words": [
+      {"text":"(Galileo)","start":183247,"end":184639},
+      {"text":"Galileo,","start":184639,"end":186030},
+      {"text":"(Galileo)","start":186030,"end":187421},
+      {"text":"Galileo,","start":187421,"end":188812},
+      {"text":"Galileo","start":188812,"end":190204},
+      {"text":"Figaro,","start":190204,"end":191482},
+      {"text":"magnifico","start":191482,"end":192979}
+    ]
+  },
+  {
+    "line_start": 192979,
+    "line_end": 201079,
+    "words": [
+      {"text":"But","start":192979,"end":193852},
+      {"text":"I'm","start":193852,"end":194550},
+      {"text":"just","start":194550,"end":195573},
+      {"text":"a","start":195573,"end":196050},
+      {"text":"poor","start":196050,"end":197073},
+      {"text":"boy,","start":197073,"end":197946},
+      {"text":"nobody","start":197946,"end":199224},
+      {"text":"loves","start":199224,"end":200380},
+      {"text":"me","start":200380,"end":201079}
+    ]
+  },
+  {
+    "line_start": 201079,
+    "line_end": 209147,
+    "words": [
+      {"text":"He's","start":201079,"end":201952},
+      {"text":"just","start":201952,"end":202974},
+      {"text":"a","start":202974,"end":203451},
+      {"text":"poor","start":203451,"end":204474},
+      {"text":"boy","start":204474,"end":205347},
+      {"text":"from","start":205347,"end":206370},
+      {"text":"a","start":206370,"end":206847},
+      {"text":"poor","start":206847,"end":207869},
+      {"text":"family","start":207869,"end":209147}
+    ]
+  },
+  {
+    "line_start": 209147,
+    "line_end": 216615,
+    "words": [
+      {"text":"Spare","start":209147,"end":210304},
+      {"text":"him","start":210304,"end":211177},
+      {"text":"his","start":211177,"end":212050},
+      {"text":"life","start":212050,"end":213072},
+      {"text":"from","start":213072,"end":214095},
+      {"text":"this","start":214095,"end":215118},
+      {"text":"monstrosity","start":215118,"end":216615}
+    ]
+  },
+  {
+    "line_start": 216615,
+    "line_end": 224547,
+    "words": [
+      {"text":"Easy","start":216615,"end":217637},
+      {"text":"come,","start":217637,"end":218660},
+      {"text":"easy","start":218660,"end":219683},
+      {"text":"go,","start":219683,"end":220381},
+      {"text":"will","start":220381,"end":221404},
+      {"text":"you","start":221404,"end":222277},
+      {"text":"let","start":222277,"end":223150},
+      {"text":"me","start":223150,"end":223848},
+      {"text":"go?","start":223848,"end":224547}
+    ]
+  },
+  {
+    "line_start": 224547,
+    "line_end": 226044,
+    "words": [
+      {"text":"Bismillah","start":224547,"end":226044}
+    ]
+  },
+  {
+    "line_start": 226044,
+    "line_end": 234226,
+    "words": [
+      {"text":"No,","start":226044,"end":226743},
+      {"text":"we","start":226743,"end":227441},
+      {"text":"will","start":227441,"end":228464},
+      {"text":"not","start":228464,"end":229337},
+      {"text":"let","start":229337,"end":230210},
+      {"text":"you","start":230210,"end":231083},
+      {"text":"go","start":231083,"end":231781},
+      {"text":"(let","start":231781,"end":232654},
+      {"text":"him","start":232654,"end":233527},
+      {"text":"go)","start":233527,"end":234226}
+    ]
+  },
+  {
+    "line_start": 234226,
+    "line_end": 235723,
+    "words": [
+      {"text":"Bismillah","start":234226,"end":235723}
+    ]
+  },
+  {
+    "line_start": 235723,
+    "line_end": 243206,
+    "words": [
+      {"text":"We","start":235723,"end":236421},
+      {"text":"will","start":236421,"end":237444},
+      {"text":"not","start":237444,"end":238317},
+      {"text":"let","start":238317,"end":239190},
+      {"text":"you","start":239190,"end":240063},
+      {"text":"go","start":240063,"end":240761},
+      {"text":"(let","start":240761,"end":241634},
+      {"text":"him","start":241634,"end":242507},
+      {"text":"go)","start":242507,"end":243206}
+    ]
+  },
+  {
+    "line_start": 243206,
+    "line_end": 244703,
+    "words": [
+      {"text":"Bismillah","start":243206,"end":244703}
+    ]
+  },
+  {
+    "line_start": 244703,
+    "line_end": 252012,
+    "words": [
+      {"text":"We","start":244703,"end":245402},
+      {"text":"will","start":245402,"end":246424},
+      {"text":"not","start":246424,"end":247297},
+      {"text":"let","start":247297,"end":248170},
+      {"text":"you","start":248170,"end":249043},
+      {"text":"go","start":249043,"end":249742},
+      {"text":"(let","start":249742,"end":250615},
+      {"text":"me","start":250615,"end":251313},
+      {"text":"go)","start":251313,"end":252012}
+    ]
+  },
+  {
+    "line_start": 252012,
+    "line_end": 258622,
+    "words": [
+      {"text":"Will","start":252012,"end":253034},
+      {"text":"not","start":253034,"end":253907},
+      {"text":"let","start":253907,"end":254780},
+      {"text":"you","start":254780,"end":255653},
+      {"text":"go","start":255653,"end":256352},
+      {"text":"(let","start":256352,"end":257225},
+      {"text":"me","start":257225,"end":257923},
+      {"text":"go)","start":257923,"end":258622}
+    ]
+  },
+  {
+    "line_start": 258622,
+    "line_end": 269857,
+    "words": [
+      {"text":"Will","start":258622,"end":259644},
+      {"text":"not","start":259644,"end":260517},
+      {"text":"let","start":260517,"end":261390},
+      {"text":"you","start":261390,"end":262263},
+      {"text":"go","start":262263,"end":262962},
+      {"text":"(never,","start":262962,"end":264118},
+      {"text":"never,","start":264118,"end":265274},
+      {"text":"never,","start":265274,"end":266430},
+      {"text":"never","start":266430,"end":267587},
+      {"text":"let","start":267587,"end":268460},
+      {"text":"me","start":268460,"end":269158},
+      {"text":"go)","start":269158,"end":269857}
+    ]
+  },
+  {
+    "line_start": 269857,
+    "line_end": 274746,
+    "words": [
+      {"text":"No,","start":269857,"end":270555},
+      {"text":"no,","start":270555,"end":271253},
+      {"text":"no,","start":271253,"end":271952},
+      {"text":"no,","start":271952,"end":272650},
+      {"text":"no,","start":272650,"end":273349},
+      {"text":"no,","start":273349,"end":274047},
+      {"text":"no","start":274047,"end":274746}
+    ]
+  },
+  {
+    "line_start": 274746,
+    "line_end": 279503,
+    "words": [
+      {"text":"Oh,","start":274746,"end":275444},
+      {"text":"mamma","start":275444,"end":276601},
+      {"text":"mia,","start":276601,"end":277474},
+      {"text":"mamma","start":277474,"end":278630},
+      {"text":"mia","start":278630,"end":279503}
+    ]
+  },
+  {
+    "line_start": 279503,
+    "line_end": 283802,
+    "words": [
+      {"text":"Mamma","start":279503,"end":280659},
+      {"text":"mia,","start":280659,"end":281532},
+      {"text":"let","start":281532,"end":282405},
+      {"text":"me","start":282405,"end":283103},
+      {"text":"go","start":283103,"end":283802}
+    ]
+  },
+  {
+    "line_start": 283802,
+    "line_end": 294549,
+    "words": [
+      {"text":"Beelzebub","start":283802,"end":285299},
+      {"text":"has","start":285299,"end":286172},
+      {"text":"a","start":286172,"end":286649},
+      {"text":"devil","start":286649,"end":287805},
+      {"text":"put","start":287805,"end":288678},
+      {"text":"aside","start":288678,"end":289835},
+      {"text":"for","start":289835,"end":290708},
+      {"text":"me,","start":290708,"end":291406},
+      {"text":"for","start":291406,"end":292279},
+      {"text":"me,","start":292279,"end":292978},
+      {"text":"for","start":292978,"end":293850},
+      {"text":"me","start":293850,"end":294549}
+    ]
+  },
+  {
+    "line_start": 294549,
+    "line_end": 305043,
+    "words": [
+      {"text":"So","start":294549,"end":295247},
+      {"text":"you","start":295247,"end":296120},
+      {"text":"think","start":296120,"end":297277},
+      {"text":"you","start":297277,"end":298150},
+      {"text":"can","start":298150,"end":299023},
+      {"text":"stone","start":299023,"end":300179},
+      {"text":"me","start":300179,"end":300877},
+      {"text":"and","start":300877,"end":301750},
+      {"text":"spit","start":301750,"end":302773},
+      {"text":"in","start":302773,"end":303471},
+      {"text":"my","start":303471,"end":304170},
+      {"text":"eye?","start":304170,"end":305043}
+    ]
+  },
+  {
+    "line_start": 305043,
+    "line_end": 315537,
+    "words": [
+      {"text":"So","start":305043,"end":305741},
+      {"text":"you","start":305741,"end":306614},
+      {"text":"think","start":306614,"end":307771},
+      {"text":"you","start":307771,"end":308644},
+      {"text":"can","start":308644,"end":309517},
+      {"text":"love","start":309517,"end":310539},
+      {"text":"me","start":310539,"end":311238},
+      {"text":"and","start":311238,"end":312111},
+      {"text":"leave","start":312111,"end":313267},
+      {"text":"me","start":313267,"end":313965},
+      {"text":"to","start":313965,"end":314664},
+      {"text":"die?","start":314664,"end":315537}
+    ]
+  },
+  {
+    "line_start": 315537,
+    "line_end": 322421,
+    "words": [
+      {"text":"Oh,","start":315537,"end":316235},
+      {"text":"baby,","start":316235,"end":317258},
+      {"text":"can't","start":317258,"end":318281},
+      {"text":"do","start":318281,"end":318979},
+      {"text":"this","start":318979,"end":320002},
+      {"text":"to","start":320002,"end":320700},
+      {"text":"me,","start":320700,"end":321399},
+      {"text":"baby","start":321399,"end":322421}
+    ]
+  },
+  {
+    "line_start": 322421,
+    "line_end": 332733,
+    "words": [
+      {"text":"Just","start":322421,"end":323444},
+      {"text":"gotta","start":323444,"end":324600},
+      {"text":"get","start":324600,"end":325473},
+      {"text":"out,","start":325473,"end":326346},
+      {"text":"just","start":326346,"end":327369},
+      {"text":"gotta","start":327369,"end":328525},
+      {"text":"get","start":328525,"end":329398},
+      {"text":"right","start":329398,"end":330554},
+      {"text":"outta","start":330554,"end":331710},
+      {"text":"here","start":331710,"end":332733}
+    ]
+  },
+  {
+    "line_start": 332733,
+    "line_end": 333606,
+    "words": [
+      {"text":"Ooh","start":332733,"end":333606}
+    ]
+  },
+  {
+    "line_start": 333606,
+    "line_end": 337397,
+    "words": [
+      {"text":"Ooh,","start":333606,"end":334479},
+      {"text":"yeah,","start":334479,"end":335502},
+      {"text":"ooh,","start":335502,"end":336375},
+      {"text":"yeah","start":336375,"end":337397}
+    ]
+  },
+  {
+    "line_start": 337397,
+    "line_end": 344482,
+    "words": [
+      {"text":"Nothing","start":337397,"end":338788},
+      {"text":"really","start":338788,"end":340067},
+      {"text":"matters,","start":340067,"end":341458},
+      {"text":"anyone","start":341458,"end":342736},
+      {"text":"can","start":342736,"end":343609},
+      {"text":"see","start":343609,"end":344482}
+    ]
+  },
+  {
+    "line_start": 344482,
+    "line_end": 348542,
+    "words": [
+      {"text":"Nothing","start":344482,"end":345873},
+      {"text":"really","start":345873,"end":347151},
+      {"text":"matters","start":347151,"end":348542}
+    ]
+  },
+  {
+    "line_start": 348542,
+    "line_end": 354000,
+    "words": [
+      {"text":"Nothing","start":348542,"end":349934},
+      {"text":"really","start":349934,"end":351212},
+      {"text":"matters","start":351212,"end":352603},
+      {"text":"to","start":352603,"end":353302},
+      {"text":"me","start":353302,"end":354000}
+    ]
+  }
+]
