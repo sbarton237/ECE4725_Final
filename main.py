@@ -44,10 +44,13 @@ font = pygame.font.Font(None, 30)
 
 def on_up(channel):
     global start, song, karaoke, parts
+
+    print("song: " + songs.get(song))
     
     if not start: #currently in selection
         if song > 0:
             song -= 1
+        print("song: " + songs.get(song))
 
     else:
         if karaoke: #need to set to not karaoke
@@ -62,10 +65,13 @@ def on_up(channel):
 def on_down(channel):
 
     global start, song, karaoke, parts, pause
+    
+    print("song: " + songs.get(song))
 
     if not start:
         if song < 4:
             song += 1
+        print("song: " + songs.get(song))
 
     else:
         if karaoke:
@@ -87,6 +93,7 @@ def on_pause(channel):
         paused_time = 0
         start = True
         pause = False
+        print("starting song: " + songs.get(song))
 
     if pause: #if currently paused
         pygame.mixer.unpause()
@@ -99,6 +106,7 @@ def on_pause(channel):
         
 def on_quit(channel):
     global run
+    print("quit pressed")
     run = False
 
 GPIO.add_event_detect(UP_PIN, GPIO.FALLING, callback=on_up, bouncetime=300)
@@ -141,7 +149,7 @@ sounds = {}
 channels = {}
 
 for i, p in enumerate(parts):
-	sounds[p] = pygame.mixer.Sound(dir + song + "/" + song + "_" + p + ".wav")
+	sounds[p] = pygame.mixer.Sound(dir + songs.get(song) + "/" + songs.get(song) + "_" + p + ".wav")
 	channels[p] = pygame.mixer.Channel(i)
 
 try:
