@@ -55,10 +55,10 @@ def on_up(channel):
     else:
         if karaoke: #need to set to not karaoke
             parts.append("vocals")
-            channels["vocals"].play(sounds[p])
+            channels.get(song)["vocals"].play(sounds.get(song)[p])
             karaoke = False
         else: #need to set to karaoke
-            channels["vocals"].stop()
+            channels.get(song)["vocals"].stop()
             parts.remove("vocals")
             karaoke = True
 
@@ -77,7 +77,7 @@ def on_down(channel):
             karaoke = False
             parts.append("vocals")
         for p in parts:
-            channels[p].stop()
+            channels.get(song)[p].stop()
         pause = False
         start = False
         started_time = 0
@@ -88,7 +88,7 @@ def on_pause(channel):
     print("22")
     if not start: #we are starting the song
         for p in parts:
-            channels[p].play(sounds[p])
+            channels.get(song)[p].play(sounds.get(song)[p])
         started_time = pygame.time.get_ticks()
         paused_time = 0
         start = True
@@ -160,12 +160,43 @@ lines4 = make_lines(lyrics4, font, 320, 105)
 
 lines_dict = {0: lines0, 1: lines1, 2: lines2, 3: lines3, 4: lines4}
 
-sounds = {}
-channels = {}
+sounds0 = {}
+channels0 = {}
 
 for i, p in enumerate(parts):
-	sounds[p] = pygame.mixer.Sound(dir + songs.get(song) + "/" + songs.get(song) + "_" + p + ".wav")
-	channels[p] = pygame.mixer.Channel(i)
+	sounds0[p] = pygame.mixer.Sound(dir + songs.get(0) + "/Roxanne" + "_" + p + ".wav")
+	channels0[p] = pygame.mixer.Channel(i)
+
+sounds1 = {}
+channels1 = {}
+
+for i, p in enumerate(parts):
+	sounds1[p] = pygame.mixer.Sound(dir + songs.get(1) + "/Thunderstruck" + "_" + p + ".wav")
+	channels1[p] = pygame.mixer.Channel(i)
+
+sounds2 = {}
+channels2 = {}
+
+for i, p in enumerate(parts):
+	sounds2[p] = pygame.mixer.Sound(dir + songs.get(2) + "/Basket" + "_" + p + ".wav")
+	channels2[p] = pygame.mixer.Channel(i)
+
+sounds3 = {}
+channels3 = {}
+
+for i, p in enumerate(parts):
+	sounds3[p] = pygame.mixer.Sound(dir + songs.get(3) + "/Smells" + "_" + p + ".wav")
+	channels3[p] = pygame.mixer.Channel(i)
+
+sounds4 = {}
+channels4 = {}
+
+channels = {0: channels0, 1: channels1, 2: channels2, 3: channels3, 4: channels4}
+sounds = {0: sounds0, 1: sounds1, 2: sounds2, 3: sounds3, 4: sounds4}
+
+for i, p in enumerate(parts):
+	sounds4[p] = pygame.mixer.Sound(dir + songs.get(4) + "/Bohemian" + "_" + p + ".wav")
+	channels4[p] = pygame.mixer.Channel(i)
 
 try:
     while run:
@@ -190,7 +221,7 @@ try:
 
                     lcd.blit(surface, word["pos"])
 
-            if not pause and not any(c.get_busy() for c in channels.values()):
+            if not pause and not any(c.get_busy() for c in channels.get(song).values()):
                 start = False
                 pause = False
         else:
