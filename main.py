@@ -11,10 +11,10 @@ song = 0
 
 parts = ["vocals", "drums", "bass", "other"]
 
-UP_PIN = 27
-DOWN_PIN = 23
-PAUSE_PIN = 22
-QUIT_PIN = 17
+UP_PIN = 2
+DOWN_PIN = 3
+PAUSE_PIN = 18
+QUIT_PIN = 19
 
 WHITE = (255, 255, 255)
 BLUE = (255, 255, 0)
@@ -44,35 +44,34 @@ font = pygame.font.Font(None, 30)
 
 def on_up(channel):
     global start, song, karaoke, parts
-
-    print("song: " + songs.get(song))
+    print("27")
+    #print("song: " + songs.get(song))
     
     if not start: #currently in selection
         if song > 0:
             song -= 1
-        print("song: " + songs.get(song))
+        #print("song: " + songs.get(song))
 
     else:
         if karaoke: #need to set to not karaoke
             parts.append("vocals")
-            channel["vocals"].play(sounds[p])
+            channels["vocals"].play(sounds[p])
             karaoke = False
         else: #need to set to karaoke
-            channel["vocals"].stop()
+            channels["vocals"].stop()
             parts.remove("vocals")
             karaoke = True
 
 def on_down(channel):
 
-    global start, song, karaoke, parts, pause
-    
-    print("song: " + songs.get(song))
+    global start, song, karaoke, parts, pause, started_time, paused_time
+    print(23)
+    #print("song: " + songs.get(song))
 
     if not start:
         if song < 4:
             song += 1
-        print("song: " + songs.get(song))
-
+        #print("song: " + songs.get(song))
     else:
         if karaoke:
             karaoke = False
@@ -81,11 +80,12 @@ def on_down(channel):
             channels[p].stop()
         pause = False
         start = False
-
+        started_time = 0
+        paused_time = 0
 
 def on_pause(channel):
     global start, pause, started_time, paused_time
-
+    print("22")
     if not start: #we are starting the song
         for p in parts:
             channels[p].play(sounds[p])
@@ -106,6 +106,7 @@ def on_pause(channel):
         
 def on_quit(channel):
     global run
+    print("17")
     print("quit pressed")
     run = False
 
@@ -114,8 +115,16 @@ GPIO.add_event_detect(DOWN_PIN, GPIO.FALLING, callback=on_down, bouncetime=300)
 GPIO.add_event_detect(PAUSE_PIN, GPIO.FALLING, callback=on_pause, bouncetime=300)
 GPIO.add_event_detect(QUIT_PIN, GPIO.FALLING, callback=on_quit, bouncetime=300)
 
-with open(dir + songs.get(song) + "/lyrics.json") as f:
-    lyrics = json.load(f)
+with open(dir + songs.get(0) + "/lyrics.json") as f:
+    lyrics0 = json.load(f)
+with open(dir + songs.get(1) + "/lyrics.json") as f:
+    lyrics1 = json.load(f)
+with open(dir + songs.get(2) + "/lyrics.json") as f:
+    lyrics2 = json.load(f)
+with open(dir + songs.get(3) + "/lyrics.json") as f:
+    lyrics3 = json.load(f)
+with open(dir + songs.get(4) + "/lyrics.json") as f:
+    lyrics4 = json.load(f)
 
 def make_lines(lyrics, font, screen_width, y_pos):
     done_lines = []
@@ -143,7 +152,13 @@ def make_lines(lyrics, font, screen_width, y_pos):
 
     return done_lines
 
-lines = make_lines(lyrics, font, 320, 105)
+lines0 = make_lines(lyrics0, font, 320, 105)
+lines1 = make_lines(lyrics1, font, 320, 105)
+lines2 = make_lines(lyrics2, font, 320, 105)
+lines3 = make_lines(lyrics3, font, 320, 105)
+lines4 = make_lines(lyrics4, font, 320, 105)
+
+lines_dict = {0: lines0, 1: lines1, 2: lines2, 3: lines3, 4: lines4}
 
 sounds = {}
 channels = {}
@@ -158,17 +173,17 @@ try:
 
         if start:
             if not pause:
-                current_time = pygame.time.get_ticks() - started_time
-
+                started_time = pygame.time.get_ticks() - started_time
+            lines = lines_dict.get(song)
             active_line = None
             for line in lines:
-                if line["start"] <= current_time <= line["end"]:
+                if line["start"] <= started_time <= line["end"]:
                     active_line = line
                     break
 
             if active_line:
                 for word in active_line["words"]:
-                    if word["start"] <= current_time <= word["end"]:
+                    if word["start"] <= started_time <= word["end"]:
                         surface = word["active"]
                     else:
                         surface = word["inactive"]
@@ -178,7 +193,8 @@ try:
             if not pause and not any(c.get_busy() for c in channels.values()):
                 start = False
                 pause = False
-
+        else:
+            lcd.blit(font.render(songs.get(song), True, WHITE), (160, 120))
         pygame.display.flip()
         clock.tick(60)
 finally:
