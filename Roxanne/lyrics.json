@@ -1,646 +1,1734 @@
 [
   {
-    "line_start": 19000,
-    "line_end": 22700,
+    "line_start": 17000,
+    "line_end": 20700,
     "words": [
-      {"text":"Roxanne","start":19000,"end":22700}
+      {
+        "text": "Roxanne",
+        "start": 17000,
+        "end": 20700
+      }
     ]
   },
   {
-    "line_start": 23000,
-    "line_end": 27000,
+    "line_start": 21000,
+    "line_end": 25000,
     "words": [
-      {"text":"You","start":23000,"end":23400},
-      {"text":"don't","start":23400,"end":24067},
-      {"text":"have","start":24067,"end":24600},
-      {"text":"to","start":24600,"end":24867},
-      {"text":"put","start":24867,"end":25267},
-      {"text":"on","start":25267,"end":25533},
-      {"text":"the","start":25533,"end":25933},
-      {"text":"red","start":25933,"end":26333},
-      {"text":"light","start":26333,"end":27000}
+      {
+        "text": "You",
+        "start": 21000,
+        "end": 21400
+      },
+      {
+        "text": "don't",
+        "start": 21400,
+        "end": 22067
+      },
+      {
+        "text": "have",
+        "start": 22067,
+        "end": 22600
+      },
+      {
+        "text": "to",
+        "start": 22600,
+        "end": 22867
+      },
+      {
+        "text": "put",
+        "start": 22867,
+        "end": 23267
+      },
+      {
+        "text": "on",
+        "start": 23267,
+        "end": 23533
+      },
+      {
+        "text": "the",
+        "start": 23533,
+        "end": 23933
+      },
+      {
+        "text": "red",
+        "start": 23933,
+        "end": 24333
+      },
+      {
+        "text": "light",
+        "start": 24333,
+        "end": 25000
+      }
     ]
   },
   {
-    "line_start": 29000,
-    "line_end": 32000,
+    "line_start": 27000,
+    "line_end": 30000,
     "words": [
-      {"text":"Those","start":29000,"end":29938},
-      {"text":"days","start":29938,"end":30688},
-      {"text":"are","start":30688,"end":31250},
-      {"text":"over","start":31250,"end":32000}
+      {
+        "text": "Those",
+        "start": 27000,
+        "end": 27938
+      },
+      {
+        "text": "days",
+        "start": 27938,
+        "end": 28688
+      },
+      {
+        "text": "are",
+        "start": 28688,
+        "end": 29250
+      },
+      {
+        "text": "over",
+        "start": 29250,
+        "end": 30000
+      }
     ]
   },
   {
-    "line_start": 33000,
-    "line_end": 39000,
+    "line_start": 31000,
+    "line_end": 37000,
     "words": [
-      {"text":"You","start":33000,"end":33500},
-      {"text":"don't","start":33500,"end":34333},
-      {"text":"have","start":34333,"end":35000},
-      {"text":"to","start":35000,"end":35333},
-      {"text":"sell","start":35333,"end":36000},
-      {"text":"your","start":36000,"end":36667},
-      {"text":"body","start":36667,"end":37333},
-      {"text":"to","start":37333,"end":37667},
-      {"text":"the","start":37667,"end":38167},
-      {"text":"night","start":38167,"end":39000}
+      {
+        "text": "You",
+        "start": 31000,
+        "end": 31500
+      },
+      {
+        "text": "don't",
+        "start": 31500,
+        "end": 32333
+      },
+      {
+        "text": "have",
+        "start": 32333,
+        "end": 33000
+      },
+      {
+        "text": "to",
+        "start": 33000,
+        "end": 33333
+      },
+      {
+        "text": "sell",
+        "start": 33333,
+        "end": 34000
+      },
+      {
+        "text": "your",
+        "start": 34000,
+        "end": 34667
+      },
+      {
+        "text": "body",
+        "start": 34667,
+        "end": 35333
+      },
+      {
+        "text": "to",
+        "start": 35333,
+        "end": 35667
+      },
+      {
+        "text": "the",
+        "start": 35667,
+        "end": 36167
+      },
+      {
+        "text": "night",
+        "start": 36167,
+        "end": 37000
+      }
     ]
   },
   {
-    "line_start": 40000,
-    "line_end": 43000,
+    "line_start": 38000,
+    "line_end": 41000,
     "words": [
-      {"text":"Roxanne","start":40000,"end":43000}
+      {
+        "text": "Roxanne",
+        "start": 38000,
+        "end": 41000
+      }
     ]
   },
   {
-    "line_start": 44000,
-    "line_end": 48500,
+    "line_start": 42000,
+    "line_end": 46500,
     "words": [
-      {"text":"You","start":44000,"end":44397},
-      {"text":"don't","start":44397,"end":45059},
-      {"text":"have","start":45059,"end":45588},
-      {"text":"to","start":45588,"end":45853},
-      {"text":"wear","start":45853,"end":46382},
-      {"text":"that","start":46382,"end":46912},
-      {"text":"dress","start":46912,"end":47574},
-      {"text":"tonight","start":47574,"end":48500}
+      {
+        "text": "You",
+        "start": 42000,
+        "end": 42397
+      },
+      {
+        "text": "don't",
+        "start": 42397,
+        "end": 43059
+      },
+      {
+        "text": "have",
+        "start": 43059,
+        "end": 43588
+      },
+      {
+        "text": "to",
+        "start": 43588,
+        "end": 43853
+      },
+      {
+        "text": "wear",
+        "start": 43853,
+        "end": 44382
+      },
+      {
+        "text": "that",
+        "start": 44382,
+        "end": 44912
+      },
+      {
+        "text": "dress",
+        "start": 44912,
+        "end": 45574
+      },
+      {
+        "text": "tonight",
+        "start": 45574,
+        "end": 46500
+      }
     ]
   },
   {
-    "line_start": 49000,
-    "line_end": 52500,
+    "line_start": 47000,
+    "line_end": 50500,
     "words": [
-      {"text":"Walk","start":49000,"end":49636},
-      {"text":"the","start":49636,"end":50114},
-      {"text":"streets","start":50114,"end":51227},
-      {"text":"for","start":51227,"end":51705},
-      {"text":"money","start":51705,"end":52500}
+      {
+        "text": "Walk",
+        "start": 47000,
+        "end": 47636
+      },
+      {
+        "text": "the",
+        "start": 47636,
+        "end": 48114
+      },
+      {
+        "text": "streets",
+        "start": 48114,
+        "end": 49227
+      },
+      {
+        "text": "for",
+        "start": 49227,
+        "end": 49705
+      },
+      {
+        "text": "money",
+        "start": 49705,
+        "end": 50500
+      }
     ]
   },
   {
-    "line_start": 53000,
-    "line_end": 58500,
+    "line_start": 51000,
+    "line_end": 56500,
     "words": [
-      {"text":"You","start":53000,"end":53458},
-      {"text":"don't","start":53458,"end":54222},
-      {"text":"care","start":54222,"end":54833},
-      {"text":"if","start":54833,"end":55139},
-      {"text":"it's","start":55139,"end":55750},
-      {"text":"wrong","start":55750,"end":56514},
-      {"text":"or","start":56514,"end":56819},
-      {"text":"if","start":56819,"end":57125},
-      {"text":"it's","start":57125,"end":57736},
-      {"text":"right","start":57736,"end":58500}
+      {
+        "text": "You",
+        "start": 51000,
+        "end": 51458
+      },
+      {
+        "text": "don't",
+        "start": 51458,
+        "end": 52222
+      },
+      {
+        "text": "care",
+        "start": 52222,
+        "end": 52833
+      },
+      {
+        "text": "if",
+        "start": 52833,
+        "end": 53139
+      },
+      {
+        "text": "it's",
+        "start": 53139,
+        "end": 53750
+      },
+      {
+        "text": "wrong",
+        "start": 53750,
+        "end": 54514
+      },
+      {
+        "text": "or",
+        "start": 54514,
+        "end": 54819
+      },
+      {
+        "text": "if",
+        "start": 54819,
+        "end": 55125
+      },
+      {
+        "text": "it's",
+        "start": 55125,
+        "end": 55736
+      },
+      {
+        "text": "right",
+        "start": 55736,
+        "end": 56500
+      }
     ]
   },
   {
-    "line_start": 59000,
-    "line_end": 62000,
+    "line_start": 57000,
+    "line_end": 60000,
     "words": [
-      {"text":"Roxanne","start":59000,"end":62000}
+      {
+        "text": "Roxanne",
+        "start": 57000,
+        "end": 60000
+      }
     ]
   },
   {
-    "line_start": 63000,
-    "line_end": 67000,
+    "line_start": 61000,
+    "line_end": 65000,
     "words": [
-      {"text":"You","start":63000,"end":63400},
-      {"text":"don't","start":63400,"end":64067},
-      {"text":"have","start":64067,"end":64600},
-      {"text":"to","start":64600,"end":64867},
-      {"text":"put","start":64867,"end":65267},
-      {"text":"on","start":65267,"end":65533},
-      {"text":"the","start":65533,"end":65933},
-      {"text":"red","start":65933,"end":66333},
-      {"text":"light","start":66333,"end":67000}
+      {
+        "text": "You",
+        "start": 61000,
+        "end": 61400
+      },
+      {
+        "text": "don't",
+        "start": 61400,
+        "end": 62067
+      },
+      {
+        "text": "have",
+        "start": 62067,
+        "end": 62600
+      },
+      {
+        "text": "to",
+        "start": 62600,
+        "end": 62867
+      },
+      {
+        "text": "put",
+        "start": 62867,
+        "end": 63267
+      },
+      {
+        "text": "on",
+        "start": 63267,
+        "end": 63533
+      },
+      {
+        "text": "the",
+        "start": 63533,
+        "end": 63933
+      },
+      {
+        "text": "red",
+        "start": 63933,
+        "end": 64333
+      },
+      {
+        "text": "light",
+        "start": 64333,
+        "end": 65000
+      }
     ]
   },
   {
-    "line_start": 68000,
-    "line_end": 71000,
+    "line_start": 66000,
+    "line_end": 69000,
     "words": [
-      {"text":"Roxanne","start":68000,"end":71000}
+      {
+        "text": "Roxanne",
+        "start": 66000,
+        "end": 69000
+      }
     ]
   },
   {
-    "line_start": 72000,
-    "line_end": 76000,
+    "line_start": 70000,
+    "line_end": 74000,
     "words": [
-      {"text":"You","start":72000,"end":72400},
-      {"text":"don't","start":72400,"end":73067},
-      {"text":"have","start":73067,"end":73600},
-      {"text":"to","start":73600,"end":73867},
-      {"text":"put","start":73867,"end":74267},
-      {"text":"on","start":74267,"end":74533},
-      {"text":"the","start":74533,"end":74933},
-      {"text":"red","start":74933,"end":75333},
-      {"text":"light","start":75333,"end":76000}
+      {
+        "text": "You",
+        "start": 70000,
+        "end": 70400
+      },
+      {
+        "text": "don't",
+        "start": 70400,
+        "end": 71067
+      },
+      {
+        "text": "have",
+        "start": 71067,
+        "end": 71600
+      },
+      {
+        "text": "to",
+        "start": 71600,
+        "end": 71867
+      },
+      {
+        "text": "put",
+        "start": 71867,
+        "end": 72267
+      },
+      {
+        "text": "on",
+        "start": 72267,
+        "end": 72533
+      },
+      {
+        "text": "the",
+        "start": 72533,
+        "end": 72933
+      },
+      {
+        "text": "red",
+        "start": 72933,
+        "end": 73333
+      },
+      {
+        "text": "light",
+        "start": 73333,
+        "end": 74000
+      }
     ]
   },
   {
-    "line_start": 77000,
+    "line_start": 75000,
+    "line_end": 78000,
+    "words": [
+      {
+        "text": "Put",
+        "start": 75000,
+        "end": 75562
+      },
+      {
+        "text": "on",
+        "start": 75562,
+        "end": 75938
+      },
+      {
+        "text": "the",
+        "start": 75938,
+        "end": 76500
+      },
+      {
+        "text": "red",
+        "start": 76500,
+        "end": 77062
+      },
+      {
+        "text": "light",
+        "start": 77062,
+        "end": 78000
+      }
+    ]
+  },
+  {
+    "line_start": 78200,
     "line_end": 80000,
     "words": [
-      {"text":"Put","start":77000,"end":77562},
-      {"text":"on","start":77562,"end":77938},
-      {"text":"the","start":77938,"end":78500},
-      {"text":"red","start":78500,"end":79062},
-      {"text":"light","start":79062,"end":80000}
+      {
+        "text": "Roxanne",
+        "start": 78200,
+        "end": 80000
+      }
     ]
   },
   {
-    "line_start": 80200,
-    "line_end": 82000,
+    "line_start": 80000,
+    "line_end": 83000,
     "words": [
-      {"text":"Roxanne","start":80200,"end":82000}
+      {
+        "text": "Put",
+        "start": 80000,
+        "end": 80562
+      },
+      {
+        "text": "on",
+        "start": 80562,
+        "end": 80938
+      },
+      {
+        "text": "the",
+        "start": 80938,
+        "end": 81500
+      },
+      {
+        "text": "red",
+        "start": 81500,
+        "end": 82062
+      },
+      {
+        "text": "light",
+        "start": 82062,
+        "end": 83000
+      }
     ]
   },
   {
-    "line_start": 82000,
+    "line_start": 83200,
     "line_end": 85000,
     "words": [
-      {"text":"Put","start":82000,"end":82562},
-      {"text":"on","start":82562,"end":82938},
-      {"text":"the","start":82938,"end":83500},
-      {"text":"red","start":83500,"end":84062},
-      {"text":"light","start":84062,"end":85000}
+      {
+        "text": "Roxanne",
+        "start": 83200,
+        "end": 85000
+      }
     ]
   },
   {
-    "line_start": 85200,
-    "line_end": 87000,
+    "line_start": 85000,
+    "line_end": 88000,
     "words": [
-      {"text":"Roxanne","start":85200,"end":87000}
+      {
+        "text": "Put",
+        "start": 85000,
+        "end": 85562
+      },
+      {
+        "text": "on",
+        "start": 85562,
+        "end": 85938
+      },
+      {
+        "text": "the",
+        "start": 85938,
+        "end": 86500
+      },
+      {
+        "text": "red",
+        "start": 86500,
+        "end": 87062
+      },
+      {
+        "text": "light",
+        "start": 87062,
+        "end": 88000
+      }
     ]
   },
   {
-    "line_start": 87000,
+    "line_start": 88200,
     "line_end": 90000,
     "words": [
-      {"text":"Put","start":87000,"end":87562},
-      {"text":"on","start":87562,"end":87938},
-      {"text":"the","start":87938,"end":88500},
-      {"text":"red","start":88500,"end":89062},
-      {"text":"light","start":89062,"end":90000}
+      {
+        "text": "Roxanne",
+        "start": 88200,
+        "end": 90000
+      }
     ]
   },
   {
-    "line_start": 90200,
-    "line_end": 92000,
+    "line_start": 90000,
+    "line_end": 93000,
     "words": [
-      {"text":"Roxanne","start":90200,"end":92000}
+      {
+        "text": "Put",
+        "start": 90000,
+        "end": 90562
+      },
+      {
+        "text": "on",
+        "start": 90562,
+        "end": 90938
+      },
+      {
+        "text": "the",
+        "start": 90938,
+        "end": 91500
+      },
+      {
+        "text": "red",
+        "start": 91500,
+        "end": 92062
+      },
+      {
+        "text": "light",
+        "start": 92062,
+        "end": 93000
+      }
     ]
   },
   {
-    "line_start": 92000,
+    "line_start": 93200,
     "line_end": 95000,
     "words": [
-      {"text":"Put","start":92000,"end":92562},
-      {"text":"on","start":92562,"end":92938},
-      {"text":"the","start":92938,"end":93500},
-      {"text":"red","start":93500,"end":94062},
-      {"text":"light","start":94062,"end":95000}
+      {
+        "text": "Roxanne",
+        "start": 93200,
+        "end": 95000
+      }
     ]
   },
   {
-    "line_start": 95200,
-    "line_end": 97000,
+    "line_start": 95000,
+    "line_end": 98000,
     "words": [
-      {"text":"Roxanne","start":95200,"end":97000}
+      {
+        "text": "Put",
+        "start": 95000,
+        "end": 95562
+      },
+      {
+        "text": "on",
+        "start": 95562,
+        "end": 95938
+      },
+      {
+        "text": "the",
+        "start": 95938,
+        "end": 96500
+      },
+      {
+        "text": "red",
+        "start": 96500,
+        "end": 97062
+      },
+      {
+        "text": "light",
+        "start": 97062,
+        "end": 98000
+      }
     ]
   },
   {
-    "line_start": 97000,
-    "line_end": 100000,
+    "line_start": 99000,
+    "line_end": 101000,
     "words": [
-      {"text":"Put","start":97000,"end":97562},
-      {"text":"on","start":97562,"end":97938},
-      {"text":"the","start":97938,"end":98500},
-      {"text":"red","start":98500,"end":99062},
-      {"text":"light","start":99062,"end":100000}
+      {
+        "text": "Oh",
+        "start": 99000,
+        "end": 101000
+      }
     ]
   },
   {
-    "line_start": 101000,
-    "line_end": 103000,
+    "line_start": 102000,
+    "line_end": 105000,
     "words": [
-      {"text":"Oh","start":101000,"end":103000}
+      {
+        "text": "I",
+        "start": 102000,
+        "end": 102143
+      },
+      {
+        "text": "loved",
+        "start": 102143,
+        "end": 102857
+      },
+      {
+        "text": "you",
+        "start": 102857,
+        "end": 103286
+      },
+      {
+        "text": "since",
+        "start": 103286,
+        "end": 104000
+      },
+      {
+        "text": "I",
+        "start": 104000,
+        "end": 104143
+      },
+      {
+        "text": "knew",
+        "start": 104143,
+        "end": 104714
+      },
+      {
+        "text": "ya",
+        "start": 104714,
+        "end": 105000
+      }
     ]
   },
   {
-    "line_start": 104000,
-    "line_end": 107000,
+    "line_start": 105200,
+    "line_end": 108000,
     "words": [
-      {"text":"I","start":104000,"end":104143},
-      {"text":"loved","start":104143,"end":104857},
-      {"text":"you","start":104857,"end":105286},
-      {"text":"since","start":105286,"end":106000},
-      {"text":"I","start":106000,"end":106143},
-      {"text":"knew","start":106143,"end":106714},
-      {"text":"ya","start":106714,"end":107000}
+      {
+        "text": "I",
+        "start": 105200,
+        "end": 105333
+      },
+      {
+        "text": "wouldn't",
+        "start": 105333,
+        "end": 106400
+      },
+      {
+        "text": "talk",
+        "start": 106400,
+        "end": 106933
+      },
+      {
+        "text": "down",
+        "start": 106933,
+        "end": 107467
+      },
+      {
+        "text": "to",
+        "start": 107467,
+        "end": 107733
+      },
+      {
+        "text": "ya",
+        "start": 107733,
+        "end": 108000
+      }
     ]
   },
   {
-    "line_start": 107200,
-    "line_end": 110000,
+    "line_start": 108200,
+    "line_end": 112000,
     "words": [
-      {"text":"I","start":107200,"end":107333},
-      {"text":"wouldn't","start":107333,"end":108400},
-      {"text":"talk","start":108400,"end":108933},
-      {"text":"down","start":108933,"end":109467},
-      {"text":"to","start":109467,"end":109733},
-      {"text":"ya","start":109733,"end":110000}
+      {
+        "text": "I",
+        "start": 108200,
+        "end": 108346
+      },
+      {
+        "text": "have",
+        "start": 108346,
+        "end": 108931
+      },
+      {
+        "text": "to",
+        "start": 108931,
+        "end": 109223
+      },
+      {
+        "text": "tell",
+        "start": 109223,
+        "end": 109808
+      },
+      {
+        "text": "you",
+        "start": 109808,
+        "end": 110246
+      },
+      {
+        "text": "just",
+        "start": 110246,
+        "end": 110831
+      },
+      {
+        "text": "how",
+        "start": 110831,
+        "end": 111269
+      },
+      {
+        "text": "I",
+        "start": 111269,
+        "end": 111415
+      },
+      {
+        "text": "feel",
+        "start": 111415,
+        "end": 112000
+      }
     ]
   },
   {
-    "line_start": 110200,
-    "line_end": 114000,
+    "line_start": 112200,
+    "line_end": 116000,
     "words": [
-      {"text":"I","start":110200,"end":110346},
-      {"text":"have","start":110346,"end":110931},
-      {"text":"to","start":110931,"end":111223},
-      {"text":"tell","start":111223,"end":111808},
-      {"text":"you","start":111808,"end":112246},
-      {"text":"just","start":112246,"end":112831},
-      {"text":"how","start":112831,"end":113269},
-      {"text":"I","start":113269,"end":113415},
-      {"text":"feel","start":113415,"end":114000}
+      {
+        "text": "I",
+        "start": 112200,
+        "end": 112336
+      },
+      {
+        "text": "won't",
+        "start": 112336,
+        "end": 113014
+      },
+      {
+        "text": "share",
+        "start": 113014,
+        "end": 113693
+      },
+      {
+        "text": "you",
+        "start": 113693,
+        "end": 114100
+      },
+      {
+        "text": "with",
+        "start": 114100,
+        "end": 114643
+      },
+      {
+        "text": "another",
+        "start": 114643,
+        "end": 115593
+      },
+      {
+        "text": "boy",
+        "start": 115593,
+        "end": 116000
+      }
     ]
   },
   {
-    "line_start": 114200,
-    "line_end": 118000,
+    "line_start": 116200,
+    "line_end": 119000,
     "words": [
-      {"text":"I","start":114200,"end":114336},
-      {"text":"won't","start":114336,"end":115014},
-      {"text":"share","start":115014,"end":115693},
-      {"text":"you","start":115693,"end":116100},
-      {"text":"with","start":116100,"end":116643},
-      {"text":"another","start":116643,"end":117593},
-      {"text":"boy","start":117593,"end":118000}
+      {
+        "text": "I",
+        "start": 116200,
+        "end": 116347
+      },
+      {
+        "text": "know",
+        "start": 116347,
+        "end": 116937
+      },
+      {
+        "text": "my",
+        "start": 116937,
+        "end": 117232
+      },
+      {
+        "text": "mind",
+        "start": 117232,
+        "end": 117821
+      },
+      {
+        "text": "is",
+        "start": 117821,
+        "end": 118116
+      },
+      {
+        "text": "made",
+        "start": 118116,
+        "end": 118705
+      },
+      {
+        "text": "up",
+        "start": 118705,
+        "end": 119000
+      }
     ]
   },
   {
-    "line_start": 118200,
-    "line_end": 121000,
+    "line_start": 119200,
+    "line_end": 122000,
     "words": [
-      {"text":"I","start":118200,"end":118347},
-      {"text":"know","start":118347,"end":118937},
-      {"text":"my","start":118937,"end":119232},
-      {"text":"mind","start":119232,"end":119821},
-      {"text":"is","start":119821,"end":120116},
-      {"text":"made","start":120116,"end":120705},
-      {"text":"up","start":120705,"end":121000}
+      {
+        "text": "So",
+        "start": 119200,
+        "end": 119495
+      },
+      {
+        "text": "put",
+        "start": 119495,
+        "end": 119937
+      },
+      {
+        "text": "away",
+        "start": 119937,
+        "end": 120526
+      },
+      {
+        "text": "your",
+        "start": 120526,
+        "end": 121116
+      },
+      {
+        "text": "make-up",
+        "start": 121116,
+        "end": 122000
+      }
     ]
   },
   {
-    "line_start": 121200,
-    "line_end": 124000,
+    "line_start": 122200,
+    "line_end": 127000,
     "words": [
-      {"text":"So","start":121200,"end":121495},
-      {"text":"put","start":121495,"end":121937},
-      {"text":"away","start":121937,"end":122526},
-      {"text":"your","start":122526,"end":123116},
-      {"text":"make-up","start":123116,"end":124000}
+      {
+        "text": "Told",
+        "start": 122200,
+        "end": 122680
+      },
+      {
+        "text": "you",
+        "start": 122680,
+        "end": 123040
+      },
+      {
+        "text": "once,",
+        "start": 123040,
+        "end": 123520
+      },
+      {
+        "text": "I",
+        "start": 123520,
+        "end": 123640
+      },
+      {
+        "text": "won't",
+        "start": 123640,
+        "end": 124240
+      },
+      {
+        "text": "tell",
+        "start": 124240,
+        "end": 124720
+      },
+      {
+        "text": "you",
+        "start": 124720,
+        "end": 125080
+      },
+      {
+        "text": "again",
+        "start": 125080,
+        "end": 125680
+      },
+      {
+        "text": "it's",
+        "start": 125680,
+        "end": 126160
+      },
+      {
+        "text": "a",
+        "start": 126160,
+        "end": 126280
+      },
+      {
+        "text": "bad",
+        "start": 126280,
+        "end": 126640
+      },
+      {
+        "text": "way",
+        "start": 126640,
+        "end": 127000
+      }
     ]
   },
   {
-    "line_start": 124200,
-    "line_end": 129000,
+    "line_start": 127000,
+    "line_end": 129500,
     "words": [
-      {"text":"Told","start":124200,"end":124680},
-      {"text":"you","start":124680,"end":125040},
-      {"text":"once,","start":125040,"end":125520},
-      {"text":"I","start":125520,"end":125640},
-      {"text":"won't","start":125640,"end":126240},
-      {"text":"tell","start":126240,"end":126720},
-      {"text":"you","start":126720,"end":127080},
-      {"text":"again","start":127080,"end":127680},
-      {"text":"it's","start":127680,"end":128160},
-      {"text":"a","start":128160,"end":128280},
-      {"text":"bad","start":128280,"end":128640},
-      {"text":"way","start":128640,"end":129000}
+      {
+        "text": "Roxanne",
+        "start": 127000,
+        "end": 129500
+      }
     ]
   },
   {
-    "line_start": 129000,
-    "line_end": 131500,
+    "line_start": 130000,
+    "line_end": 134000,
     "words": [
-      {"text":"Roxanne","start":129000,"end":131500}
+      {
+        "text": "You",
+        "start": 130000,
+        "end": 130400
+      },
+      {
+        "text": "don't",
+        "start": 130400,
+        "end": 131067
+      },
+      {
+        "text": "have",
+        "start": 131067,
+        "end": 131600
+      },
+      {
+        "text": "to",
+        "start": 131600,
+        "end": 131867
+      },
+      {
+        "text": "put",
+        "start": 131867,
+        "end": 132267
+      },
+      {
+        "text": "on",
+        "start": 132267,
+        "end": 132533
+      },
+      {
+        "text": "the",
+        "start": 132533,
+        "end": 132933
+      },
+      {
+        "text": "red",
+        "start": 132933,
+        "end": 133333
+      },
+      {
+        "text": "light",
+        "start": 133333,
+        "end": 134000
+      }
     ]
   },
   {
-    "line_start": 132000,
-    "line_end": 136000,
+    "line_start": 134200,
+    "line_end": 136500,
     "words": [
-      {"text":"You","start":132000,"end":132400},
-      {"text":"don't","start":132400,"end":133067},
-      {"text":"have","start":133067,"end":133600},
-      {"text":"to","start":133600,"end":133867},
-      {"text":"put","start":133867,"end":134267},
-      {"text":"on","start":134267,"end":134533},
-      {"text":"the","start":134533,"end":134933},
-      {"text":"red","start":134933,"end":135333},
-      {"text":"light","start":135333,"end":136000}
+      {
+        "text": "Roxanne",
+        "start": 134200,
+        "end": 136500
+      }
     ]
   },
   {
-    "line_start": 136200,
-    "line_end": 138500,
+    "line_start": 137000,
+    "line_end": 141000,
     "words": [
-      {"text":"Roxanne","start":136200,"end":138500}
+      {
+        "text": "You",
+        "start": 137000,
+        "end": 137400
+      },
+      {
+        "text": "don't",
+        "start": 137400,
+        "end": 138067
+      },
+      {
+        "text": "have",
+        "start": 138067,
+        "end": 138600
+      },
+      {
+        "text": "to",
+        "start": 138600,
+        "end": 138867
+      },
+      {
+        "text": "put",
+        "start": 138867,
+        "end": 139267
+      },
+      {
+        "text": "on",
+        "start": 139267,
+        "end": 139533
+      },
+      {
+        "text": "the",
+        "start": 139533,
+        "end": 139933
+      },
+      {
+        "text": "red",
+        "start": 139933,
+        "end": 140333
+      },
+      {
+        "text": "light",
+        "start": 140333,
+        "end": 141000
+      }
     ]
   },
   {
-    "line_start": 139000,
+    "line_start": 141000,
+    "line_end": 144500,
+    "words": [
+      {
+        "text": "You",
+        "start": 141000,
+        "end": 141350
+      },
+      {
+        "text": "don't",
+        "start": 141350,
+        "end": 141933
+      },
+      {
+        "text": "have",
+        "start": 141933,
+        "end": 142400
+      },
+      {
+        "text": "to",
+        "start": 142400,
+        "end": 142633
+      },
+      {
+        "text": "put",
+        "start": 142633,
+        "end": 142983
+      },
+      {
+        "text": "on",
+        "start": 142983,
+        "end": 143217
+      },
+      {
+        "text": "the",
+        "start": 143217,
+        "end": 143567
+      },
+      {
+        "text": "red",
+        "start": 143567,
+        "end": 143917
+      },
+      {
+        "text": "light",
+        "start": 143917,
+        "end": 144500
+      }
+    ]
+  },
+  {
+    "line_start": 141400,
     "line_end": 143000,
     "words": [
-      {"text":"You","start":139000,"end":139400},
-      {"text":"don't","start":139400,"end":140067},
-      {"text":"have","start":140067,"end":140600},
-      {"text":"to","start":140600,"end":140867},
-      {"text":"put","start":140867,"end":141267},
-      {"text":"on","start":141267,"end":141533},
-      {"text":"the","start":141533,"end":141933},
-      {"text":"red","start":141933,"end":142333},
-      {"text":"light","start":142333,"end":143000}
+      {
+        "text": "Roxanne",
+        "start": 141400,
+        "end": 143000
+      }
     ]
   },
   {
-    "line_start": 143000,
-    "line_end": 146500,
+    "line_start": 144500,
+    "line_end": 147500,
     "words": [
-      {"text":"You","start":143000,"end":143350},
-      {"text":"don't","start":143350,"end":143933},
-      {"text":"have","start":143933,"end":144400},
-      {"text":"to","start":144400,"end":144633},
-      {"text":"put","start":144633,"end":144983},
-      {"text":"on","start":144983,"end":145217},
-      {"text":"the","start":145217,"end":145567},
-      {"text":"red","start":145567,"end":145917},
-      {"text":"light","start":145917,"end":146500}
+      {
+        "text": "Put",
+        "start": 144500,
+        "end": 145062
+      },
+      {
+        "text": "on",
+        "start": 145062,
+        "end": 145438
+      },
+      {
+        "text": "the",
+        "start": 145438,
+        "end": 146000
+      },
+      {
+        "text": "red",
+        "start": 146000,
+        "end": 146562
+      },
+      {
+        "text": "light",
+        "start": 146562,
+        "end": 147500
+      }
     ]
   },
   {
-    "line_start": 143400,
-    "line_end": 145000,
+    "line_start": 147500,
+    "line_end": 150500,
     "words": [
-      {"text":"Roxanne","start":143400,"end":145000}
+      {
+        "text": "Put",
+        "start": 147500,
+        "end": 148062
+      },
+      {
+        "text": "on",
+        "start": 148062,
+        "end": 148438
+      },
+      {
+        "text": "the",
+        "start": 148438,
+        "end": 149000
+      },
+      {
+        "text": "red",
+        "start": 149000,
+        "end": 149562
+      },
+      {
+        "text": "light",
+        "start": 149562,
+        "end": 150500
+      }
     ]
   },
   {
-    "line_start": 146500,
-    "line_end": 149500,
+    "line_start": 147500,
+    "line_end": 149000,
     "words": [
-      {"text":"Put","start":146500,"end":147062},
-      {"text":"on","start":147062,"end":147438},
-      {"text":"the","start":147438,"end":148000},
-      {"text":"red","start":148000,"end":148562},
-      {"text":"light","start":148562,"end":149500}
+      {
+        "text": "Roxanne",
+        "start": 147500,
+        "end": 149000
+      }
     ]
   },
   {
-    "line_start": 149500,
-    "line_end": 152500,
+    "line_start": 150500,
+    "line_end": 153500,
     "words": [
-      {"text":"Put","start":149500,"end":150062},
-      {"text":"on","start":150062,"end":150438},
-      {"text":"the","start":150438,"end":151000},
-      {"text":"red","start":151000,"end":151562},
-      {"text":"light","start":151562,"end":152500}
+      {
+        "text": "Put",
+        "start": 150500,
+        "end": 151062
+      },
+      {
+        "text": "on",
+        "start": 151062,
+        "end": 151438
+      },
+      {
+        "text": "the",
+        "start": 151438,
+        "end": 152000
+      },
+      {
+        "text": "red",
+        "start": 152000,
+        "end": 152562
+      },
+      {
+        "text": "light",
+        "start": 152562,
+        "end": 153500
+      }
     ]
   },
   {
-    "line_start": 149500,
-    "line_end": 151000,
+    "line_start": 150500,
+    "line_end": 152000,
     "words": [
-      {"text":"Roxanne","start":149500,"end":151000}
+      {
+        "text": "Roxanne",
+        "start": 150500,
+        "end": 152000
+      }
     ]
   },
   {
-    "line_start": 152500,
-    "line_end": 155500,
+    "line_start": 153500,
+    "line_end": 156500,
     "words": [
-      {"text":"Put","start":152500,"end":153062},
-      {"text":"on","start":153062,"end":153438},
-      {"text":"the","start":153438,"end":154000},
-      {"text":"red","start":154000,"end":154562},
-      {"text":"light","start":154562,"end":155500}
+      {
+        "text": "Put",
+        "start": 153500,
+        "end": 154062
+      },
+      {
+        "text": "on",
+        "start": 154062,
+        "end": 154438
+      },
+      {
+        "text": "the",
+        "start": 154438,
+        "end": 155000
+      },
+      {
+        "text": "red",
+        "start": 155000,
+        "end": 155562
+      },
+      {
+        "text": "light",
+        "start": 155562,
+        "end": 156500
+      }
     ]
   },
   {
-    "line_start": 152500,
-    "line_end": 154000,
+    "line_start": 153500,
+    "line_end": 155000,
     "words": [
-      {"text":"Roxanne","start":152500,"end":154000}
+      {
+        "text": "Roxanne",
+        "start": 153500,
+        "end": 155000
+      }
     ]
   },
   {
-    "line_start": 155500,
-    "line_end": 158500,
+    "line_start": 156500,
+    "line_end": 159500,
     "words": [
-      {"text":"Put","start":155500,"end":156062},
-      {"text":"on","start":156062,"end":156438},
-      {"text":"the","start":156438,"end":157000},
-      {"text":"red","start":157000,"end":157562},
-      {"text":"light","start":157562,"end":158500}
+      {
+        "text": "Put",
+        "start": 156500,
+        "end": 157062
+      },
+      {
+        "text": "on",
+        "start": 157062,
+        "end": 157438
+      },
+      {
+        "text": "the",
+        "start": 157438,
+        "end": 158000
+      },
+      {
+        "text": "red",
+        "start": 158000,
+        "end": 158562
+      },
+      {
+        "text": "light",
+        "start": 158562,
+        "end": 159500
+      }
     ]
   },
   {
-    "line_start": 155500,
-    "line_end": 157000,
+    "line_start": 156500,
+    "line_end": 158000,
     "words": [
-      {"text":"Roxanne","start":155500,"end":157000}
+      {
+        "text": "Roxanne",
+        "start": 156500,
+        "end": 158000
+      }
     ]
   },
   {
-    "line_start": 158500,
-    "line_end": 161500,
+    "line_start": 159500,
+    "line_end": 162500,
     "words": [
-      {"text":"Put","start":158500,"end":159062},
-      {"text":"on","start":159062,"end":159438},
-      {"text":"the","start":159438,"end":160000},
-      {"text":"red","start":160000,"end":160562},
-      {"text":"light","start":160562,"end":161500}
+      {
+        "text": "Put",
+        "start": 159500,
+        "end": 160062
+      },
+      {
+        "text": "on",
+        "start": 160062,
+        "end": 160438
+      },
+      {
+        "text": "the",
+        "start": 160438,
+        "end": 161000
+      },
+      {
+        "text": "red",
+        "start": 161000,
+        "end": 161562
+      },
+      {
+        "text": "light",
+        "start": 161562,
+        "end": 162500
+      }
     ]
   },
   {
-    "line_start": 158500,
-    "line_end": 160000,
+    "line_start": 159500,
+    "line_end": 161000,
     "words": [
-      {"text":"Roxanne","start":158500,"end":160000}
+      {
+        "text": "Roxanne",
+        "start": 159500,
+        "end": 161000
+      }
     ]
   },
   {
-    "line_start": 161500,
-    "line_end": 164500,
+    "line_start": 162500,
+    "line_end": 165500,
     "words": [
-      {"text":"Put","start":161500,"end":162062},
-      {"text":"on","start":162062,"end":162438},
-      {"text":"the","start":162438,"end":163000},
-      {"text":"red","start":163000,"end":163562},
-      {"text":"light","start":163562,"end":164500}
+      {
+        "text": "Put",
+        "start": 162500,
+        "end": 163062
+      },
+      {
+        "text": "on",
+        "start": 163062,
+        "end": 163438
+      },
+      {
+        "text": "the",
+        "start": 163438,
+        "end": 164000
+      },
+      {
+        "text": "red",
+        "start": 164000,
+        "end": 164562
+      },
+      {
+        "text": "light",
+        "start": 164562,
+        "end": 165500
+      }
     ]
   },
   {
-    "line_start": 161500,
-    "line_end": 163000,
+    "line_start": 162500,
+    "line_end": 164000,
     "words": [
-      {"text":"Roxanne","start":161500,"end":163000}
+      {
+        "text": "Roxanne",
+        "start": 162500,
+        "end": 164000
+      }
     ]
   },
   {
-    "line_start": 164500,
-    "line_end": 167500,
+    "line_start": 165500,
+    "line_end": 168500,
     "words": [
-      {"text":"Put","start":164500,"end":165062},
-      {"text":"on","start":165062,"end":165438},
-      {"text":"the","start":165438,"end":166000},
-      {"text":"red","start":166000,"end":166562},
-      {"text":"light","start":166562,"end":167500}
+      {
+        "text": "Put",
+        "start": 165500,
+        "end": 166062
+      },
+      {
+        "text": "on",
+        "start": 166062,
+        "end": 166438
+      },
+      {
+        "text": "the",
+        "start": 166438,
+        "end": 167000
+      },
+      {
+        "text": "red",
+        "start": 167000,
+        "end": 167562
+      },
+      {
+        "text": "light",
+        "start": 167562,
+        "end": 168500
+      }
     ]
   },
   {
-    "line_start": 164500,
-    "line_end": 166000,
+    "line_start": 165500,
+    "line_end": 167000,
     "words": [
-      {"text":"Roxanne","start":164500,"end":166000}
+      {
+        "text": "Roxanne",
+        "start": 165500,
+        "end": 167000
+      }
     ]
   },
   {
-    "line_start": 167500,
-    "line_end": 170500,
+    "line_start": 168500,
+    "line_end": 171500,
     "words": [
-      {"text":"Put","start":167500,"end":168062},
-      {"text":"on","start":168062,"end":168438},
-      {"text":"the","start":168438,"end":169000},
-      {"text":"red","start":169000,"end":169562},
-      {"text":"light","start":169562,"end":170500}
+      {
+        "text": "Put",
+        "start": 168500,
+        "end": 169062
+      },
+      {
+        "text": "on",
+        "start": 169062,
+        "end": 169438
+      },
+      {
+        "text": "the",
+        "start": 169438,
+        "end": 170000
+      },
+      {
+        "text": "red",
+        "start": 170000,
+        "end": 170562
+      },
+      {
+        "text": "light",
+        "start": 170562,
+        "end": 171500
+      }
     ]
   },
   {
-    "line_start": 167500,
-    "line_end": 169000,
+    "line_start": 168500,
+    "line_end": 170000,
     "words": [
-      {"text":"Roxanne","start":167500,"end":169000}
+      {
+        "text": "Roxanne",
+        "start": 168500,
+        "end": 170000
+      }
     ]
   },
   {
-    "line_start": 170500,
-    "line_end": 173500,
-    "words": [
-      {"text":"Put","start":170500,"end":171062},
-      {"text":"on","start":171062,"end":171438},
-      {"text":"the","start":171438,"end":172000},
-      {"text":"red","start":172000,"end":172562},
-      {"text":"light","start":172562,"end":173500}
-    ]
-  },
-  {
-    "line_start": 170500,
-    "line_end": 172000,
-    "words": [
-      {"text":"Roxanne","start":170500,"end":172000}
-    ]
-  },
-  {
-    "line_start": 173500,
-    "line_end": 177000,
-    "words": [
-      {"text":"You","start":173500,"end":173850},
-      {"text":"don't","start":173850,"end":174433},
-      {"text":"have","start":174433,"end":174900},
-      {"text":"to","start":174900,"end":175133},
-      {"text":"put","start":175133,"end":175483},
-      {"text":"on","start":175483,"end":175717},
-      {"text":"the","start":175717,"end":176067},
-      {"text":"red","start":176067,"end":176417},
-      {"text":"light","start":176417,"end":177000}
-    ]
-  },
-  {
-    "line_start": 173500,
+    "line_start": 171500,
     "line_end": 175000,
     "words": [
-      {"text":"Roxanne","start":173500,"end":175000}
+      {
+        "text": "You",
+        "start": 171500,
+        "end": 171850
+      },
+      {
+        "text": "don't",
+        "start": 171850,
+        "end": 172433
+      },
+      {
+        "text": "have",
+        "start": 172433,
+        "end": 172900
+      },
+      {
+        "text": "to",
+        "start": 172900,
+        "end": 173133
+      },
+      {
+        "text": "put",
+        "start": 173133,
+        "end": 173483
+      },
+      {
+        "text": "on",
+        "start": 173483,
+        "end": 173717
+      },
+      {
+        "text": "the",
+        "start": 173717,
+        "end": 174067
+      },
+      {
+        "text": "red",
+        "start": 174067,
+        "end": 174417
+      },
+      {
+        "text": "light",
+        "start": 174417,
+        "end": 175000
+      }
     ]
   },
   {
-    "line_start": 177000,
-    "line_end": 180000,
+    "line_start": 171500,
+    "line_end": 173000,
     "words": [
-      {"text":"Put","start":177000,"end":177562},
-      {"text":"on","start":177562,"end":177938},
-      {"text":"the","start":177938,"end":178500},
-      {"text":"red","start":178500,"end":179062},
-      {"text":"light","start":179062,"end":180000}
+      {
+        "text": "Roxanne",
+        "start": 171500,
+        "end": 173000
+      }
     ]
   },
   {
-    "line_start": 177000,
-    "line_end": 178500,
+    "line_start": 175000,
+    "line_end": 178000,
     "words": [
-      {"text":"Roxanne","start":177000,"end":178500}
+      {
+        "text": "Put",
+        "start": 175000,
+        "end": 175562
+      },
+      {
+        "text": "on",
+        "start": 175562,
+        "end": 175938
+      },
+      {
+        "text": "the",
+        "start": 175938,
+        "end": 176500
+      },
+      {
+        "text": "red",
+        "start": 176500,
+        "end": 177062
+      },
+      {
+        "text": "light",
+        "start": 177062,
+        "end": 178000
+      }
     ]
   },
   {
-    "line_start": 180000,
-    "line_end": 183500,
+    "line_start": 175000,
+    "line_end": 176500,
     "words": [
-      {"text":"You","start":180000,"end":180350},
-      {"text":"don't","start":180350,"end":180933},
-      {"text":"have","start":180933,"end":181400},
-      {"text":"to","start":181400,"end":181633},
-      {"text":"put","start":181633,"end":181983},
-      {"text":"on","start":181983,"end":182217},
-      {"text":"the","start":182217,"end":182567},
-      {"text":"red","start":182567,"end":182917},
-      {"text":"light","start":182917,"end":183500}
+      {
+        "text": "Roxanne",
+        "start": 175000,
+        "end": 176500
+      }
     ]
   },
   {
-    "line_start": 180000,
+    "line_start": 178000,
     "line_end": 181500,
     "words": [
-      {"text":"Roxanne","start":180000,"end":181500}
+      {
+        "text": "You",
+        "start": 178000,
+        "end": 178350
+      },
+      {
+        "text": "don't",
+        "start": 178350,
+        "end": 178933
+      },
+      {
+        "text": "have",
+        "start": 178933,
+        "end": 179400
+      },
+      {
+        "text": "to",
+        "start": 179400,
+        "end": 179633
+      },
+      {
+        "text": "put",
+        "start": 179633,
+        "end": 179983
+      },
+      {
+        "text": "on",
+        "start": 179983,
+        "end": 180217
+      },
+      {
+        "text": "the",
+        "start": 180217,
+        "end": 180567
+      },
+      {
+        "text": "red",
+        "start": 180567,
+        "end": 180917
+      },
+      {
+        "text": "light",
+        "start": 180917,
+        "end": 181500
+      }
     ]
   },
   {
-    "line_start": 183500,
-    "line_end": 187000,
+    "line_start": 178000,
+    "line_end": 179500,
     "words": [
-      {"text":"Put","start":183500,"end":184156},
-      {"text":"on","start":184156,"end":184594},
-      {"text":"the","start":184594,"end":185250},
-      {"text":"red","start":185250,"end":185906},
-      {"text":"light","start":185906,"end":187000}
+      {
+        "text": "Roxanne",
+        "start": 178000,
+        "end": 179500
+      }
     ]
   },
   {
-    "line_start": 183500,
+    "line_start": 181500,
     "line_end": 185000,
     "words": [
-      {"text":"Roxanne","start":183500,"end":185000}
+      {
+        "text": "Put",
+        "start": 181500,
+        "end": 182156
+      },
+      {
+        "text": "on",
+        "start": 182156,
+        "end": 182594
+      },
+      {
+        "text": "the",
+        "start": 182594,
+        "end": 183250
+      },
+      {
+        "text": "red",
+        "start": 183250,
+        "end": 183906
+      },
+      {
+        "text": "light",
+        "start": 183906,
+        "end": 185000
+      }
     ]
   },
   {
-    "line_start": 187000,
-    "line_end": 190000,
+    "line_start": 181500,
+    "line_end": 183000,
     "words": [
-      {"text":"Put","start":187000,"end":187562},
-      {"text":"on","start":187562,"end":187938},
-      {"text":"the","start":187938,"end":188500},
-      {"text":"red","start":188500,"end":189062},
-      {"text":"light","start":189062,"end":190000}
+      {
+        "text": "Roxanne",
+        "start": 181500,
+        "end": 183000
+      }
     ]
   },
   {
-    "line_start": 187000,
-    "line_end": 188500,
+    "line_start": 185000,
+    "line_end": 188000,
     "words": [
-      {"text":"Roxanne","start":187000,"end":188500}
+      {
+        "text": "Put",
+        "start": 185000,
+        "end": 185562
+      },
+      {
+        "text": "on",
+        "start": 185562,
+        "end": 185938
+      },
+      {
+        "text": "the",
+        "start": 185938,
+        "end": 186500
+      },
+      {
+        "text": "red",
+        "start": 186500,
+        "end": 187062
+      },
+      {
+        "text": "light",
+        "start": 187062,
+        "end": 188000
+      }
+    ]
+  },
+  {
+    "line_start": 185000,
+    "line_end": 186500,
+    "words": [
+      {
+        "text": "Roxanne",
+        "start": 185000,
+        "end": 186500
+      }
     ]
   }
 ]
