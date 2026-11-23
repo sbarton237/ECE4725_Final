@@ -48,8 +48,10 @@ def on_up(channel):
     #print("song: " + songs.get(song))
     
     if not start: #currently in selection
-        if song > 0:
-            song -= 1
+        if song == 0:
+            song = 4
+		else:
+			song -= 1	
         #print("song: " + songs.get(song))
 
     else:
@@ -69,8 +71,10 @@ def on_down(channel):
     #print("song: " + songs.get(song))
 
     if not start:
-        if song < 4:
-            song += 1
+        if song == 4:
+            song = 0
+		else:
+			song += 1
         #print("song: " + songs.get(song))
     else:
         if karaoke:
