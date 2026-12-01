@@ -1,1465 +1,1400 @@
 [
   {
-    "line_start": 29720,
-    "line_end": 34217,
+    "line_start": 26980,
+    "line_end": 29900,
     "words": [
       {
-        "text": "Thunder",
-        "start": 29720,
-        "end": 31415
+        "text": " Thunder",
+        "start": 26980,
+        "end": 28380
       },
       {
-        "text": "(ah-ah,",
-        "start": 31415,
-        "end": 32660
+        "text": " Thunder",
+        "start": 28380,
+        "end": 29780
       },
       {
-        "text": "ah-ah-ah)",
-        "start": 32660,
-        "end": 34217
+        "text": " Thunder",
+        "start": 29800,
+        "end": 29900
       }
     ]
   },
   {
-    "line_start": 34217,
-    "line_end": 38714,
+    "line_start": 62879,
+    "line_end": 69320,
     "words": [
       {
-        "text": "Thunder",
-        "start": 34217,
-        "end": 35911
+        "text": " I",
+        "start": 62879,
+        "end": 63839
       },
       {
-        "text": "(ah-ah,",
-        "start": 35911,
-        "end": 37157
+        "text": " was",
+        "start": 63839,
+        "end": 64800
       },
       {
-        "text": "ah-ah-ah)",
-        "start": 37157,
-        "end": 38714
+        "text": " caught",
+        "start": 64800,
+        "end": 65239
+      },
+      {
+        "text": " in",
+        "start": 65239,
+        "end": 66380
+      },
+      {
+        "text": " the",
+        "start": 66380,
+        "end": 66640
+      },
+      {
+        "text": " middle",
+        "start": 66640,
+        "end": 67040
+      },
+      {
+        "text": " of",
+        "start": 67040,
+        "end": 67340
+      },
+      {
+        "text": " a",
+        "start": 67340,
+        "end": 67560
+      },
+      {
+        "text": " railroad",
+        "start": 67560,
+        "end": 68040
+      },
+      {
+        "text": " track",
+        "start": 68040,
+        "end": 69320
       }
     ]
   },
   {
-    "line_start": 38714,
-    "line_end": 43211,
+    "line_start": 69900,
+    "line_end": 76700,
     "words": [
       {
-        "text": "Thunder",
-        "start": 38714,
-        "end": 40408
+        "text": " (thunder)",
+        "start": 69900,
+        "end": 70980
       },
       {
-        "text": "(ah-ah,",
-        "start": 40408,
-        "end": 41654
+        "text": " I",
+        "start": 70980,
+        "end": 71820
       },
       {
-        "text": "ah-ah-ah)",
-        "start": 41654,
-        "end": 43211
+        "text": " look",
+        "start": 71820,
+        "end": 72040
+      },
+      {
+        "text": " 'round'",
+        "start": 72040,
+        "end": 72620
+      },
+      {
+        "text": " and",
+        "start": 72620,
+        "end": 73620
+      },
+      {
+        "text": " I knew",
+        "start": 73620,
+        "end": 74160
+      },
+      {
+        "text": " there",
+        "start": 74160,
+        "end": 74540
+      },
+      {
+        "text": " was",
+        "start": 74540,
+        "end": 74740
+      },
+      {
+        "text": " no",
+        "start": 74740,
+        "end": 75040
+      },
+      {
+        "text": " turning",
+        "start": 75040,
+        "end": 75620
+      },
+      {
+        "text": " back",
+        "start": 75620,
+        "end": 76700
       }
     ]
   },
   {
-    "line_start": 43211,
-    "line_end": 47707,
+    "line_start": 76700,
+    "line_end": 83320,
     "words": [
       {
-        "text": "Thunder",
-        "start": 43211,
-        "end": 44905
+        "text": " (thunder)",
+        "start": 76700,
+        "end": 78260
       },
       {
-        "text": "(ah-ah,",
-        "start": 44905,
-        "end": 46151
+        "text": " My",
+        "start": 78720,
+        "end": 79020
       },
       {
-        "text": "ah-ah-ah)",
-        "start": 46151,
-        "end": 47707
+        "text": " mind",
+        "start": 79020,
+        "end": 79400
+      },
+      {
+        "text": " raced",
+        "start": 79400,
+        "end": 80100
+      },
+      {
+        "text": " and",
+        "start": 80100,
+        "end": 80780
+      },
+      {
+        "text": " I",
+        "start": 80780,
+        "end": 80960
+      },
+      {
+        "text": " thought,",
+        "start": 80960,
+        "end": 81440
+      },
+      {
+        "text": " 'what",
+        "start": 82040,
+        "end": 82220
+      },
+      {
+        "text": " could",
+        "start": 82220,
+        "end": 82580
+      },
+      {
+        "text": " I",
+        "start": 82580,
+        "end": 82820
+      },
+      {
+        "text": " do?'",
+        "start": 82820,
+        "end": 83320
       }
     ]
   },
   {
-    "line_start": 47707,
-    "line_end": 52204,
+    "line_start": 84539,
+    "line_end": 91200,
     "words": [
       {
-        "text": "Thunder",
-        "start": 47707,
-        "end": 49402
+        "text": " (thunder)",
+        "start": 84539,
+        "end": 85460
       },
       {
-        "text": "(ah-ah,",
-        "start": 49402,
-        "end": 50647
+        "text": " And",
+        "start": 85460,
+        "end": 86240
       },
       {
-        "text": "ah-ah-ah)",
-        "start": 50647,
-        "end": 52204
+        "text": " I",
+        "start": 86240,
+        "end": 86440
+      },
+      {
+        "text": " knew,",
+        "start": 86440,
+        "end": 86940
+      },
+      {
+        "text": " there",
+        "start": 87840,
+        "end": 88000
+      },
+      {
+        "text": " was",
+        "start": 88000,
+        "end": 88200
+      },
+      {
+        "text": " no",
+        "start": 88200,
+        "end": 88500
+      },
+      {
+        "text": " help,",
+        "start": 88500,
+        "end": 88960
+      },
+      {
+        "text": " no",
+        "start": 89240,
+        "end": 89600
+      },
+      {
+        "text": " help",
+        "start": 89600,
+        "end": 89860
+      },
+      {
+        "text": " from",
+        "start": 89860,
+        "end": 90180
+      },
+      {
+        "text": " you",
+        "start": 90180,
+        "end": 91200
       }
     ]
   },
   {
-    "line_start": 52204,
-    "line_end": 56701,
+    "line_start": 91200,
+    "line_end": 97980,
     "words": [
       {
-        "text": "Thunder",
-        "start": 52204,
-        "end": 53899
+        "text": " (thunder)",
+        "start": 91200,
+        "end": 92560
       },
       {
-        "text": "(ah-ah,",
-        "start": 53899,
-        "end": 55144
+        "text": " Sound",
+        "start": 93000,
+        "end": 93220
       },
       {
-        "text": "ah-ah-ah)",
-        "start": 55144,
-        "end": 56701
+        "text": " of",
+        "start": 93220,
+        "end": 93560
+      },
+      {
+        "text": " the",
+        "start": 93560,
+        "end": 93820
+      },
+      {
+        "text": " drums,",
+        "start": 93820,
+        "end": 94320
+      },
+      {
+        "text": " beatin'",
+        "start": 94920,
+        "end": 96900
+      },
+      {
+        "text": " in",
+        "start": 96900,
+        "end": 97220
+      },
+      {
+        "text": " my",
+        "start": 97220,
+        "end": 97460
+      },
+      {
+        "text": " heart",
+        "start": 97460,
+        "end": 97980
       }
     ]
   },
   {
-    "line_start": 56701,
-    "line_end": 58396,
+    "line_start": 99160,
+    "line_end": 105260,
     "words": [
       {
-        "text": "Thunder",
-        "start": 56701,
-        "end": 58396
-      }
-    ]
-  },
-  {
-    "line_start": 58396,
-    "line_end": 60090,
-    "words": [
-      {
-        "text": "Thunder",
-        "start": 58396,
-        "end": 60090
-      }
-    ]
-  },
-  {
-    "line_start": 60090,
-    "line_end": 61785,
-    "words": [
-      {
-        "text": "Thunder",
-        "start": 60090,
-        "end": 61785
-      }
-    ]
-  },
-  {
-    "line_start": 61785,
-    "line_end": 63479,
-    "words": [
-      {
-        "text": "Thunder",
-        "start": 61785,
-        "end": 63479
-      }
-    ]
-  },
-  {
-    "line_start": 63479,
-    "line_end": 76509,
-    "words": [
-      {
-        "text": "I",
-        "start": 63479,
-        "end": 64060
+        "text": " The",
+        "start": 99160,
+        "end": 100080
       },
       {
-        "text": "was",
-        "start": 64060,
-        "end": 65124
+        "text": " thunder",
+        "start": 100080,
+        "end": 100600
       },
       {
-        "text": "caught",
-        "start": 65124,
-        "end": 66680
-      },
-      {
-        "text": "in",
-        "start": 66680,
-        "end": 67531
-      },
-      {
-        "text": "the",
-        "start": 67531,
-        "end": 68594
-      },
-      {
-        "text": "middle",
-        "start": 68594,
-        "end": 70151
-      },
-      {
-        "text": "of",
-        "start": 70151,
-        "end": 71002
-      },
-      {
-        "text": "a",
-        "start": 71002,
-        "end": 71583
-      },
-      {
-        "text": "railroad",
-        "start": 71583,
-        "end": 73407
-      },
-      {
-        "text": "track",
-        "start": 73407,
-        "end": 74815
-      },
-      {
-        "text": "(thunder)",
-        "start": 74815,
-        "end": 76509
-      }
-    ]
-  },
-  {
-    "line_start": 76509,
-    "line_end": 90591,
-    "words": [
-      {
-        "text": "I",
-        "start": 76509,
-        "end": 77090
-      },
-      {
-        "text": "look",
-        "start": 77090,
-        "end": 78336
-      },
-      {
-        "text": "'round",
-        "start": 78336,
-        "end": 79744
-      },
-      {
-        "text": "and",
-        "start": 79744,
-        "end": 80807
-      },
-      {
-        "text": "I",
-        "start": 80807,
-        "end": 81389
-      },
-      {
-        "text": "knew",
-        "start": 81389,
-        "end": 82634
-      },
-      {
-        "text": "there",
-        "start": 82634,
-        "end": 84042
-      },
-      {
-        "text": "was",
-        "start": 84042,
-        "end": 85106
-      },
-      {
-        "text": "no",
-        "start": 85106,
-        "end": 85956
-      },
-      {
-        "text": "turning",
-        "start": 85956,
-        "end": 87651
-      },
-      {
-        "text": "back",
-        "start": 87651,
-        "end": 88897
-      },
-      {
-        "text": "(thunder)",
-        "start": 88897,
-        "end": 90591
-      }
-    ]
-  },
-  {
-    "line_start": 90591,
-    "line_end": 103215,
-    "words": [
-      {
-        "text": "My",
-        "start": 90591,
-        "end": 91442
-      },
-      {
-        "text": "mind",
-        "start": 91442,
-        "end": 92687
-      },
-      {
-        "text": "raced",
-        "start": 92687,
-        "end": 94096
-      },
-      {
-        "text": "and",
-        "start": 94096,
-        "end": 95159
-      },
-      {
-        "text": "I",
-        "start": 95159,
-        "end": 95740
-      },
-      {
-        "text": "thought,",
-        "start": 95740,
-        "end": 97434
-      },
-      {
-        "text": "what",
-        "start": 97434,
-        "end": 98680
-      },
-      {
-        "text": "could",
-        "start": 98680,
-        "end": 100088
-      },
-      {
-        "text": "I",
-        "start": 100088,
-        "end": 100669
-      },
-      {
-        "text": "do?",
-        "start": 100669,
+        "text": " of guns,",
+        "start": 100600,
         "end": 101520
       },
       {
-        "text": "(Thunder)",
-        "start": 101520,
-        "end": 103215
+        "text": " tore",
+        "start": 102500,
+        "end": 104000
+      },
+      {
+        "text": " me",
+        "start": 104000,
+        "end": 104340
+      },
+      {
+        "text": " apart",
+        "start": 104340,
+        "end": 105260
       }
     ]
   },
   {
-    "line_start": 103215,
-    "line_end": 116772,
+    "line_start": 109060,
+    "line_end": 112400,
     "words": [
       {
-        "text": "And",
-        "start": 103215,
-        "end": 104278
+        "text": " You've",
+        "start": 109060,
+        "end": 109800
       },
       {
-        "text": "I",
-        "start": 104278,
-        "end": 104859
+        "text": " been",
+        "start": 109800,
+        "end": 110020
       },
       {
-        "text": "knew",
-        "start": 104859,
-        "end": 106105
-      },
-      {
-        "text": "there",
-        "start": 106105,
-        "end": 107513
-      },
-      {
-        "text": "was",
-        "start": 107513,
-        "end": 108576
-      },
-      {
-        "text": "no",
-        "start": 108576,
-        "end": 109427
-      },
-      {
-        "text": "help,",
-        "start": 109427,
-        "end": 110672
-      },
-      {
-        "text": "no",
-        "start": 110672,
-        "end": 111523
-      },
-      {
-        "text": "help",
-        "start": 111523,
-        "end": 112769
-      },
-      {
-        "text": "from",
-        "start": 112769,
-        "end": 114014
-      },
-      {
-        "text": "you",
-        "start": 114014,
-        "end": 115078
-      },
-      {
-        "text": "(thunder)",
-        "start": 115078,
-        "end": 116772
+        "text": " Thunderstruck",
+        "start": 110020,
+        "end": 112400
       }
     ]
   },
   {
-    "line_start": 116772,
-    "line_end": 126169,
+    "line_start": 117620,
+    "line_end": 123760,
     "words": [
       {
-        "text": "Sound",
-        "start": 116772,
-        "end": 118180
+        "text": " Rode",
+        "start": 117620,
+        "end": 118360
       },
       {
-        "text": "of",
-        "start": 118180,
-        "end": 119031
+        "text": " down",
+        "start": 118360,
+        "end": 118680
       },
       {
-        "text": "the",
-        "start": 119031,
-        "end": 120094
+        "text": " the",
+        "start": 118680,
+        "end": 119060
       },
       {
-        "text": "drums",
-        "start": 120094,
-        "end": 121503
+        "text": " highway,",
+        "start": 119060,
+        "end": 119940
       },
       {
-        "text": "beatin'",
-        "start": 121503,
-        "end": 123059
+        "text": " Broke",
+        "start": 120300,
+        "end": 120660
       },
       {
-        "text": "in",
-        "start": 123059,
-        "end": 123910
+        "text": " the",
+        "start": 120660,
+        "end": 121000
       },
       {
-        "text": "my",
-        "start": 123910,
-        "end": 124761
+        "text": " limit,",
+        "start": 121000,
+        "end": 121640
       },
       {
-        "text": "heart",
-        "start": 124761,
-        "end": 126169
+        "text": " we",
+        "start": 121660,
+        "end": 122060
+      },
+      {
+        "text": " hit",
+        "start": 122060,
+        "end": 122300
+      },
+      {
+        "text": " the",
+        "start": 122300,
+        "end": 122600
+      },
+      {
+        "text": " town",
+        "start": 122600,
+        "end": 123760
       }
     ]
   },
   {
-    "line_start": 126169,
-    "line_end": 135774,
+    "line_start": 124800,
+    "line_end": 131240,
     "words": [
       {
-        "text": "The",
-        "start": 126169,
-        "end": 127233
+        "text": " Went",
+        "start": 124800,
+        "end": 125540
       },
       {
-        "text": "thunder",
-        "start": 127233,
-        "end": 128927
+        "text": " through",
+        "start": 125540,
+        "end": 125900
       },
       {
-        "text": "of",
-        "start": 128927,
-        "end": 129778
+        "text": " to",
+        "start": 125900,
+        "end": 126240
       },
       {
-        "text": "guns,",
-        "start": 129778,
-        "end": 131023
+        "text": " Texas,",
+        "start": 126240,
+        "end": 126700
       },
       {
-        "text": "yeah,",
-        "start": 131023,
-        "end": 132269
+        "text": " yeah,",
+        "start": 127340,
+        "end": 127840
       },
       {
-        "text": "tore",
-        "start": 132269,
-        "end": 133515
+        "text": " Texas",
+        "start": 128100,
+        "end": 128419
       },
       {
-        "text": "me",
-        "start": 133515,
-        "end": 134365
+        "text": " and",
+        "start": 128419,
+        "end": 129000
       },
       {
-        "text": "apart",
-        "start": 134365,
-        "end": 135774
+        "text": " we",
+        "start": 129000,
+        "end": 129259
+      },
+      {
+        "text": " had",
+        "start": 129259,
+        "end": 129600
+      },
+      {
+        "text": " some",
+        "start": 129600,
+        "end": 129880
+      },
+      {
+        "text": " fun",
+        "start": 129880,
+        "end": 131240
       }
     ]
   },
   {
-    "line_start": 135774,
-    "line_end": 138427,
+    "line_start": 132040,
+    "line_end": 137960,
     "words": [
       {
-        "text": "You've",
-        "start": 135774,
-        "end": 137182
+        "text": " We met",
+        "start": 132040,
+        "end": 132760
       },
       {
-        "text": "been",
-        "start": 137182,
-        "end": 138427
+        "text": " some",
+        "start": 132760,
+        "end": 133080
+      },
+      {
+        "text": " girls,",
+        "start": 133080,
+        "end": 133880
+      },
+      {
+        "text": " some",
+        "start": 134380,
+        "end": 135180
+      },
+      {
+        "text": " dancers",
+        "start": 135180,
+        "end": 135740
+      },
+      {
+        "text": " who",
+        "start": 135740,
+        "end": 135840
+      },
+      {
+        "text": " gave a",
+        "start": 135840,
+        "end": 136780
+      },
+      {
+        "text": " good",
+        "start": 136780,
+        "end": 137140
+      },
+      {
+        "text": " time",
+        "start": 137140,
+        "end": 137960
       }
     ]
   },
   {
-    "line_start": 138427,
-    "line_end": 140251,
+    "line_start": 139440,
+    "line_end": 142980,
     "words": [
       {
-        "text": "Thunderstruck",
-        "start": 138427,
-        "end": 140251
+        "text": " Broke",
+        "start": 139440,
+        "end": 140160
+      },
+      {
+        "text": " all",
+        "start": 140160,
+        "end": 140620
+      },
+      {
+        "text": " the",
+        "start": 140620,
+        "end": 140680
+      },
+      {
+        "text": " rules,",
+        "start": 140680,
+        "end": 141160
+      },
+      {
+        "text": " played",
+        "start": 141740,
+        "end": 141880
+      },
+      {
+        "text": " all",
+        "start": 141880,
+        "end": 142180
+      },
+      {
+        "text": " the",
+        "start": 142180,
+        "end": 142380
+      },
+      {
+        "text": " fools",
+        "start": 142380,
+        "end": 142980
       }
     ]
   },
   {
-    "line_start": 140251,
-    "line_end": 145500,
+    "line_start": 142980,
+    "line_end": 147760,
     "words": [
       {
-        "text": "Rode",
-        "start": 140251,
-        "end": 141497
+        "text": " Yeah,",
+        "start": 142980,
+        "end": 143660
       },
       {
-        "text": "down",
-        "start": 141497,
-        "end": 142742
+        "text": " yeah,",
+        "start": 143940,
+        "end": 144160
       },
       {
-        "text": "the",
-        "start": 142742,
-        "end": 143805
+        "text": " they,",
+        "start": 144460,
+        "end": 144660
       },
       {
-        "text": "highway",
-        "start": 143805,
-        "end": 145500
+        "text": " they,",
+        "start": 145020,
+        "end": 145660
+      },
+      {
+        "text": " they",
+        "start": 145860,
+        "end": 146300
+      },
+      {
+        "text": " blew",
+        "start": 146300,
+        "end": 146600
+      },
+      {
+        "text": " our",
+        "start": 146600,
+        "end": 147040
+      },
+      {
+        "text": " minds",
+        "start": 147040,
+        "end": 147760
       }
     ]
   },
   {
-    "line_start": 145500,
-    "line_end": 153603,
+    "line_start": 148560,
+    "line_end": 151200,
     "words": [
       {
-        "text": "Broke",
-        "start": 145500,
-        "end": 146908
+        "text": " And",
+        "start": 148560,
+        "end": 149280
       },
       {
-        "text": "the",
-        "start": 146908,
-        "end": 147971
+        "text": " I",
+        "start": 149280,
+        "end": 149460
       },
       {
-        "text": "limit,",
-        "start": 147971,
-        "end": 149380
+        "text": " was",
+        "start": 149460,
+        "end": 149620
       },
       {
-        "text": "we",
-        "start": 149380,
-        "end": 150230
+        "text": " shakin'",
+        "start": 149620,
+        "end": 150020
       },
       {
-        "text": "hit",
-        "start": 150230,
-        "end": 151294
+        "text": " at",
+        "start": 150020,
+        "end": 150320
       },
       {
-        "text": "the",
-        "start": 151294,
-        "end": 152357
+        "text": " the",
+        "start": 150320,
+        "end": 150500
       },
       {
-        "text": "town",
-        "start": 152357,
-        "end": 153603
+        "text": " knees",
+        "start": 150500,
+        "end": 151200
       }
     ]
   },
   {
-    "line_start": 153603,
-    "line_end": 166742,
+    "line_start": 152300,
+    "line_end": 154640,
     "words": [
       {
-        "text": "Went",
-        "start": 153603,
-        "end": 154848
+        "text": " Could",
+        "start": 152300,
+        "end": 153020
       },
       {
-        "text": "through",
-        "start": 154848,
-        "end": 156543
+        "text": " I",
+        "start": 153020,
+        "end": 153200
       },
       {
-        "text": "to",
-        "start": 156543,
-        "end": 157393
+        "text": " come",
+        "start": 153200,
+        "end": 153500
       },
       {
-        "text": "Texas,",
-        "start": 157393,
-        "end": 158802
+        "text": " again,",
+        "start": 153500,
+        "end": 153800
       },
       {
-        "text": "yeah,",
-        "start": 158802,
-        "end": 160047
-      },
-      {
-        "text": "Texas,",
-        "start": 160047,
-        "end": 161455
-      },
-      {
-        "text": "and",
-        "start": 161455,
-        "end": 162519
-      },
-      {
-        "text": "we",
-        "start": 162519,
-        "end": 163370
-      },
-      {
-        "text": "had",
-        "start": 163370,
-        "end": 164433
-      },
-      {
-        "text": "some",
-        "start": 164433,
-        "end": 165678
-      },
-      {
-        "text": "fun",
-        "start": 165678,
-        "end": 166742
+        "text": " please?",
+        "start": 153800,
+        "end": 154640
       }
     ]
   },
   {
-    "line_start": 166742,
-    "line_end": 179631,
+    "line_start": 156420,
+    "line_end": 159480,
     "words": [
       {
-        "text": "We",
-        "start": 166742,
-        "end": 167592
+        "text": " Yeah,",
+        "start": 156420,
+        "end": 156660
       },
       {
-        "text": "met",
-        "start": 167592,
-        "end": 168656
+        "text": " them",
+        "start": 156760,
+        "end": 156840
       },
       {
-        "text": "some",
-        "start": 168656,
-        "end": 169901
+        "text": " ladies",
+        "start": 156840,
+        "end": 157260
       },
       {
-        "text": "girls,",
-        "start": 169901,
-        "end": 171310
+        "text": " were",
+        "start": 157260,
+        "end": 157600
       },
       {
-        "text": "some",
-        "start": 171310,
-        "end": 172555
+        "text": " to",
+        "start": 157600,
+        "end": 157800
       },
       {
-        "text": "dancers",
-        "start": 172555,
-        "end": 174250
-      },
-      {
-        "text": "who",
-        "start": 174250,
-        "end": 175313
-      },
-      {
-        "text": "gave",
-        "start": 175313,
-        "end": 176559
-      },
-      {
-        "text": "a",
-        "start": 176559,
-        "end": 177140
-      },
-      {
-        "text": "good",
-        "start": 177140,
-        "end": 178385
-      },
-      {
-        "text": "time",
-        "start": 178385,
-        "end": 179631
+        "text": " kind",
+        "start": 157800,
+        "end": 158080
       }
     ]
   },
   {
-    "line_start": 179631,
-    "line_end": 189665,
+    "line_start": 159480,
+    "line_end": 162720,
     "words": [
       {
-        "text": "Broke",
-        "start": 179631,
-        "end": 181039
+        "text": " You've",
+        "start": 159480,
+        "end": 160380
       },
       {
-        "text": "all",
-        "start": 181039,
-        "end": 182102
+        "text": " been",
+        "start": 160380,
+        "end": 160640
       },
       {
-        "text": "the",
-        "start": 182102,
-        "end": 183166
-      },
-      {
-        "text": "rules,",
-        "start": 183166,
-        "end": 184574
-      },
-      {
-        "text": "played",
-        "start": 184574,
-        "end": 186131
-      },
-      {
-        "text": "all",
-        "start": 186131,
-        "end": 187194
-      },
-      {
-        "text": "the",
-        "start": 187194,
-        "end": 188257
-      },
-      {
-        "text": "fools",
-        "start": 188257,
-        "end": 189665
+        "text": " Thunderstruck",
+        "start": 160640,
+        "end": 162720
       }
     ]
   },
   {
-    "line_start": 189665,
-    "line_end": 199610,
+    "line_start": 164540,
+    "line_end": 166460,
     "words": [
       {
-        "text": "Yeah,",
-        "start": 189665,
-        "end": 190911
-      },
-      {
-        "text": "yeah,",
-        "start": 190911,
-        "end": 192157
-      },
-      {
-        "text": "they,",
-        "start": 192157,
-        "end": 193402
-      },
-      {
-        "text": "they,",
-        "start": 193402,
-        "end": 194648
-      },
-      {
-        "text": "they",
-        "start": 194648,
-        "end": 195893
-      },
-      {
-        "text": "blew",
-        "start": 195893,
-        "end": 197139
-      },
-      {
-        "text": "our",
-        "start": 197139,
-        "end": 198202
-      },
-      {
-        "text": "minds",
-        "start": 198202,
-        "end": 199610
+        "text": " Thunderstruck",
+        "start": 164540,
+        "end": 166460
       }
     ]
   },
   {
-    "line_start": 199610,
-    "line_end": 207197,
+    "line_start": 167480,
+    "line_end": 170260,
     "words": [
       {
-        "text": "And",
-        "start": 199610,
-        "end": 200674
+        "text": " Yeah,",
+        "start": 167480,
+        "end": 168020
       },
       {
-        "text": "I",
-        "start": 200674,
-        "end": 201255
+        "text": " yeah,",
+        "start": 168320,
+        "end": 168540
       },
       {
-        "text": "was",
-        "start": 201255,
-        "end": 202318
+        "text": " yeah,",
+        "start": 168720,
+        "end": 168920
       },
       {
-        "text": "shakin'",
-        "start": 202318,
-        "end": 203875
-      },
-      {
-        "text": "at",
-        "start": 203875,
-        "end": 204726
-      },
-      {
-        "text": "the",
-        "start": 204726,
-        "end": 205789
-      },
-      {
-        "text": "knees",
-        "start": 205789,
-        "end": 207197
+        "text": " Thunderstruck",
+        "start": 168920,
+        "end": 170260
       }
     ]
   },
   {
-    "line_start": 207197,
-    "line_end": 213397,
+    "line_start": 171320,
+    "line_end": 174480,
     "words": [
       {
-        "text": "Could",
-        "start": 207197,
-        "end": 208605
-      },
-      {
-        "text": "I",
-        "start": 208605,
-        "end": 209187
-      },
-      {
-        "text": "come",
-        "start": 209187,
-        "end": 210432
-      },
-      {
-        "text": "again,",
-        "start": 210432,
-        "end": 211840
-      },
-      {
-        "text": "please?",
-        "start": 211840,
-        "end": 213397
+        "text": " Ooh, thunderstruck",
+        "start": 171320,
+        "end": 174480
       }
     ]
   },
   {
-    "line_start": 213397,
-    "line_end": 220999,
+    "line_start": 185040,
+    "line_end": 187320,
     "words": [
       {
-        "text": "Yeah,",
-        "start": 213397,
-        "end": 214643
+        "text": " Yeah",
+        "start": 185040,
+        "end": 185620
       },
       {
-        "text": "them",
-        "start": 214643,
-        "end": 215888
+        "text": " I",
+        "start": 185900,
+        "end": 185900
       },
       {
-        "text": "ladies",
-        "start": 215888,
-        "end": 217445
+        "text": " was",
+        "start": 185900,
+        "end": 185900
       },
       {
-        "text": "were",
-        "start": 217445,
-        "end": 218691
+        "text": " shaking",
+        "start": 185900,
+        "end": 186040
       },
       {
-        "text": "too",
-        "start": 218691,
-        "end": 219754
+        "text": " at",
+        "start": 186040,
+        "end": 186340
       },
       {
-        "text": "kind",
-        "start": 219754,
-        "end": 220999
+        "text": " the",
+        "start": 186340,
+        "end": 186500
+      },
+      {
+        "text": " knees",
+        "start": 186500,
+        "end": 187320
       }
     ]
   },
   {
-    "line_start": 220999,
-    "line_end": 223653,
+    "line_start": 188620,
+    "line_end": 190720,
     "words": [
       {
-        "text": "You've",
-        "start": 220999,
-        "end": 222408
+        "text": " Could",
+        "start": 188620,
+        "end": 189200
       },
       {
-        "text": "been",
-        "start": 222408,
-        "end": 223653
+        "text": " I",
+        "start": 189200,
+        "end": 189400
+      },
+      {
+        "text": " come",
+        "start": 189400,
+        "end": 189660
+      },
+      {
+        "text": " again,",
+        "start": 189660,
+        "end": 189860
+      },
+      {
+        "text": " please? Ow",
+        "start": 189860,
+        "end": 190720
       }
     ]
   },
   {
-    "line_start": 223653,
-    "line_end": 225477,
+    "line_start": 224339,
+    "line_end": 230760,
     "words": [
       {
-        "text": "Thunderstruck",
-        "start": 223653,
-        "end": 225477
+        "text": " Thunderstruck",
+        "start": 224339,
+        "end": 228880
       }
     ]
   },
   {
-    "line_start": 225477,
-    "line_end": 227301,
+    "line_start": 230760,
+    "line_end": 233260,
     "words": [
       {
-        "text": "Thunderstruck",
-        "start": 225477,
-        "end": 227301
+        "text": " Thunderstruck",
+        "start": 230760,
+        "end": 233260
       }
     ]
   },
   {
-    "line_start": 227301,
-    "line_end": 232861,
+    "line_start": 233260,
+    "line_end": 236120,
     "words": [
       {
-        "text": "Yeah,",
-        "start": 227301,
-        "end": 228546
-      },
-      {
-        "text": "yeah,",
-        "start": 228546,
-        "end": 229792
-      },
-      {
-        "text": "yeah,",
-        "start": 229792,
-        "end": 231037
-      },
-      {
-        "text": "thunderstruck",
-        "start": 231037,
-        "end": 232861
+        "text": " Thunderstruck",
+        "start": 233260,
+        "end": 236120
       }
     ]
   },
   {
-    "line_start": 232861,
-    "line_end": 235748,
+    "line_start": 236120,
+    "line_end": 238640,
     "words": [
       {
-        "text": "Ooh,",
-        "start": 232861,
-        "end": 233924
+        "text": " Yeah,",
+        "start": 236120,
+        "end": 236120
       },
       {
-        "text": "thunderstruck",
-        "start": 233924,
-        "end": 235748
+        "text": " yeah,",
+        "start": 236260,
+        "end": 236480
+      },
+      {
+        "text": " yeah,",
+        "start": 236580,
+        "end": 236800
+      },
+      {
+        "text": " Thunderstruck",
+        "start": 236800,
+        "end": 236880
+      },
+      {
+        "text": " was",
+        "start": 236880,
+        "end": 237020
+      },
+      {
+        "text": " shaking",
+        "start": 237020,
+        "end": 237400
+      },
+      {
+        "text": " up",
+        "start": 237400,
+        "end": 238080
+      },
+      {
+        "text": " the",
+        "start": 238080,
+        "end": 238640
+      },
+      {
+        "text": " knees",
+        "start": 238640,
+        "end": 238640
       }
     ]
   },
   {
-    "line_start": 235748,
-    "line_end": 236993,
+    "line_start": 238640,
+    "line_end": 239620,
     "words": [
       {
-        "text": "Yeah",
-        "start": 235748,
-        "end": 236993
+        "text": " It's",
+        "start": 238640,
+        "end": 239000
+      },
+      {
+        "text": " a",
+        "start": 239000,
+        "end": 239080
+      },
+      {
+        "text": " pain",
+        "start": 239080,
+        "end": 239620
       }
     ]
   },
   {
-    "line_start": 236993,
-    "line_end": 243655,
+    "line_start": 240580,
+    "line_end": 242660,
     "words": [
       {
-        "text": "I",
-        "start": 236993,
-        "end": 237575
+        "text": " We",
+        "start": 240580,
+        "end": 241340
       },
       {
-        "text": "was",
-        "start": 237575,
-        "end": 238638
+        "text": " were",
+        "start": 241340,
+        "end": 241740
       },
       {
-        "text": "shaking",
-        "start": 238638,
-        "end": 240332
-      },
-      {
-        "text": "at",
-        "start": 240332,
-        "end": 241183
-      },
-      {
-        "text": "the",
-        "start": 241183,
-        "end": 242246
-      },
-      {
-        "text": "knees",
-        "start": 242246,
-        "end": 243655
+        "text": " given",
+        "start": 241740,
+        "end": 242660
       }
     ]
   },
   {
-    "line_start": 243655,
-    "line_end": 250705,
+    "line_start": 244180,
+    "line_end": 246820,
     "words": [
       {
-        "text": "Could",
-        "start": 243655,
-        "end": 245063
+        "text": " Yeah,",
+        "start": 244180,
+        "end": 244940
       },
       {
-        "text": "I",
-        "start": 245063,
-        "end": 245644
+        "text": " it's",
+        "start": 245340,
+        "end": 246060
       },
       {
-        "text": "come",
-        "start": 245644,
-        "end": 246890
+        "text": " a",
+        "start": 246060,
+        "end": 246160
       },
       {
-        "text": "again,",
-        "start": 246890,
-        "end": 248298
-      },
-      {
-        "text": "please?",
-        "start": 248298,
-        "end": 249855
-      },
-      {
-        "text": "Ow",
-        "start": 249855,
-        "end": 250705
+        "text": " pain",
+        "start": 246160,
+        "end": 246820
       }
     ]
   },
   {
-    "line_start": 250705,
-    "line_end": 252529,
+    "line_start": 247640,
+    "line_end": 249620,
     "words": [
       {
-        "text": "Thunderstruck",
-        "start": 250705,
-        "end": 252529
+        "text": " We",
+        "start": 247640,
+        "end": 248400
+      },
+      {
+        "text": " were",
+        "start": 248400,
+        "end": 248800
+      },
+      {
+        "text": " given",
+        "start": 248800,
+        "end": 249620
       }
     ]
   },
   {
-    "line_start": 252529,
-    "line_end": 254353,
+    "line_start": 250260,
+    "line_end": 253240,
     "words": [
       {
-        "text": "Thunderstruck",
-        "start": 252529,
-        "end": 254353
+        "text": " Thunder,",
+        "start": 250260,
+        "end": 250780
+      },
+      {
+        "text": " sun",
+        "start": 251060,
+        "end": 251940
+      },
+      {
+        "text": " at",
+        "start": 251940,
+        "end": 253080
+      },
+      {
+        "text": " the",
+        "start": 253080,
+        "end": 253240
+      },
+      {
+        "text": " ground",
+        "start": 253240,
+        "end": 253240
       }
     ]
   },
   {
-    "line_start": 254353,
-    "line_end": 259913,
+    "line_start": 253240,
+    "line_end": 255060,
     "words": [
       {
-        "text": "Yeah,",
-        "start": 254353,
-        "end": 255598
+        "text": " Yeah,",
+        "start": 253240,
+        "end": 253600
       },
       {
-        "text": "yeah,",
-        "start": 255598,
-        "end": 256844
+        "text": " yeah,",
+        "start": 253940,
+        "end": 254140
       },
       {
-        "text": "yeah,",
-        "start": 256844,
-        "end": 258089
+        "text": " yeah,",
+        "start": 254360,
+        "end": 254460
       },
       {
-        "text": "thunderstruck",
-        "start": 258089,
-        "end": 259913
+        "text": " they",
+        "start": 254460,
+        "end": 254460
+      },
+      {
+        "text": " were",
+        "start": 254460,
+        "end": 254640
+      },
+      {
+        "text": " our",
+        "start": 254640,
+        "end": 254840
+      },
+      {
+        "text": " friends",
+        "start": 254840,
+        "end": 255060
       }
     ]
   },
   {
-    "line_start": 259913,
-    "line_end": 261737,
+    "line_start": 255060,
+    "line_end": 256839,
     "words": [
       {
-        "text": "Thunderstruck",
-        "start": 259913,
-        "end": 261737
+        "text": " And",
+        "start": 255060,
+        "end": 255060
+      },
+      {
+        "text": " I",
+        "start": 255060,
+        "end": 255060
+      },
+      {
+        "text": " was",
+        "start": 255060,
+        "end": 255240
+      },
+      {
+        "text": " shaking",
+        "start": 255240,
+        "end": 255900
+      },
+      {
+        "text": " up",
+        "start": 255900,
+        "end": 255900
+      },
+      {
+        "text": " the",
+        "start": 255900,
+        "end": 256839
+      },
+      {
+        "text": " knees",
+        "start": 256839,
+        "end": 256839
       }
     ]
   },
   {
-    "line_start": 261737,
-    "line_end": 265473,
+    "line_start": 256839,
+    "line_end": 259019,
     "words": [
       {
-        "text": "Yeah,",
-        "start": 261737,
-        "end": 262982
+        "text": " Could",
+        "start": 256839,
+        "end": 257140
       },
       {
-        "text": "yeah,",
-        "start": 262982,
-        "end": 264228
+        "text": " I",
+        "start": 257140,
+        "end": 257360
       },
       {
-        "text": "yeah",
-        "start": 264228,
-        "end": 265473
+        "text": " come",
+        "start": 257360,
+        "end": 257480
+      },
+      {
+        "text": " in",
+        "start": 257480,
+        "end": 257680
+      },
+      {
+        "text": " please?",
+        "start": 257680,
+        "end": 259019
       }
     ]
   },
   {
-    "line_start": 265473,
-    "line_end": 270722,
+    "line_start": 263560,
+    "line_end": 271840,
     "words": [
       {
-        "text": "Said,",
-        "start": 265473,
-        "end": 266719
+        "text": " Yeah,",
+        "start": 263560,
+        "end": 264240
       },
       {
-        "text": "yeah,",
-        "start": 266719,
-        "end": 267964
+        "text": " yeah,",
+        "start": 265600,
+        "end": 265600
       },
       {
-        "text": "it's",
-        "start": 267964,
-        "end": 269028
+        "text": " yeah,",
+        "start": 265600,
+        "end": 265600
       },
       {
-        "text": "alright",
-        "start": 269028,
-        "end": 270722
+        "text": " they",
+        "start": 265600,
+        "end": 271840
+      },
+      {
+        "text": " were",
+        "start": 271840,
+        "end": 271840
+      },
+      {
+        "text": " our",
+        "start": 271840,
+        "end": 271840
+      },
+      {
+        "text": " friends",
+        "start": 271840,
+        "end": 271840
       }
     ]
   },
   {
-    "line_start": 270722,
-    "line_end": 274459,
+    "line_start": 271840,
+    "line_end": 272040,
     "words": [
       {
-        "text": "We're",
-        "start": 270722,
-        "end": 271968
+        "text": " And",
+        "start": 271840,
+        "end": 271840
       },
       {
-        "text": "doin'",
-        "start": 271968,
-        "end": 273213
+        "text": " I",
+        "start": 271840,
+        "end": 271840
       },
       {
-        "text": "fine",
-        "start": 273213,
-        "end": 274459
+        "text": " was",
+        "start": 271840,
+        "end": 271920
+      },
+      {
+        "text": " shaking",
+        "start": 271920,
+        "end": 271920
+      },
+      {
+        "text": " up",
+        "start": 271920,
+        "end": 271920
+      },
+      {
+        "text": " the",
+        "start": 271920,
+        "end": 272040
+      },
+      {
+        "text": " knees",
+        "start": 272040,
+        "end": 272040
       }
     ]
   },
   {
-    "line_start": 274459,
-    "line_end": 278462,
+    "line_start": 272040,
+    "line_end": 279820,
     "words": [
       {
-        "text": "Yeah,",
-        "start": 274459,
-        "end": 275705
+        "text": " Could",
+        "start": 272040,
+        "end": 272340
       },
       {
-        "text": "it's",
-        "start": 275705,
-        "end": 276768
+        "text": " I",
+        "start": 272340,
+        "end": 272420
       },
       {
-        "text": "alright",
-        "start": 276768,
-        "end": 278462
+        "text": " come",
+        "start": 272420,
+        "end": 273220
+      },
+      {
+        "text": " in",
+        "start": 273220,
+        "end": 278760
+      },
+      {
+        "text": " please?",
+        "start": 278760,
+        "end": 279820
       }
     ]
   },
   {
-    "line_start": 278462,
-    "line_end": 284295,
+    "line_start": 279940,
+    "line_end": 285040,
     "words": [
       {
-        "text": "We're",
-        "start": 278462,
-        "end": 279708
+        "text": " Yeah,",
+        "start": 279940,
+        "end": 280580
       },
       {
-        "text": "doin'",
-        "start": 279708,
-        "end": 280954
+        "text": " yeah,",
+        "start": 284980,
+        "end": 284980
       },
       {
-        "text": "fine,",
-        "start": 280954,
-        "end": 282199
+        "text": " yeah,",
+        "start": 284980,
+        "end": 284980
       },
       {
-        "text": "so",
-        "start": 282199,
-        "end": 283050
+        "text": " they",
+        "start": 285040,
+        "end": 285040
       },
       {
-        "text": "fine",
-        "start": 283050,
-        "end": 284295
+        "text": " were",
+        "start": 285040,
+        "end": 285040
+      },
+      {
+        "text": " our",
+        "start": 285040,
+        "end": 285040
+      },
+      {
+        "text": " friends",
+        "start": 285040,
+        "end": 285040
       }
     ]
   },
   {
-    "line_start": 284295,
-    "line_end": 286119,
+    "line_start": 292560,
+    "line_end": 293960,
     "words": [
       {
-        "text": "Thunderstruck",
-        "start": 284295,
-        "end": 286119
-      }
-    ]
-  },
-  {
-    "line_start": 286119,
-    "line_end": 291680,
-    "words": [
-      {
-        "text": "Yeah,",
-        "start": 286119,
-        "end": 287365
+        "text": " And",
+        "start": 292560,
+        "end": 293960
       },
       {
-        "text": "yeah,",
-        "start": 287365,
-        "end": 288610
+        "text": " I",
+        "start": 293960,
+        "end": 293960
       },
       {
-        "text": "yeah,",
-        "start": 288610,
-        "end": 289856
+        "text": " was",
+        "start": 293960,
+        "end": 293960
       },
       {
-        "text": "thunderstruck",
-        "start": 289856,
-        "end": 291680
-      }
-    ]
-  },
-  {
-    "line_start": 291680,
-    "line_end": 293503,
-    "words": [
-      {
-        "text": "Thunderstruck",
-        "start": 291680,
-        "end": 293503
-      }
-    ]
-  },
-  {
-    "line_start": 293503,
-    "line_end": 299064,
-    "words": [
-      {
-        "text": "Thunderstruck",
-        "start": 293503,
-        "end": 295327
+        "text": " shaking",
+        "start": 293960,
+        "end": 293960
       },
       {
-        "text": "(whoa,",
-        "start": 295327,
-        "end": 296572
+        "text": " up",
+        "start": 293960,
+        "end": 293960
       },
       {
-        "text": "baby,",
-        "start": 296572,
-        "end": 297818
+        "text": " the",
+        "start": 293960,
+        "end": 293960
       },
       {
-        "text": "baby)",
-        "start": 297818,
-        "end": 299064
-      }
-    ]
-  },
-  {
-    "line_start": 299064,
-    "line_end": 300887,
-    "words": [
-      {
-        "text": "Thunderstruck",
-        "start": 299064,
-        "end": 300887
-      }
-    ]
-  },
-  {
-    "line_start": 300887,
-    "line_end": 303541,
-    "words": [
-      {
-        "text": "You've",
-        "start": 300887,
-        "end": 302295
-      },
-      {
-        "text": "been",
-        "start": 302295,
-        "end": 303541
-      }
-    ]
-  },
-  {
-    "line_start": 303541,
-    "line_end": 308167,
-    "words": [
-      {
-        "text": "Thunderstruck",
-        "start": 303541,
-        "end": 305365
-      },
-      {
-        "text": "(ah-ah,",
-        "start": 305365,
-        "end": 306610
-      },
-      {
-        "text": "ah-ah-ah)",
-        "start": 306610,
-        "end": 308167
-      }
-    ]
-  },
-  {
-    "line_start": 308167,
-    "line_end": 312793,
-    "words": [
-      {
-        "text": "Thunderstruck",
-        "start": 308167,
-        "end": 309991
-      },
-      {
-        "text": "(ah-ah,",
-        "start": 309991,
-        "end": 311236
-      },
-      {
-        "text": "ah-ah-ah)",
-        "start": 311236,
-        "end": 312793
-      }
-    ]
-  },
-  {
-    "line_start": 312793,
-    "line_end": 319243,
-    "words": [
-      {
-        "text": "Thunderstruck",
-        "start": 312793,
-        "end": 314617
-      },
-      {
-        "text": "(ah-ah,",
-        "start": 314617,
-        "end": 315862
-      },
-      {
-        "text": "ah-ah-ah),",
-        "start": 315862,
-        "end": 317419
-      },
-      {
-        "text": "thunderstruck",
-        "start": 317419,
-        "end": 319243
-      }
-    ]
-  },
-  {
-    "line_start": 319243,
-    "line_end": 323720,
-    "words": [
-      {
-        "text": "You've",
-        "start": 319243,
-        "end": 320651
-      },
-      {
-        "text": "been",
-        "start": 320651,
-        "end": 321896
-      },
-      {
-        "text": "thunderstruck",
-        "start": 321896,
-        "end": 323720
+        "text": " knees",
+        "start": 293960,
+        "end": 293960
       }
     ]
   }
