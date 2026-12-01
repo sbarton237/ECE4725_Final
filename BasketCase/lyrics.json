@@ -1,376 +1,900 @@
 [
   {
-    "line_start": 0,
-    "line_end": 9783,
+    "line_start": 729,
+    "line_end": 4831,
     "words": [
-      {"text":"Do","start":0,"end":758},
-      {"text":"you","start":758,"end":1705},
-      {"text":"have","start":1705,"end":2814},
-      {"text":"the","start":2814,"end":3761},
-      {"text":"time","start":3761,"end":4870},
-      {"text":"to","start":4870,"end":5628},
-      {"text":"listen","start":5628,"end":7014},
-      {"text":"to","start":7014,"end":7772},
-      {"text":"me","start":7772,"end":8529},
-      {"text":"whine","start":8529,"end":9783}
+      {
+        "text": "Do",
+        "start": 729,
+        "end": 769
+      },
+      {
+        "text": "you",
+        "start": 809,
+        "end": 969
+      },
+      {
+        "text": "have",
+        "start": 1008,
+        "end": 1169
+      },
+      {
+        "text": "the",
+        "start": 1209,
+        "end": 1389
+      },
+      {
+        "text": "time",
+        "start": 1449,
+        "end": 2029
+      },
+      {
+        "text": "to",
+        "start": 2710,
+        "end": 3010
+      },
+      {
+        "text": "listen",
+        "start": 3070,
+        "end": 3710
+      },
+      {
+        "text": "to",
+        "start": 3730,
+        "end": 3950
+      },
+      {
+        "text": "me",
+        "start": 3990,
+        "end": 4230
+      },
+      {
+        "text": "whine",
+        "start": 4310,
+        "end": 4831
+      }
     ]
   },
   {
-    "line_start": 9783,
-    "line_end": 17931,
+    "line_start": 5551,
+    "line_end": 10813,
     "words": [
-      {"text":"About","start":9783,"end":11037},
-      {"text":"nothing","start":11037,"end":12546},
-      {"text":"and","start":12546,"end":13493},
-      {"text":"everything","start":13493,"end":15117},
-      {"text":"all","start":15117,"end":16064},
-      {"text":"at","start":16064,"end":16822},
-      {"text":"once?","start":16822,"end":17931}
+      {
+        "text": "About",
+        "start": 5551,
+        "end": 6251
+      },
+      {
+        "text": "nothing",
+        "start": 6291,
+        "end": 6811
+      },
+      {
+        "text": "and",
+        "start": 6971,
+        "end": 7111
+      },
+      {
+        "text": "everything",
+        "start": 7332,
+        "end": 8172
+      },
+      {
+        "text": "all",
+        "start": 8292,
+        "end": 9012
+      },
+      {
+        "text": "at",
+        "start": 9092,
+        "end": 9512
+      },
+      {
+        "text": "once?",
+        "start": 9893,
+        "end": 10813
+      }
     ]
   },
   {
-    "line_start": 17931,
-    "line_end": 22165,
+    "line_start": 11993,
+    "line_end": 20397,
     "words": [
-      {"text":"I","start":17931,"end":18448},
-      {"text":"am","start":18448,"end":19206},
-      {"text":"one","start":19206,"end":20153},
-      {"text":"of","start":20153,"end":20911},
-      {"text":"those","start":20911,"end":22165}
+      {
+        "text": "I",
+        "start": 11993,
+        "end": 12093
+      },
+      {
+        "text": "am",
+        "start": 12193,
+        "end": 12293
+      },
+      {
+        "text": "one",
+        "start": 12393,
+        "end": 12494
+      },
+      {
+        "text": "of",
+        "start": 12594,
+        "end": 12754
+      },
+      {
+        "text": "those",
+        "start": 12814,
+        "end": 13314
+      },
+      {
+        "text": "Melodramatic",
+        "start": 14034,
+        "end": 15535
+      },
+      {
+        "text": "fools,",
+        "start": 15635,
+        "end": 16114
+      },
+      {
+        "text": "Neurotic",
+        "start": 16875,
+        "end": 17876
+      },
+      {
+        "text": "to",
+        "start": 17916,
+        "end": 18096
+      },
+      {
+        "text": "the",
+        "start": 18136,
+        "end": 18416
+      },
+      {
+        "text": "bone,",
+        "start": 18476,
+        "end": 18796
+      },
+      {
+        "text": "No",
+        "start": 18836,
+        "end": 19096
+      },
+      {
+        "text": "doubt",
+        "start": 19156,
+        "end": 19556
+      },
+      {
+        "text": "about",
+        "start": 19636,
+        "end": 19996
+      },
+      {
+        "text": "it",
+        "start": 20116,
+        "end": 20397
+      }
     ]
   },
   {
-    "line_start": 22165,
-    "line_end": 25043,
+    "line_start": 20437,
+    "line_end": 22817,
     "words": [
-      {"text":"Melodramatic","start":22165,"end":23789},
-      {"text":"fools","start":23789,"end":25043}
+      {
+        "text": "Sometimes",
+        "start": 20437,
+        "end": 21097
+      },
+      {
+        "text": "I",
+        "start": 21197,
+        "end": 21277
+      },
+      {
+        "text": "give",
+        "start": 21297,
+        "end": 21617
+      },
+      {
+        "text": "myself",
+        "start": 21637,
+        "end": 22157
+      },
+      {
+        "text": "the",
+        "start": 22177,
+        "end": 22317
+      },
+      {
+        "text": "creeps",
+        "start": 22357,
+        "end": 22817
+      }
     ]
   },
   {
-    "line_start": 25043,
-    "line_end": 29481,
+    "line_start": 29059,
+    "line_end": 57459,
     "words": [
-      {"text":"Neurotic","start":25043,"end":26667},
-      {"text":"to","start":26667,"end":27424},
-      {"text":"the","start":27424,"end":28371},
-      {"text":"bone","start":28371,"end":29481}
+      {
+        "text": "Sometimes",
+        "start": 29059,
+        "end": 29399
+      },
+      {
+        "text": "my",
+        "start": 29459,
+        "end": 29760
+      },
+      {
+        "text": "mind",
+        "start": 29800,
+        "end": 30120
+      },
+      {
+        "text": "plays",
+        "start": 30180,
+        "end": 30440
+      },
+      {
+        "text": "tricks",
+        "start": 30480,
+        "end": 30860
+      },
+      {
+        "text": "on",
+        "start": 31261,
+        "end": 31661
+      },
+      {
+        "text": "me",
+        "start": 31741,
+        "end": 32241
+      },
+      {
+        "text": "It",
+        "start": 33062,
+        "end": 33182
+      },
+      {
+        "text": "all",
+        "start": 34123,
+        "end": 34483
+      },
+      {
+        "text": "keeps",
+        "start": 34523,
+        "end": 34803
+      },
+      {
+        "text": "adding",
+        "start": 34843,
+        "end": 35444
+      },
+      {
+        "text": "up",
+        "start": 35604,
+        "end": 35724
+      },
+      {
+        "text": "I",
+        "start": 35744,
+        "end": 35764
+      },
+      {
+        "text": "think",
+        "start": 35804,
+        "end": 35964
+      },
+      {
+        "text": "I'm",
+        "start": 36064,
+        "end": 36324
+      },
+      {
+        "text": "cracking",
+        "start": 36504,
+        "end": 37325
+      },
+      {
+        "text": "up",
+        "start": 37445,
+        "end": 37625
+      },
+      {
+        "text": "Am",
+        "start": 37765,
+        "end": 37865
+      },
+      {
+        "text": "I",
+        "start": 37985,
+        "end": 39807
+      },
+      {
+        "text": "just",
+        "start": 39847,
+        "end": 40127
+      },
+      {
+        "text": "paranoid?",
+        "start": 40187,
+        "end": 40968
+      },
+      {
+        "text": "Or",
+        "start": 41248,
+        "end": 41508
+      },
+      {
+        "text": "am",
+        "start": 41728,
+        "end": 42048
+      },
+      {
+        "text": "I",
+        "start": 42088,
+        "end": 42329
+      },
+      {
+        "text": "just",
+        "start": 42389,
+        "end": 43009
+      },
+      {
+        "text": "stoned?",
+        "start": 45291,
+        "end": 46932
+      },
+      {
+        "text": "I",
+        "start": 48173,
+        "end": 48313
+      },
+      {
+        "text": "went",
+        "start": 48373,
+        "end": 48713
+      },
+      {
+        "text": "to",
+        "start": 48993,
+        "end": 49254
+      },
+      {
+        "text": "a",
+        "start": 49354,
+        "end": 49474
+      },
+      {
+        "text": "shrink",
+        "start": 49554,
+        "end": 49954
+      },
+      {
+        "text": "To",
+        "start": 50634,
+        "end": 50935
+      },
+      {
+        "text": "analyze",
+        "start": 50955,
+        "end": 51495
+      },
+      {
+        "text": "my",
+        "start": 51735,
+        "end": 51815
+      },
+      {
+        "text": "dreams",
+        "start": 52056,
+        "end": 52716
+      },
+      {
+        "text": "She",
+        "start": 53376,
+        "end": 53737
+      },
+      {
+        "text": "says",
+        "start": 53817,
+        "end": 54177
+      },
+      {
+        "text": "it's",
+        "start": 54217,
+        "end": 54577
+      },
+      {
+        "text": "lack",
+        "start": 54757,
+        "end": 54958
+      },
+      {
+        "text": "of",
+        "start": 54978,
+        "end": 54998
+      },
+      {
+        "text": "sex",
+        "start": 55058,
+        "end": 55318
+      },
+      {
+        "text": "that's",
+        "start": 55418,
+        "end": 55658
+      },
+      {
+        "text": "bringing",
+        "start": 55798,
+        "end": 56118
+      },
+      {
+        "text": "me",
+        "start": 56299,
+        "end": 56879
+      },
+      {
+        "text": "down",
+        "start": 56959,
+        "end": 57459
+      }
     ]
   },
   {
-    "line_start": 29481,
-    "line_end": 33504,
+    "line_start": 59145,
+    "line_end": 85544,
     "words": [
-      {"text":"No","start":29481,"end":30238},
-      {"text":"doubt","start":30238,"end":31492},
-      {"text":"about","start":31492,"end":32746},
-      {"text":"it","start":32746,"end":33504}
+      {
+        "text": "I",
+        "start": 59145,
+        "end": 59686
+      },
+      {
+        "text": "went",
+        "start": 59986,
+        "end": 60166
+      },
+      {
+        "text": "to",
+        "start": 60226,
+        "end": 60366
+      },
+      {
+        "text": "a",
+        "start": 60406,
+        "end": 60566
+      },
+      {
+        "text": "whore",
+        "start": 60666,
+        "end": 60887
+      },
+      {
+        "text": "He",
+        "start": 60967,
+        "end": 61127
+      },
+      {
+        "text": "said,",
+        "start": 61547,
+        "end": 61907
+      },
+      {
+        "text": "my",
+        "start": 62007,
+        "end": 62328
+      },
+      {
+        "text": "life's",
+        "start": 62948,
+        "end": 63188
+      },
+      {
+        "text": "a",
+        "start": 63388,
+        "end": 63628
+      },
+      {
+        "text": "bore",
+        "start": 63669,
+        "end": 64009
+      },
+      {
+        "text": "So",
+        "start": 64289,
+        "end": 64688
+      },
+      {
+        "text": "quit",
+        "start": 64869,
+        "end": 65430
+      },
+      {
+        "text": "my",
+        "start": 65670,
+        "end": 66190
+      },
+      {
+        "text": "whining",
+        "start": 66410,
+        "end": 66551
+      },
+      {
+        "text": "'cause",
+        "start": 66691,
+        "end": 67031
+      },
+      {
+        "text": "it's",
+        "start": 67171,
+        "end": 67771
+      },
+      {
+        "text": "bringing",
+        "start": 70774,
+        "end": 71994
+      },
+      {
+        "text": "her",
+        "start": 72114,
+        "end": 72315
+      },
+      {
+        "text": "down",
+        "start": 72455,
+        "end": 73115
+      },
+      {
+        "text": "Sometimes",
+        "start": 73255,
+        "end": 73616
+      },
+      {
+        "text": "I",
+        "start": 75557,
+        "end": 75637
+      },
+      {
+        "text": "give",
+        "start": 76317,
+        "end": 76478
+      },
+      {
+        "text": "myself",
+        "start": 76538,
+        "end": 76818
+      },
+      {
+        "text": "the",
+        "start": 76998,
+        "end": 77138
+      },
+      {
+        "text": "creeps",
+        "start": 77198,
+        "end": 77378
+      },
+      {
+        "text": "Sometimes",
+        "start": 77558,
+        "end": 78159
+      },
+      {
+        "text": "my",
+        "start": 78239,
+        "end": 78379
+      },
+      {
+        "text": "mind",
+        "start": 78459,
+        "end": 78619
+      },
+      {
+        "text": "plays",
+        "start": 78739,
+        "end": 78939
+      },
+      {
+        "text": "tricks",
+        "start": 78959,
+        "end": 79199
+      },
+      {
+        "text": "on",
+        "start": 80881,
+        "end": 80941
+      },
+      {
+        "text": "me",
+        "start": 80981,
+        "end": 81061
+      },
+      {
+        "text": "It",
+        "start": 81081,
+        "end": 81241
+      },
+      {
+        "text": "all",
+        "start": 81601,
+        "end": 81741
+      },
+      {
+        "text": "keeps",
+        "start": 81821,
+        "end": 82041
+      },
+      {
+        "text": "adding",
+        "start": 82222,
+        "end": 82662
+      },
+      {
+        "text": "up",
+        "start": 83402,
+        "end": 83503
+      },
+      {
+        "text": "I",
+        "start": 83543,
+        "end": 83683
+      },
+      {
+        "text": "think",
+        "start": 83863,
+        "end": 84423
+      },
+      {
+        "text": "I'm",
+        "start": 84603,
+        "end": 84703
+      },
+      {
+        "text": "cracking",
+        "start": 85024,
+        "end": 85144
+      },
+      {
+        "text": "up",
+        "start": 85224,
+        "end": 85344
+      }
     ]
   },
   {
-    "line_start": 33504,
-    "line_end": 40474,
+    "line_start": 86086,
+    "line_end": 106564,
     "words": [
-      {"text":"Sometimes","start":33504,"end":35128},
-      {"text":"I","start":35128,"end":35645},
-      {"text":"give","start":35645,"end":36755},
-      {"text":"myself","start":36755,"end":38141},
-      {"text":"the","start":38141,"end":39088},
-      {"text":"creeps","start":39088,"end":40474}
+      {
+        "text": "Am",
+        "start": 86086,
+        "end": 86607
+      },
+      {
+        "text": "I",
+        "start": 86747,
+        "end": 86907
+      },
+      {
+        "text": "just",
+        "start": 86947,
+        "end": 87207
+      },
+      {
+        "text": "paranoid?",
+        "start": 87447,
+        "end": 87547
+      },
+      {
+        "text": "Huh",
+        "start": 87828,
+        "end": 88628
+      },
+      {
+        "text": "yeah,",
+        "start": 88668,
+        "end": 89189
+      },
+      {
+        "text": "yeah,",
+        "start": 89229,
+        "end": 89869
+      },
+      {
+        "text": "yeah,",
+        "start": 100139,
+        "end": 100599
+      },
+      {
+        "text": "(Ooh,",
+        "start": 100619,
+        "end": 101099
+      },
+      {
+        "text": "ooh)",
+        "start": 101119,
+        "end": 101280
+      },
+      {
+        "text": "Grasping",
+        "start": 101300,
+        "end": 101440
+      },
+      {
+        "text": "to",
+        "start": 101600,
+        "end": 102140
+      },
+      {
+        "text": "control",
+        "start": 102220,
+        "end": 104302
+      },
+      {
+        "text": "So",
+        "start": 104643,
+        "end": 104903
+      },
+      {
+        "text": "I",
+        "start": 104923,
+        "end": 104963
+      },
+      {
+        "text": "better",
+        "start": 105023,
+        "end": 105784
+      },
+      {
+        "text": "hold",
+        "start": 105904,
+        "end": 106424
+      },
+      {
+        "text": "on",
+        "start": 106524,
+        "end": 106564
+      }
     ]
   },
   {
-    "line_start": 40474,
-    "line_end": 48121,
+    "line_start": 133651,
+    "line_end": 146120,
     "words": [
-      {"text":"Sometimes","start":40474,"end":42098},
-      {"text":"my","start":42098,"end":42856},
-      {"text":"mind","start":42856,"end":43965},
-      {"text":"plays","start":43965,"end":45219},
-      {"text":"tricks","start":45219,"end":46606},
-      {"text":"on","start":46606,"end":47363},
-      {"text":"me","start":47363,"end":48121}
-    ]
-  },
-  {
-    "line_start": 48121,
-    "line_end": 53223,
-    "words": [
-      {"text":"It","start":48121,"end":48878},
-      {"text":"all","start":48878,"end":49825},
-      {"text":"keeps","start":49825,"end":51079},
-      {"text":"adding","start":51079,"end":52466},
-      {"text":"up","start":52466,"end":53223}
-    ]
-  },
-  {
-    "line_start": 53223,
-    "line_end": 58134,
-    "words": [
-      {"text":"I","start":53223,"end":53741},
-      {"text":"think","start":53741,"end":54995},
-      {"text":"I'm","start":54995,"end":55753},
-      {"text":"cracking","start":55753,"end":57377},
-      {"text":"up","start":57377,"end":58134}
-    ]
-  },
-  {
-    "line_start": 58134,
-    "line_end": 62143,
-    "words": [
-      {"text":"Am","start":58134,"end":58892},
-      {"text":"I","start":58892,"end":59409},
-      {"text":"just","start":59409,"end":60519},
-      {"text":"paranoid?","start":60519,"end":62143}
-    ]
-  },
-  {
-    "line_start": 62143,
-    "line_end": 66671,
-    "words": [
-      {"text":"Or","start":62143,"end":62900},
-      {"text":"am","start":62900,"end":63658},
-      {"text":"I","start":63658,"end":64175},
-      {"text":"just","start":64175,"end":65284},
-      {"text":"stoned?","start":65284,"end":66671}
-    ]
-  },
-  {
-    "line_start": 66671,
-    "line_end": 70959,
-    "words": [
-      {"text":"I","start":66671,"end":67188},
-      {"text":"went","start":67188,"end":68298},
-      {"text":"to","start":68298,"end":69055},
-      {"text":"a","start":69055,"end":69573},
-      {"text":"shrink","start":69573,"end":70959}
-    ]
-  },
-  {
-    "line_start": 70959,
-    "line_end": 75370,
-    "words": [
-      {"text":"To","start":70959,"end":71717},
-      {"text":"analyze","start":71717,"end":73226},
-      {"text":"my","start":73226,"end":73983},
-      {"text":"dreams","start":73983,"end":75370}
-    ]
-  },
-  {
-    "line_start": 75370,
-    "line_end": 85931,
-    "words": [
-      {"text":"She","start":75370,"end":76317},
-      {"text":"says","start":76317,"end":77426},
-      {"text":"it's","start":77426,"end":78373},
-      {"text":"lack","start":78373,"end":79482},
-      {"text":"of","start":79482,"end":80240},
-      {"text":"sex","start":80240,"end":81186},
-      {"text":"that's","start":81186,"end":82440},
-      {"text":"bringing","start":82440,"end":84064},
-      {"text":"me","start":84064,"end":84822},
-      {"text":"down","start":84822,"end":85931}
-    ]
-  },
-  {
-    "line_start": 85931,
-    "line_end": 90087,
-    "words": [
-      {"text":"I","start":85931,"end":86449},
-      {"text":"went","start":86449,"end":87558},
-      {"text":"to","start":87558,"end":88316},
-      {"text":"a","start":88316,"end":88833},
-      {"text":"whore","start":88833,"end":90087}
-    ]
-  },
-  {
-    "line_start": 90087,
-    "line_end": 95593,
-    "words": [
-      {"text":"He","start":90087,"end":90845},
-      {"text":"said","start":90845,"end":91954},
-      {"text":"my","start":91954,"end":92712},
-      {"text":"life's","start":92712,"end":93966},
-      {"text":"a","start":93966,"end":94483},
-      {"text":"bore","start":94483,"end":95593}
-    ]
-  },
-  {
-    "line_start": 95593,
-    "line_end": 105607,
-    "words": [
-      {"text":"So","start":95593,"end":96350},
-      {"text":"quit","start":96350,"end":97459},
-      {"text":"my","start":97459,"end":98217},
-      {"text":"whining","start":98217,"end":99726},
-      {"text":"'cause","start":99726,"end":100980},
-      {"text":"it's","start":100980,"end":101927},
-      {"text":"bringing","start":101927,"end":103551},
-      {"text":"her","start":103551,"end":104498},
-      {"text":"down","start":104498,"end":105607}
-    ]
-  },
-  {
-    "line_start": 105607,
-    "line_end": 112577,
-    "words": [
-      {"text":"Sometimes","start":105607,"end":107231},
-      {"text":"I","start":107231,"end":107749},
-      {"text":"give","start":107749,"end":108858},
-      {"text":"myself","start":108858,"end":110244},
-      {"text":"the","start":110244,"end":111191},
-      {"text":"creeps","start":111191,"end":112577}
-    ]
-  },
-  {
-    "line_start": 112577,
-    "line_end": 120224,
-    "words": [
-      {"text":"Sometimes","start":112577,"end":114201},
-      {"text":"my","start":114201,"end":114959},
-      {"text":"mind","start":114959,"end":116068},
-      {"text":"plays","start":116068,"end":117322},
-      {"text":"tricks","start":117322,"end":118709},
-      {"text":"on","start":118709,"end":119466},
-      {"text":"me","start":119466,"end":120224}
-    ]
-  },
-  {
-    "line_start": 120224,
-    "line_end": 125327,
-    "words": [
-      {"text":"It","start":120224,"end":120982},
-      {"text":"all","start":120982,"end":121929},
-      {"text":"keeps","start":121929,"end":123183},
-      {"text":"adding","start":123183,"end":124569},
-      {"text":"up","start":124569,"end":125327}
-    ]
-  },
-  {
-    "line_start": 125327,
-    "line_end": 130237,
-    "words": [
-      {"text":"I","start":125327,"end":125844},
-      {"text":"think","start":125844,"end":127098},
-      {"text":"I'm","start":127098,"end":127856},
-      {"text":"cracking","start":127856,"end":129480},
-      {"text":"up","start":129480,"end":130237}
-    ]
-  },
-  {
-    "line_start": 130237,
-    "line_end": 134246,
-    "words": [
-      {"text":"Am","start":130237,"end":130995},
-      {"text":"I","start":130995,"end":131512},
-      {"text":"just","start":131512,"end":132622},
-      {"text":"paranoid?","start":132622,"end":134246}
-    ]
-  },
-  {
-    "line_start": 134246,
-    "line_end": 138520,
-    "words": [
-      {"text":"Huh","start":134246,"end":135193},
-      {"text":"yeah,","start":135193,"end":136302},
-      {"text":"yeah,","start":136302,"end":137411},
-      {"text":"yeah","start":137411,"end":138520}
-    ]
-  },
-  {
-    "line_start": 138520,
-    "line_end": 140414,
-    "words": [
-      {"text":"(Ooh,","start":138520,"end":139467},
-      {"text":"ooh)","start":139467,"end":140414}
-    ]
-  },
-  {
-    "line_start": 140414,
-    "line_end": 144305,
-    "words": [
-      {"text":"Grasping","start":140414,"end":142038},
-      {"text":"to","start":142038,"end":142796},
-      {"text":"control","start":142796,"end":144305}
-    ]
-  },
-  {
-    "line_start": 144305,
-    "line_end": 148833,
-    "words": [
-      {"text":"So","start":144305,"end":145062},
-      {"text":"I","start":145062,"end":145580},
-      {"text":"better","start":145580,"end":146966},
-      {"text":"hold","start":146966,"end":148075},
-      {"text":"on","start":148075,"end":148833}
-    ]
-  },
-  {
-    "line_start": 148833,
-    "line_end": 155803,
-    "words": [
-      {"text":"Sometimes","start":148833,"end":150457},
-      {"text":"I","start":150457,"end":150975},
-      {"text":"give","start":150975,"end":152084},
-      {"text":"myself","start":152084,"end":153470},
-      {"text":"the","start":153470,"end":154417},
-      {"text":"creeps","start":154417,"end":155803}
-    ]
-  },
-  {
-    "line_start": 155803,
-    "line_end": 163450,
-    "words": [
-      {"text":"Sometimes","start":155803,"end":157427},
-      {"text":"my","start":157427,"end":158185},
-      {"text":"mind","start":158185,"end":159294},
-      {"text":"plays","start":159294,"end":160548},
-      {"text":"tricks","start":160548,"end":161935},
-      {"text":"on","start":161935,"end":162692},
-      {"text":"me","start":162692,"end":163450}
-    ]
-  },
-  {
-    "line_start": 163450,
-    "line_end": 168553,
-    "words": [
-      {"text":"It","start":163450,"end":164208},
-      {"text":"all","start":164208,"end":165154},
-      {"text":"keeps","start":165154,"end":166409},
-      {"text":"adding","start":166409,"end":167795},
-      {"text":"up","start":167795,"end":168553}
-    ]
-  },
-  {
-    "line_start": 168553,
-    "line_end": 173463,
-    "words": [
-      {"text":"I","start":168553,"end":169070},
-      {"text":"think","start":169070,"end":170324},
-      {"text":"I'm","start":170324,"end":171082},
-      {"text":"cracking","start":171082,"end":172706},
-      {"text":"up","start":172706,"end":173463}
-    ]
-  },
-  {
-    "line_start": 173463,
-    "line_end": 177472,
-    "words": [
-      {"text":"Am","start":173463,"end":174221},
-      {"text":"I","start":174221,"end":174738},
-      {"text":"just","start":174738,"end":175848},
-      {"text":"paranoid?","start":175848,"end":177472}
-    ]
-  },
-  {
-    "line_start": 177472,
-    "line_end": 182000,
-    "words": [
-      {"text":"Or","start":177472,"end":178229},
-      {"text":"am","start":178229,"end":178987},
-      {"text":"I","start":178987,"end":179504},
-      {"text":"just","start":179504,"end":180614},
-      {"text":"stoned?","start":180614,"end":182000}
+      {
+        "text": "Sometimes",
+        "start": 133651,
+        "end": 134152
+      },
+      {
+        "text": "my",
+        "start": 134192,
+        "end": 134472
+      },
+      {
+        "text": "mind",
+        "start": 134532,
+        "end": 134752
+      },
+      {
+        "text": "plays",
+        "start": 134872,
+        "end": 135092
+      },
+      {
+        "text": "tricks",
+        "start": 135172,
+        "end": 135432
+      },
+      {
+        "text": "on",
+        "start": 135753,
+        "end": 135913
+      },
+      {
+        "text": "me",
+        "start": 136433,
+        "end": 136573
+      },
+      {
+        "text": "It",
+        "start": 138254,
+        "end": 138414
+      },
+      {
+        "text": "all",
+        "start": 138495,
+        "end": 138615
+      },
+      {
+        "text": "keeps",
+        "start": 138715,
+        "end": 139115
+      },
+      {
+        "text": "adding",
+        "start": 139155,
+        "end": 139695
+      },
+      {
+        "text": "up",
+        "start": 139795,
+        "end": 139896
+      },
+      {
+        "text": "I",
+        "start": 140576,
+        "end": 140856
+      },
+      {
+        "text": "think",
+        "start": 141136,
+        "end": 141597
+      },
+      {
+        "text": "I'm",
+        "start": 141697,
+        "end": 141837
+      },
+      {
+        "text": "cracking",
+        "start": 142738,
+        "end": 142818
+      },
+      {
+        "text": "up",
+        "start": 143218,
+        "end": 143438
+      },
+      {
+        "text": "Am",
+        "start": 143658,
+        "end": 143738
+      },
+      {
+        "text": "I",
+        "start": 143938,
+        "end": 144038
+      },
+      {
+        "text": "just",
+        "start": 144118,
+        "end": 144319
+      },
+      {
+        "text": "paranoid?",
+        "start": 144439,
+        "end": 144679
+      },
+      {
+        "text": "Or",
+        "start": 144799,
+        "end": 145379
+      },
+      {
+        "text": "am",
+        "start": 145459,
+        "end": 145640
+      },
+      {
+        "text": "I",
+        "start": 145640,
+        "end": 145760
+      },
+      {
+        "text": "just",
+        "start": 145760,
+        "end": 145920
+      },
+      {
+        "text": "stoned",
+        "start": 146020,
+        "end": 146120
+      }
     ]
   }
 ]
