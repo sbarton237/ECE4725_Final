@@ -44,85 +44,6 @@ lcd.fill((0, 0, 0))
 clock = pygame.time.Clock()
 font = pygame.font.Font(None, 30)
 
-def on_up(channel):
-    global start, song, karaoke
-    print("27")
-    #print("song: " + songs.get(song))
-    
-    if not start: #currently in selection
-        if song == 0:
-            song = 4
-        else:
-            song -= 1	
-        #print("song: " + songs.get(song))
-
-    else:
-        if karaoke: #need to set to not karaoke
-            #parts.append("vocals")
-            channels.get(song)["vocals"].set_volume(1.0)
-            karaoke = False
-        else: #need to set to karaoke
-            channels.get(song)["vocals"].set_volume(0.0)
-            #parts.remove("vocals")
-            karaoke = True
-
-def on_down(channel):
-
-    global start, song, karaoke, pause, song_start_time, paused_time
-    print(23)
-    #print("song: " + songs.get(song))
-
-    if not start:
-        if song == 4:
-            song = 0
-        else:
-             song += 1
-        #print("song: " + songs.get(song))
-    else:
-        if karaoke:
-            karaoke = False
-            channels.get(song)["vocals"].set_volume(1.0)
-            #parts.append("vocals")
-        for p in parts:
-            channels.get(song)[p].stop()
-        pause = False
-        start = False
-        song_start_time = 0
-        paused_time = 0
-
-def on_pause(channel):
-    global start, pause, song_start_time, paused_time
-    print("22")
-    if not start: #we are starting the song
-        for p in parts:
-            channels.get(song)[p].play(sounds.get(song)[p])
-        song_start_time = pygame.time.get_ticks()
-        paused_time = 0
-        start = True
-        pause = False
-        print("starting song: " + songs.get(song))
-        return
-
-    if pause: #if currently paused
-        pygame.mixer.unpause()
-        song_start_time += pygame.time.get_ticks() - paused_time
-        pause = False
-    else:
-        pygame.mixer.pause()
-        paused_time = pygame.time.get_ticks()
-        pause = True
-        
-def on_quit(channel):
-    global run
-    print("17")
-    print("quit pressed")
-    run = False
-
-GPIO.add_event_detect(UP_PIN, GPIO.FALLING, callback=on_up, bouncetime=300)
-GPIO.add_event_detect(DOWN_PIN, GPIO.FALLING, callback=on_down, bouncetime=300)
-GPIO.add_event_detect(PAUSE_PIN, GPIO.FALLING, callback=on_pause, bouncetime=300)
-GPIO.add_event_detect(QUIT_PIN, GPIO.FALLING, callback=on_quit, bouncetime=300)
-
 with open(dir + songs.get(0) + "/lyrics.json") as f:
     lyrics0 = json.load(f)
 with open(dir + songs.get(1) + "/lyrics.json") as f:
@@ -205,6 +126,86 @@ for i, p in enumerate(parts):
 
 channels = {0: channels0, 1: channels1, 2: channels2, 3: channels3, 4: channels4}
 sounds = {0: sounds0, 1: sounds1, 2: sounds2, 3: sounds3, 4: sounds4}
+
+def on_up(channel):
+    global start, song, karaoke
+    print("27")
+    #print("song: " + songs.get(song))
+    
+    if not start: #currently in selection
+        if song == 0:
+            song = 4
+        else:
+            song -= 1	
+        #print("song: " + songs.get(song))
+
+    else:
+        if karaoke: #need to set to not karaoke
+            #parts.append("vocals")
+            channels.get(song)["vocals"].set_volume(1.0)
+            karaoke = False
+        else: #need to set to karaoke
+            channels.get(song)["vocals"].set_volume(0.0)
+            #parts.remove("vocals")
+            karaoke = True
+
+def on_down(channel):
+
+    global start, song, karaoke, pause, song_start_time, paused_time
+    print(23)
+    #print("song: " + songs.get(song))
+
+    if not start:
+        if song == 4:
+            song = 0
+        else:
+             song += 1
+        #print("song: " + songs.get(song))
+    else:
+        if karaoke:
+            karaoke = False
+            channels.get(song)["vocals"].set_volume(1.0)
+            #parts.append("vocals")
+        for p in parts:
+            channels.get(song)[p].stop()
+        pause = False
+        start = False
+        song_start_time = 0
+        paused_time = 0
+
+def on_pause(channel):
+    global start, pause, song_start_time, paused_time
+    print("22")
+    if not start: #we are starting the song
+        for p in parts:
+            channels.get(song)[p].play(sounds.get(song)[p])
+        song_start_time = pygame.time.get_ticks()
+        paused_time = 0
+        start = True
+        pause = False
+        print("starting song: " + songs.get(song))
+        return
+
+    if pause: #if currently paused
+        pygame.mixer.unpause()
+        song_start_time += pygame.time.get_ticks() - paused_time
+        pause = False
+    else:
+        pygame.mixer.pause()
+        paused_time = pygame.time.get_ticks()
+        pause = True
+        
+def on_quit(channel):
+    global run
+    print("17")
+    print("quit pressed")
+    run = False
+
+GPIO.add_event_detect(UP_PIN, GPIO.FALLING, callback=on_up, bouncetime=300)
+GPIO.add_event_detect(DOWN_PIN, GPIO.FALLING, callback=on_down, bouncetime=300)
+GPIO.add_event_detect(PAUSE_PIN, GPIO.FALLING, callback=on_pause, bouncetime=300)
+GPIO.add_event_detect(QUIT_PIN, GPIO.FALLING, callback=on_quit, bouncetime=300)
+
 
 try:
     while run:
