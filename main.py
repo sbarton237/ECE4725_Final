@@ -4,7 +4,7 @@ import pygame
 import json
 import RPi.GPIO as GPIO
 
-import matrix
+#import matrix
 
 dir = "/home/pi/Final/"
 
@@ -217,7 +217,7 @@ try:
             else:
                 current_time = paused_time - song_start_time
                 
-            matrix.draw(sounds.get(song), current_time, karaoke)
+            #matrix.draw(sounds.get(song), current_time, karaoke)
             
             lines = lines_dict.get(song)
             active_line = None
@@ -241,13 +241,13 @@ try:
                 song_start_time = 0
                 paused_time = 0
         else:
-            matrix.clear()
+            #matrix.clear()
             text = font.render(songs.get(song), True, WHITE)
             rect = text.get_rect(center=(160, 120))
             lcd.blit(text, rect)
         pygame.display.flip()
         clock.tick(60)
 finally:
-    matrix.clear()
+    #matrix.clear()
     pygame.mixer.quit()
     GPIO.cleanup()
