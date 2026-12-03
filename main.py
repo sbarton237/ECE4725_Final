@@ -78,13 +78,14 @@ def make_lines(lyrics, font, screen_width, y_pos):
         current_y = 80
 
         for w_data in words_data:
-            w_data["pos"] = (current_x, current_y)
-            current_x += w_data["width"]
-            if current_x > screen_width - 10:
+            t = current_x + w_data["width"]
+            if t > screen_width - 10:
                 current_x = 10
                 current_y += 40
+            w_data["pos"] = (current_x, current_y)
+            current_x += w_data["width"]
         done_lines.append({"start": line["line_start"], "end": line["line_end"], "words": words_data})
-
+		
     return done_lines
 
 lines0 = make_lines(lyrics0, font, 320, 105)
