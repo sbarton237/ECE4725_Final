@@ -98,7 +98,7 @@
   },
   {
     "line_start": 10800,
-    "line_end": 16000,
+    "line_end": 13660,
     "words": [
       {
         "text": " I",
@@ -124,7 +124,13 @@
         "text": " those",
         "start": 12660,
         "end": 13660
-      },
+      }
+    ]
+  },
+  {
+    "line_start": 13660,
+    "line_end": 16000,
+    "words": [
       {
         "text": " melodramatic",
         "start": 13660,
@@ -139,7 +145,7 @@
   },
   {
     "line_start": 16540,
-    "line_end": 20360,
+    "line_end": 18980,
     "words": [
       {
         "text": " Neurotic",
@@ -160,7 +166,13 @@
         "text": " bone",
         "start": 18320,
         "end": 18980
-      },
+      }
+    ]
+  },
+  {
+    "line_start": 18980,
+    "line_end": 20360,
+    "words": [
       {
         "text": " No doubt",
         "start": 18980,
@@ -430,7 +442,7 @@
         "end": 52220
       },
       {
-        "text": " dreams?",
+        "text": " dreams",
         "start": 52220,
         "end": 52720
       }
