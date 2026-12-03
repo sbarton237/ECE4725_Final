@@ -1,7 +1,7 @@
 [
   {
     "line_start": 0,
-    "line_end": 3040,
+    "line_end": 5900,
     "words": [
       {
         "text": " Is",
@@ -27,13 +27,7 @@
         "text": " life?",
         "start": 2220,
         "end": 3040
-      }
-    ]
-  },
-  {
-    "line_start": 4240,
-    "line_end": 5900,
-    "words": [
+      },
       {
         "text": " Is",
         "start": 4240,
@@ -58,7 +52,7 @@
   },
   {
     "line_start": 7420,
-    "line_end": 10140,
+    "line_end": 13340,
     "words": [
       {
         "text": " Caught",
@@ -79,13 +73,7 @@
         "text": " landslide,",
         "start": 8680,
         "end": 10140
-      }
-    ]
-  },
-  {
-    "line_start": 10140,
-    "line_end": 13340,
-    "words": [
+      },
       {
         "text": " no",
         "start": 10140,
@@ -110,7 +98,7 @@
   },
   {
     "line_start": 14820,
-    "line_end": 17540,
+    "line_end": 21920,
     "words": [
       {
         "text": " Open",
@@ -126,14 +114,7 @@
         "text": " eyes,",
         "start": 16079,
         "end": 17540
-      }
-    ]
-  },
-  {
-    "line_start": 17540,
-    "line_end": 21920,
-    "words": [
-      {
+      },{
         "text": " look",
         "start": 17540,
         "end": 18260
@@ -172,7 +153,7 @@
   },
   {
     "line_start": 24440,
-    "line_end": 27520,
+    "line_end": 30260,
     "words": [
       {
         "text": " I'm",
@@ -190,16 +171,10 @@
         "end": 26480
       },
       {
-        "text": " poor boy",
+        "text": " poor boy,",
         "start": 26480,
         "end": 27520
-      }
-    ]
-  },
-  {
-    "line_start": 27520,
-    "line_end": 30260,
-    "words": [
+      },
       {
         "text": " I need",
         "start": 27520,
@@ -219,7 +194,7 @@
   },
   {
     "line_start": 30720,
-    "line_end": 33180,
+    "line_end": 34760,
     "words": [
       {
         "text": " Because",
@@ -240,13 +215,7 @@
         "text": " come,",
         "start": 32600,
         "end": 33180
-      }
-    ]
-  },
-  {
-    "line_start": 33480,
-    "line_end": 38440,
-    "words": [
+      },
       {
         "text": " easy",
         "start": 33480,
@@ -256,7 +225,13 @@
         "text": " go",
         "start": 34180,
         "end": 34760
-      },
+      }
+    ]
+  },
+  {
+    "line_start": 35100,
+    "line_end": 38440,
+    "words": [
       {
         "text": " Little",
         "start": 35100,
@@ -281,7 +256,7 @@
   },
   {
     "line_start": 38440,
-    "line_end": 41620,
+    "line_end": 55140,
     "words": [
       {
         "text": " Any way",
@@ -302,13 +277,7 @@
         "text": " blows",
         "start": 40780,
         "end": 41620
-      }
-    ]
-  },
-  {
-    "line_start": 41620,
-    "line_end": 46420,
-    "words": [
+      },
       {
         "text": " doesn't",
         "start": 41620,
@@ -333,13 +302,7 @@
         "text": " me,",
         "start": 45300,
         "end": 46420
-      }
-    ]
-  },
-  {
-    "line_start": 46420,
-    "line_end": 55140,
-    "words": [
+      },
       {
         "text": " to",
         "start": 46420,
@@ -385,7 +348,7 @@
   },
   {
     "line_start": 60960,
-    "line_end": 64519,
+    "line_end": 67420,
     "words": [
       {
         "text": " Put",
@@ -416,13 +379,7 @@
         "text": " head,",
         "start": 63720,
         "end": 64519
-      }
-    ]
-  },
-  {
-    "line_start": 64519,
-    "line_end": 67420,
-    "words": [
+      },
       {
         "text": " pulled",
         "start": 64519,
@@ -457,19 +414,13 @@
   },
   {
     "line_start": 68420,
-    "line_end": 69480,
+    "line_end": 74160,
     "words": [
       {
         "text": " Mama,",
         "start": 68420,
         "end": 69480
-      }
-    ]
-  },
-  {
-    "line_start": 71360,
-    "line_end": 74160,
-    "words": [
+      },
       {
         "text": " life",
         "start": 71360,
@@ -545,19 +496,18 @@
   },
   {
     "line_start": 81840,
-    "line_end": 83060,
+    "line_end": 91600,
     "words": [
       {
         "text": " Mama,",
         "start": 81840,
         "end": 83060
-      }
-    ]
-  },
-  {
-    "line_start": 87950,
-    "line_end": 91600,
-    "words": [
+      },
+      {
+        "text": " ooh,",
+        "start": 83060,
+        "end": 87950
+      },
       {
         "text": " didn't",
         "start": 87950,
@@ -638,7 +588,7 @@
   },
   {
     "line_start": 96930,
-    "line_end": 100160,
+    "line_end": 104340,
     "words": [
       {
         "text": " Carry",
@@ -659,13 +609,7 @@
         "text": " on",
         "start": 99200,
         "end": 100160
-      }
-    ]
-  },
-  {
-    "line_start": 100160,
-    "line_end": 104340,
-    "words": [
+      },
       {
         "text": " as",
         "start": 100160,
@@ -695,7 +639,7 @@
   },
   {
     "line_start": 113680,
-    "line_end": 115480,
+    "line_end": 120460,
     "words": [
       {
         "text": " Too",
@@ -706,13 +650,7 @@
         "text": " late,",
         "start": 114880,
         "end": 115480
-      }
-    ]
-  },
-  {
-    "line_start": 117160,
-    "line_end": 120460,
-    "words": [
+      },
       {
         "text": " my",
         "start": 117160,
@@ -737,7 +675,7 @@
   },
   {
     "line_start": 120460,
-    "line_end": 123240,
+    "line_end": 127260,
     "words": [
       {
         "text": " Sends",
@@ -763,13 +701,7 @@
         "text": " spine,",
         "start": 122600,
         "end": 123240
-      }
-    ]
-  },
-  {
-    "line_start": 123240,
-    "line_end": 127260,
-    "words": [
+      },
       {
         "text": " body's",
         "start": 123240,
@@ -799,7 +731,7 @@
   },
   {
     "line_start": 128100,
-    "line_end": 130139,
+    "line_end": 133060,
     "words": [
       {
         "text": " Goodbye,",
@@ -810,13 +742,7 @@
         "text": " everybody,",
         "start": 128680,
         "end": 130139
-      }
-    ]
-  },
-  {
-    "line_start": 130920,
-    "line_end": 133060,
-    "words": [
+      },
       {
         "text": " I've",
         "start": 130920,
@@ -841,7 +767,7 @@
   },
   {
     "line_start": 134180,
-    "line_end": 138220,
+    "line_end": 140360,
     "words": [
       {
         "text": " Gotta",
@@ -872,13 +798,7 @@
         "text": " and",
         "start": 137020,
         "end": 138220
-      }
-    ]
-  },
-  {
-    "line_start": 138220,
-    "line_end": 140360,
-    "words": [
+      },
       {
         "text": " face",
         "start": 138220,
@@ -1038,7 +958,7 @@
   },
   {
     "line_start": 188280,
-    "line_end": 189900,
+    "line_end": 191780,
     "words": [
       {
         "text": " Scaramouche,",
@@ -1049,13 +969,7 @@
         "text": " Scaramouche,",
         "start": 189200,
         "end": 189900
-      }
-    ]
-  },
-  {
-    "line_start": 189900,
-    "line_end": 191780,
-    "words": [
+      },
       {
         "text": " will",
         "start": 189900,
@@ -1085,7 +999,7 @@
   },
   {
     "line_start": 191900,
-    "line_end": 193120,
+    "line_end": 194680,
     "words": [
       {
         "text": " Thunderbolt",
@@ -1098,18 +1012,12 @@
         "end": 192600
       },
       {
-        "text": " lightning",
+        "text": " lightning,",
         "start": 192600,
         "end": 193120
-      }
-    ]
-  },
-  {
-    "line_start": 193120,
-    "line_end": 194680,
-    "words": [
+      },
       {
-        "text": " very",
+        "text": " very,",
         "start": 193120,
         "end": 193720
       },
@@ -1119,7 +1027,7 @@
         "end": 194000
       },
       {
-        "text": " frightening",
+        "text": " frightening me",
         "start": 194000,
         "end": 194680
       }
@@ -1276,7 +1184,7 @@
   },
   {
     "line_start": 212900,
-    "line_end": 213800,
+    "line_end": 215920,
     "words": [
       {
         "text": " Easy",
@@ -1287,13 +1195,7 @@
         "text": " come,",
         "start": 213460,
         "end": 213800
-      }
-    ]
-  },
-  {
-    "line_start": 213800,
-    "line_end": 214560,
-    "words": [
+      },
       {
         "text": " easy",
         "start": 213800,
@@ -1303,13 +1205,7 @@
         "text": " go,",
         "start": 214280,
         "end": 214560
-      }
-    ]
-  },
-  {
-    "line_start": 214560,
-    "line_end": 215920,
-    "words": [
+      },
       {
         "text": " will",
         "start": 214560,
@@ -1350,19 +1246,13 @@
   },
   {
     "line_start": 217040,
-    "line_end": 217560,
+    "line_end": 219780,
     "words": [
       {
         "text": " No,",
         "start": 217040,
         "end": 217560
-      }
-    ]
-  },
-  {
-    "line_start": 217560,
-    "line_end": 218980,
-    "words": [
+      },
       {
         "text": " we",
         "start": 217560,
@@ -1392,13 +1282,7 @@
         "text": " go",
         "start": 218700,
         "end": 218980
-      }
-    ]
-  },
-  {
-    "line_start": 218980,
-    "line_end": 219780,
-    "words": [
+      },
       {
         "text": " (let",
         "start": 218980,
@@ -1429,10 +1313,10 @@
   },
   {
     "line_start": 221000,
-    "line_end": 222160,
+    "line_end": 222840,
     "words": [
       {
-        "text": " we",
+        "text": " We",
         "start": 221000,
         "end": 221120
       },
@@ -1460,13 +1344,7 @@
         "text": " go",
         "start": 221880,
         "end": 222160
-      }
-    ]
-  },
-  {
-    "line_start": 222160,
-    "line_end": 222840,
-    "words": [
+      },
       {
         "text": " (let",
         "start": 222160,
@@ -1497,7 +1375,7 @@
   },
   {
     "line_start": 224200,
-    "line_end": 225320,
+    "line_end": 225900,
     "words": [
       {
         "text": " We",
@@ -1528,13 +1406,7 @@
         "text": " go",
         "start": 225020,
         "end": 225320
-      }
-    ]
-  },
-  {
-    "line_start": 225320,
-    "line_end": 225900,
-    "words": [
+      },
       {
         "text": " (let",
         "start": 225320,
@@ -1554,7 +1426,7 @@
   },
   {
     "line_start": 225900,
-    "line_end": 228600,
+    "line_end": 228960,
     "words": [
       {
         "text": " Will",
@@ -1580,13 +1452,7 @@
         "text": " go",
         "start": 228180,
         "end": 228600
-      }
-    ]
-  },
-  {
-    "line_start": 228600,
-    "line_end": 228960,
-    "words": [
+      },
       {
         "text": " (let",
         "start": 228600,
@@ -1609,17 +1475,7 @@
     "line_end": 230520,
     "words": [
       {
-        "text": " (let",
-        "start": 228960,
-        "end": 228960
-      },
-      {
-        "text": " me",
-        "start": 228960,
-        "end": 228960
-      },
-      {
-        "text": " go)",
+        "text": " No, no, no, no, no, no, no",
         "start": 228960,
         "end": 230520
       }
@@ -1627,26 +1483,20 @@
   },
   {
     "line_start": 230520,
-    "line_end": 231500,
-    "words": [
-      {
-        "text": " Mama",
-        "start": 230520,
-        "end": 231500
-      }
-    ]
-  },
-  {
-    "line_start": 233800,
     "line_end": 234820,
     "words": [
       {
-        "text": " Mama",
+        "text": " Oh,",
+        "start": 230520,
+        "end": 231500
+      },
+      {
+        "text": " mamma mia",
         "start": 233800,
         "end": 234360
       },
       {
-        "text": " mia",
+        "text": " mamma mia",
         "start": 234360,
         "end": 234820
       }
@@ -1654,10 +1504,10 @@
   },
   {
     "line_start": 234820,
-    "line_end": 235560,
+    "line_end":236360,
     "words": [
       {
-        "text": " Mama",
+        "text": " Mamma",
         "start": 234820,
         "end": 235140
       },
@@ -1665,13 +1515,7 @@
         "text": " mia,",
         "start": 235140,
         "end": 235560
-      }
-    ]
-  },
-  {
-    "line_start": 235560,
-    "line_end": 236460,
-    "words": [
+      },
       {
         "text": " let",
         "start": 235560,
@@ -1691,19 +1535,13 @@
   },
   {
     "line_start": 236460,
-    "line_end": 237600,
+    "line_end": 253800,
     "words": [
       {
         "text": " Beelzebub",
         "start": 236460,
         "end": 237600
-      }
-    ]
-  },
-  {
-    "line_start": 237600,
-    "line_end": 238740,
-    "words": [
+      },
       {
         "text": " has",
         "start": 237600,
@@ -1718,13 +1556,7 @@
         "text": " devil",
         "start": 238460,
         "end": 238740
-      }
-    ]
-  },
-  {
-    "line_start": 238740,
-    "line_end": 240720,
-    "words": [
+      },
       {
         "text": " put",
         "start": 238740,
@@ -1744,31 +1576,15 @@
         "text": " me,",
         "start": 239920,
         "end": 240720
-      }
-    ]
-  },
-  {
-    "line_start": 240720,
-    "line_end": 253800,
-    "words": [
+      },
       {
         "text": " for",
         "start": 240720,
         "end": 241660
       },
       {
-        "text": " me,",
-        "start": 241660,
-        "end": 253800
-      },
-      {
-        "text": " for",
-        "start": 253800,
-        "end": 253800
-      },
-      {
         "text": " me",
-        "start": 253800,
+        "start": 241660,
         "end": 253800
       }
     ]
@@ -1925,12 +1741,12 @@
         "end": 269560
       },
       {
-        "text": " to",
+        "text": " to me,",
         "start": 269560,
         "end": 270160
       },
       {
-        "text": " me",
+        "text": " baby",
         "start": 270160,
         "end": 270980
       }
@@ -1994,31 +1810,22 @@
   },
   {
     "line_start": 294220,
-    "line_end": 303220,
+    "line_end": 296120,
     "words": [
       {
-        "text": " Oh",
+        "text": " Ooh",
         "start": 294220,
-        "end": 294540
-      },
-      {
-        "text": " oh",
-        "start": 294540,
-        "end": 294820
-      },
-      {
-        "text": " oh,",
-        "start": 294820,
         "end": 296120
-      },
+      }
+    ]
+  },
+  {
+    "line_start": 296120,
+    "line_end":303220,
+    "words": [
       {
-        "text": " oh",
+        "text": " Ooh",
         "start": 296120,
-        "end": 299460
-      },
-      {
-        "text": " Oh",
-        "start": 299460,
         "end": 299460
       },
       {
@@ -2027,7 +1834,7 @@
         "end": 300080
       },
       {
-        "text": " oh",
+        "text": " ooh",
         "start": 300080,
         "end": 301080
       },
@@ -2040,7 +1847,7 @@
   },
   {
     "line_start": 310220,
-    "line_end": 312740,
+    "line_end": 316260,
     "words": [
       {
         "text": " Nothing",
@@ -2056,13 +1863,7 @@
         "text": " matters,",
         "start": 311980,
         "end": 312740
-      }
-    ]
-  },
-  {
-    "line_start": 313720,
-    "line_end": 316260,
-    "words": [
+      },
       {
         "text": " anyone",
         "start": 313720,
