@@ -1,549 +1,1905 @@
 [
   {
-    "line_start": 0,
-    "line_end": 8501,
+    "line_start": 32980,
+    "line_end": 39780,
     "words": [
-      {"text":"Load","start":0,"end":1240},
-      {"text":"up","start":1240,"end":2087},
-      {"text":"on","start":2087,"end":2933},
-      {"text":"guns,","start":2933,"end":4173},
-      {"text":"bring","start":4173,"end":5575},
-      {"text":"your","start":5575,"end":6815},
-      {"text":"friends","start":6815,"end":8501}
+      {
+        "text": " Load",
+        "start": 32980,
+        "end": 34180
+      },
+      {
+        "text": " up",
+        "start": 34180,
+        "end": 34580
+      },
+      {
+        "text": " on guns,",
+        "start": 34720,
+        "end": 35660
+      },
+      {
+        "text": " bring",
+        "start": 35920,
+        "end": 36480
+      },
+      {
+        "text": " your",
+        "start": 36480,
+        "end": 37200
+      },
+      {
+        "text": " friends",
+        "start": 37200,
+        "end": 37920
+      },
+      {
+        "text": " It's fun",
+        "start": 37920,
+        "end": 38680
+      },
+      {
+        "text": " to",
+        "start": 38680,
+        "end": 39280
+      },
+      {
+        "text": " lose",
+        "start": 39280,
+        "end": 39780
+      }
     ]
   },
   {
-    "line_start": 8501,
-    "line_end": 16296,
+    "line_start": 39780,
+    "line_end": 45820,
     "words": [
-      {"text":"It's","start":8501,"end":9559},
-      {"text":"fun","start":9559,"end":10618},
-      {"text":"to","start":10618,"end":11465},
-      {"text":"lose","start":11465,"end":12704},
-      {"text":"and","start":12704,"end":13763},
-      {"text":"to","start":13763,"end":14609},
-      {"text":"pretend","start":14609,"end":16296}
+      {
+        "text": " and",
+        "start": 39780,
+        "end": 40560
+      },
+      {
+        "text": " to",
+        "start": 40560,
+        "end": 41160
+      },
+      {
+        "text": " pretend,",
+        "start": 41160,
+        "end": 41780
+      },
+      {
+        "text": " She's",
+        "start": 42140,
+        "end": 42440
+      },
+      {
+        "text": " over-bored,",
+        "start": 42440,
+        "end": 44520
+      },
+      {
+        "text": " and self",
+        "start": 44560,
+        "end": 45200
+      },
+      {
+        "text": "-assured",
+        "start": 45200,
+        "end": 45820
+      }
     ]
   },
   {
-    "line_start": 16296,
-    "line_end": 22224,
+    "line_start": 45820,
+    "line_end": 50180,
     "words": [
-      {"text":"She's","start":16296,"end":17536},
-      {"text":"over-bored,","start":17536,"end":19351},
-      {"text":"and","start":19351,"end":20409},
-      {"text":"self-assured","start":20409,"end":22224}
+      {
+        "text": " Oh",
+        "start": 45820,
+        "end": 46640
+      },
+      {
+        "text": " no,",
+        "start": 46640,
+        "end": 46980
+      },
+      {
+        "text": " I know,",
+        "start": 47620,
+        "end": 47980
+      },
+      {
+        "text": " a",
+        "start": 48440,
+        "end": 48500
+      },
+      {
+        "text": " dirty",
+        "start": 48500,
+        "end": 49600
+      },
+      {
+        "text": " word",
+        "start": 49600,
+        "end": 50180
+      }
     ]
   },
   {
-    "line_start": 22224,
-    "line_end": 28956,
+    "line_start": 50180,
+    "line_end": 65300,
     "words": [
-      {"text":"Oh","start":22224,"end":23071},
-      {"text":"no,","start":23071,"end":23918},
-      {"text":"I","start":23918,"end":24496},
-      {"text":"know","start":24496,"end":25736},
-      {"text":"a","start":25736,"end":26315},
-      {"text":"dirty","start":26315,"end":27716},
-      {"text":"word","start":27716,"end":28956}
+      {
+        "text": " Hello,",
+        "start": 50180,
+        "end": 50460
+      },
+      {
+        "text": " hello,",
+        "start": 50480,
+        "end": 50960
+      },
+      {
+        "text": " hello,",
+        "start": 50960,
+        "end": 51660
+      },
+      {
+        "text": " how",
+        "start": 51660,
+        "end": 52280
+      },
+      {
+        "text": " low?",
+        "start": 52480,
+        "end": 52640
+      },
+      {
+        "text": " Hello,",
+        "start": 52740,
+        "end": 53280
+      },
+      {
+        "text": " hello,",
+        "start": 53280,
+        "end": 54120
+      },
+      {
+        "text": " hello,",
+        "start": 54120,
+        "end": 55300
+      },
+      {
+        "text": " how",
+        "start": 55300,
+        "end": 56140
+      },
+      {
+        "text": " low?",
+        "start": 56140,
+        "end": 57480
+      },
+      {
+        "text": " Hello,",
+        "start": 57480,
+        "end": 58460
+      },
+      {
+        "text": " hello,",
+        "start": 58460,
+        "end": 60160
+      },
+      {
+        "text": " hello,",
+        "start": 60160,
+        "end": 60440
+      },
+      {
+        "text": " how",
+        "start": 60440,
+        "end": 61560
+      },
+      {
+        "text": " low?",
+        "start": 61560,
+        "end": 62520
+      },
+      {
+        "text": " Hello",
+        "start": 62520,
+        "end": 65300
+      }
     ]
   },
   {
-    "line_start": 28956,
-    "line_end": 35278,
+    "line_start": 65300,
+    "line_end": 71000,
     "words": [
-      {"text":"Hello,","start":28956,"end":30358},
-      {"text":"hello,","start":30358,"end":31759},
-      {"text":"hello,","start":31759,"end":33161},
-      {"text":"how","start":33161,"end":34219},
-      {"text":"low?","start":34219,"end":35278}
+      {
+        "text": " With",
+        "start": 65300,
+        "end": 65680
+      },
+      {
+        "text": " the",
+        "start": 65800,
+        "end": 65980
+      },
+      {
+        "text": " lights",
+        "start": 65980,
+        "end": 66320
+      },
+      {
+        "text": " out,",
+        "start": 66320,
+        "end": 67100
+      },
+      {
+        "text": " it's",
+        "start": 67100,
+        "end": 67960
+      },
+      {
+        "text": " less",
+        "start": 67960,
+        "end": 67960
+      },
+      {
+        "text": " dangerous",
+        "start": 67960,
+        "end": 68640
+      },
+      {
+        "text": " Here",
+        "start": 69320,
+        "end": 69800
+      },
+      {
+        "text": " we",
+        "start": 69800,
+        "end": 70060
+      },
+      {
+        "text": " are",
+        "start": 70060,
+        "end": 70500
+      },
+      {
+        "text": " now,",
+        "start": 70060,
+        "end": 71000
+      }
     ]
   },
   {
-    "line_start": 35278,
-    "line_end": 41599,
+    "line_start": 71000,
+    "line_end": 77140,
     "words": [
-      {"text":"Hello,","start":35278,"end":36679},
-      {"text":"hello,","start":36679,"end":38081},
-      {"text":"hello,","start":38081,"end":39483},
-      {"text":"how","start":39483,"end":40541},
-      {"text":"low?","start":40541,"end":41599}
+      {
+        "text": " entertain",
+        "start": 71000,
+        "end": 71880
+      },
+      {
+        "text": " us",
+        "start": 71880,
+        "end": 72140
+      },
+      {
+        "text": " I feel",
+        "start": 72140,
+        "end": 72520
+      },
+      {
+        "text": " stupid",
+        "start": 72520,
+        "end": 72980
+      },
+      {
+        "text": " and",
+        "start": 72980,
+        "end": 74020
+      },
+      {
+        "text": " contagious",
+        "start": 74020,
+        "end": 74680
+      },
+      {
+        "text": " Here",
+        "start": 74680,
+        "end": 75080
+      },
+      {
+        "text": " we",
+        "start": 75740,
+        "end": 75940
+      },
+      {
+        "text": " are",
+        "start": 75940,
+        "end": 76080
+      },
+      {
+        "text": " entertain",
+        "start": 76080,
+        "end": 76860
+      },
+      {
+        "text": " us",
+        "start": 76860,
+        "end": 77140
+      }
     ]
   },
   {
-    "line_start": 41599,
-    "line_end": 47921,
+    "line_start": 77140,
+    "line_end": 79160,
     "words": [
-      {"text":"Hello,","start":41599,"end":43001},
-      {"text":"hello,","start":43001,"end":44403},
-      {"text":"hello,","start":44403,"end":45804},
-      {"text":"how","start":45804,"end":46863},
-      {"text":"low?","start":46863,"end":47921}
+      {
+        "text": " A",
+        "start": 77140,
+        "end": 77960
+      },
+      {
+        "text": " mulatto,",
+        "start": 77960,
+        "end": 78260
+      },
+      {
+        "text": " an",
+        "start": 78260,
+        "end": 79160
+      }
     ]
   },
   {
-    "line_start": 47921,
-    "line_end": 52126,
+    "line_start": 79160,
+    "line_end": 85000,
     "words": [
-      {"text":"Hello,","start":47921,"end":49322},
-      {"text":"hello,","start":49322,"end":50724},
-      {"text":"hello","start":50724,"end":52126}
+      {
+        "text": " albino",
+        "start": 79160,
+        "end": 80420
+      },
+      {
+        "text": " A",
+        "start": 80420,
+        "end": 80420
+      },
+      {
+        "text": " mosquito,",
+        "start": 80420,
+        "end": 80800
+      },
+      {
+        "text": " my",
+        "start": 81600,
+        "end": 82300
+      },
+      {
+        "text": " libido,",
+        "start": 82300,
+        "end": 82360
+      },
+      {
+        "text": " yeah",
+        "start": 82360,
+        "end": 82700
+      },
+      {
+        "text": " Hey,",
+        "start": 82700,
+        "end": 83000
+      },
+      {
+        "text": " yeah",
+        "start": 83540,
+        "end": 84200
+      },
+      {
+        "text": " I'm",
+        "start": 84200,
+        "end": 84480
+      },
+      {
+        "text": " worse",
+        "start": 84480,
+        "end": 85000
+      }
     ]
   },
   {
-    "line_start": 52126,
-    "line_end": 61145,
+    "line_start": 85000,
+    "line_end": 90480,
     "words": [
-      {"text":"With","start":52126,"end":53366},
-      {"text":"the","start":53366,"end":54424},
-      {"text":"lights","start":54424,"end":55973},
-      {"text":"out,","start":55973,"end":57032},
-      {"text":"it's","start":57032,"end":58090},
-      {"text":"less","start":58090,"end":59330},
-      {"text":"dangerous","start":59330,"end":61145}
+      {
+        "text": " at",
+        "start": 85000,
+        "end": 86240
+      },
+      {
+        "text": " what",
+        "start": 86240,
+        "end": 86320
+      },
+      {
+        "text": " I do",
+        "start": 86320,
+        "end": 87040
+      },
+      {
+        "text": " best",
+        "start": 87720,
+        "end": 88260
+      },
+      {
+        "text": " And",
+        "start": 88260,
+        "end": 88520
+      },
+      {
+        "text": " for",
+        "start": 88520,
+        "end": 88920
+      },
+      {
+        "text": " this",
+        "start": 89700,
+        "end": 90480
+      }
     ]
   },
   {
-    "line_start": 61145,
-    "line_end": 68010,
+    "line_start": 90480,
+    "line_end": 104880,
     "words": [
-      {"text":"Here","start":61145,"end":62385},
-      {"text":"we","start":62385,"end":63232},
-      {"text":"are","start":63232,"end":64290},
-      {"text":"now,","start":64290,"end":65348},
-      {"text":"entertain","start":65348,"end":67163},
-      {"text":"us","start":67163,"end":68010}
+      {
+        "text": " gift,",
+        "start": 90480,
+        "end": 90660
+      },
+      {
+        "text": " I feel",
+        "start": 90660,
+        "end": 92920
+      },
+      {
+        "text": " blessed",
+        "start": 92920,
+        "end": 96440
+      },
+      {
+        "text": " Our",
+        "start": 96440,
+        "end": 96960
+      },
+      {
+        "text": " little",
+        "start": 96960,
+        "end": 96960
+      },
+      {
+        "text": " group",
+        "start": 96960,
+        "end": 97060
+      },
+      {
+        "text": " has",
+        "start": 97060,
+        "end": 97060
+      },
+      {
+        "text": " always",
+        "start": 97060,
+        "end": 99520
+      },
+      {
+        "text": " been",
+        "start": 99520,
+        "end": 99600
+      },
+      {
+        "text": " And",
+        "start": 99600,
+        "end": 104880
+      }
     ]
   },
   {
-    "line_start": 68010,
-    "line_end": 74251,
+    "line_start": 107020,
+    "line_end": 115600,
     "words": [
-      {"text":"I","start":68010,"end":68588},
-      {"text":"feel","start":68588,"end":69828},
-      {"text":"stupid","start":69828,"end":71378},
-      {"text":"and","start":71378,"end":72436},
-      {"text":"contagious","start":72436,"end":74251}
+      {
+        "text": " always",
+        "start": 107020,
+        "end": 108040
+      },
+      {
+        "text": " will",
+        "start": 108040,
+        "end": 108200
+      },
+      {
+        "text": " until",
+        "start": 108200,
+        "end": 108580
+      },
+      {
+        "text": " the",
+        "start": 108580,
+        "end": 108580
+      },
+      {
+        "text": " end",
+        "start": 108580,
+        "end": 108820
+      },
+      {
+        "text": " Hello,",
+        "start": 108820,
+        "end": 109540
+      },
+      {
+        "text": " hello,",
+        "start": 109680,
+        "end": 110520
+      },
+      {
+        "text": " hello,",
+        "start": 110520,
+        "end": 110940
+      },
+      {
+        "text": " how",
+        "start": 110940,
+        "end": 111600
+      },
+      {
+        "text": " low?",
+        "start": 111600,
+        "end": 112080
+      },
+      {
+        "text": " Hello,",
+        "start": 112080,
+        "end": 112640
+      },
+      {
+        "text": " hello,",
+        "start": 112640,
+        "end": 113040
+      },
+      {
+        "text": " hello,",
+        "start": 113040,
+        "end": 113520
+      },
+      {
+        "text": " how",
+        "start": 113520,
+        "end": 114020
+      },
+      {
+        "text": " low?",
+        "start": 114020,
+        "end": 114700
+      },
+      {
+        "text": " Hello,",
+        "start": 114700,
+        "end": 115600
+      }
     ]
   },
   {
-    "line_start": 74251,
-    "line_end": 81116,
+    "line_start": 115600,
+    "line_end": 117800,
     "words": [
-      {"text":"Here","start":74251,"end":75491},
-      {"text":"we","start":75491,"end":76338},
-      {"text":"are","start":76338,"end":77396},
-      {"text":"now,","start":77396,"end":78454},
-      {"text":"entertain","start":78454,"end":80270},
-      {"text":"us","start":80270,"end":81116}
+      {
+        "text": " hello,",
+        "start": 115600,
+        "end": 116140
+      },
+      {
+        "text": " hello,",
+        "start": 116140,
+        "end": 116440
+      },
+      {
+        "text": " how",
+        "start": 116440,
+        "end": 116960
+      },
+      {
+        "text": " low?",
+        "start": 116960,
+        "end": 117140
+      },
+      {
+        "text": " Hello,",
+        "start": 117140,
+        "end": 117440
+      },
+      {
+        "text": " hello,",
+        "start": 117440,
+        "end": 117800
+      }
     ]
   },
   {
-    "line_start": 81116,
-    "line_end": 85778,
+    "line_start": 117800,
+    "line_end": 123780,
     "words": [
-      {"text":"A","start":81116,"end":81695},
-      {"text":"mulatto,","start":81695,"end":83381},
-      {"text":"an","start":83381,"end":84228},
-      {"text":"albino","start":84228,"end":85778}
+      {
+        "text": " hello",
+        "start": 117800,
+        "end": 119540
+      },
+      {
+        "text": " With",
+        "start": 119540,
+        "end": 121380
+      },
+      {
+        "text": " the",
+        "start": 121380,
+        "end": 121880
+      },
+      {
+        "text": " lights",
+        "start": 121880,
+        "end": 122740
+      },
+      {
+        "text": " out",
+        "start": 122740,
+        "end": 123780
+      }
     ]
   },
   {
-    "line_start": 85778,
-    "line_end": 91807,
+    "line_start": 123780,
+    "line_end": 126260,
     "words": [
-      {"text":"A","start":85778,"end":86356},
-      {"text":"mosquito,","start":86356,"end":88171},
-      {"text":"my","start":88171,"end":89018},
-      {"text":"libido,","start":89018,"end":90567},
-      {"text":"yeah","start":90567,"end":91807}
+      {
+        "text": " it's",
+        "start": 123780,
+        "end": 124580
+      },
+      {
+        "text": " less",
+        "start": 124580,
+        "end": 124580
+      },
+      {
+        "text": " dangerous",
+        "start": 124580,
+        "end": 125180
+      },
+      {
+        "text": " Here",
+        "start": 125180,
+        "end": 125520
+      },
+      {
+        "text": " we",
+        "start": 125520,
+        "end": 126260
+      }
     ]
   },
   {
-    "line_start": 91807,
-    "line_end": 93924,
+    "line_start": 126260,
+    "line_end": 128419,
     "words": [
-      {"text":"Hey,","start":91807,"end":92865},
-      {"text":"yey","start":92865,"end":93924}
+      {
+        "text": " are",
+        "start": 126260,
+        "end": 126740
+      },
+      {
+        "text": " now,",
+        "start": 126740,
+        "end": 127140
+      },
+      {
+        "text": " entertain",
+        "start": 127140,
+        "end": 127580
+      },
+      {
+        "text": " us",
+        "start": 127580,
+        "end": 127940
+      },
+      {
+        "text": " I",
+        "start": 127940,
+        "end": 128419
+      }
     ]
   },
   {
-    "line_start": 93924,
-    "line_end": 100924,
+    "line_start": 128419,
+    "line_end": 129780,
     "words": [
-      {"text":"I'm","start":93924,"end":94771},
-      {"text":"worse","start":94771,"end":96172},
-      {"text":"at","start":96172,"end":97019},
-      {"text":"what","start":97019,"end":98259},
-      {"text":"I","start":98259,"end":98837},
-      {"text":"do","start":98837,"end":99684},
-      {"text":"best","start":99684,"end":100924}
+      {
+        "text": " feel",
+        "start": 128419,
+        "end": 128680
+      },
+      {
+        "text": " stupid",
+        "start": 128680,
+        "end": 129780
+      },
+      {
+        "text": " and",
+        "start": 129780,
+        "end": 129780
+      },
+      {
+        "text": " contagious",
+        "start": 129780,
+        "end": 129780
+      },
+      {
+        "text": " Here",
+        "start": 129780,
+        "end": 129780
+      },
+      {
+        "text": " we",
+        "start": 129780,
+        "end": 129780
+      }
     ]
   },
   {
-    "line_start": 100924,
-    "line_end": 109025,
+    "line_start": 129780,
+    "line_end": 130380,
     "words": [
-      {"text":"And","start":100924,"end":101982},
-      {"text":"for","start":101982,"end":103040},
-      {"text":"this","start":103040,"end":104280},
-      {"text":"gift,","start":104280,"end":105520},
-      {"text":"I","start":105520,"end":106098},
-      {"text":"feel","start":106098,"end":107338},
-      {"text":"blessed","start":107338,"end":109025}
+      {
+        "text": " are",
+        "start": 129780,
+        "end": 129780
+      },
+      {
+        "text": " now,",
+        "start": 129780,
+        "end": 129780
+      },
+      {
+        "text": " entertain",
+        "start": 129780,
+        "end": 129780
+      },
+      {
+        "text": " us",
+        "start": 129780,
+        "end": 130380
+      }
     ]
   },
   {
-    "line_start": 109025,
-    "line_end": 116882,
+    "line_start": 130380,
+    "line_end": 132480,
     "words": [
-      {"text":"Our","start":109025,"end":110083},
-      {"text":"little","start":110083,"end":111633},
-      {"text":"group","start":111633,"end":113034},
-      {"text":"has","start":113034,"end":114093},
-      {"text":"always","start":114093,"end":115642},
-      {"text":"been","start":115642,"end":116882}
+      {
+        "text": " A",
+        "start": 130380,
+        "end": 131039
+      },
+      {
+        "text": " mulatto,",
+        "start": 131039,
+        "end": 131500
+      },
+      {
+        "text": " an",
+        "start": 131500,
+        "end": 132480
+      }
     ]
   },
   {
-    "line_start": 116882,
-    "line_end": 124248,
+    "line_start": 132480,
+    "line_end": 132800,
     "words": [
-      {"text":"And","start":116882,"end":117940},
-      {"text":"always","start":117940,"end":119490},
-      {"text":"will","start":119490,"end":120729},
-      {"text":"until","start":120729,"end":122131},
-      {"text":"the","start":122131,"end":123189},
-      {"text":"end","start":123189,"end":124248}
+      {
+        "text": " albino",
+        "start": 132480,
+        "end": 132800
+      },
+      {
+        "text": " A",
+        "start": 132800,
+        "end": 132800
+      },
+      {
+        "text": " mosquito,",
+        "start": 132800,
+        "end": 132800
+      },
+      {
+        "text": " my",
+        "start": 132800,
+        "end": 132800
+      }
     ]
   },
   {
-    "line_start": 124248,
-    "line_end": 130569,
+    "line_start": 132800,
+    "line_end": 134720,
     "words": [
-      {"text":"Hello,","start":124248,"end":125649},
-      {"text":"hello,","start":125649,"end":127051},
-      {"text":"hello,","start":127051,"end":128453},
-      {"text":"how","start":128453,"end":129511},
-      {"text":"low?","start":129511,"end":130569}
+      {
+        "text": " libido,",
+        "start": 132800,
+        "end": 132800
+      },
+      {
+        "text": " yeah",
+        "start": 132800,
+        "end": 133140
+      },
+      {
+        "text": " Hey,",
+        "start": 133140,
+        "end": 134500
+      },
+      {
+        "text": " yey",
+        "start": 134500,
+        "end": 134720
+      }
     ]
   },
   {
-    "line_start": 130569,
-    "line_end": 136891,
+    "line_start": 134720,
+    "line_end": 136560,
     "words": [
-      {"text":"Hello,","start":130569,"end":131971},
-      {"text":"hello,","start":131971,"end":133373},
-      {"text":"hello,","start":133373,"end":134774},
-      {"text":"how","start":134774,"end":135833},
-      {"text":"low?","start":135833,"end":136891}
+      {
+        "text": " And",
+        "start": 134720,
+        "end": 135600
+      },
+      {
+        "text": " I",
+        "start": 135600,
+        "end": 135600
+      },
+      {
+        "text": " forgot",
+        "start": 135600,
+        "end": 136560
+      },
+      {
+        "text": " just",
+        "start": 136560,
+        "end": 136560
+      }
     ]
   },
   {
-    "line_start": 136891,
-    "line_end": 143213,
+    "line_start": 136560,
+    "line_end": 137720,
     "words": [
-      {"text":"Hello,","start":136891,"end":138293},
-      {"text":"hello,","start":138293,"end":139694},
-      {"text":"hello,","start":139694,"end":141096},
-      {"text":"how","start":141096,"end":142154},
-      {"text":"low?","start":142154,"end":143213}
+      {
+        "text": " why",
+        "start": 136560,
+        "end": 136680
+      },
+      {
+        "text": " I",
+        "start": 136680,
+        "end": 137100
+      },
+      {
+        "text": " tast",
+        "start": 137100,
+        "end": 137460
+      },
+      {
+        "text": " Oh",
+        "start": 137460,
+        "end": 137720
+      }
     ]
   },
   {
-    "line_start": 143213,
-    "line_end": 147418,
+    "line_start": 137720,
+    "line_end": 139180,
     "words": [
-      {"text":"Hello,","start":143213,"end":144614},
-      {"text":"hello,","start":144614,"end":146016},
-      {"text":"hello","start":146016,"end":147418}
+      {
+        "text": " yeah,",
+        "start": 137720,
+        "end": 138220
+      },
+      {
+        "text": " I",
+        "start": 138220,
+        "end": 139180
+      },
+      {
+        "text": " guess",
+        "start": 139180,
+        "end": 139180
+      }
     ]
   },
   {
-    "line_start": 147418,
-    "line_end": 156437,
+    "line_start": 139180,
+    "line_end": 141120,
     "words": [
-      {"text":"With","start":147418,"end":148657},
-      {"text":"the","start":148657,"end":149716},
-      {"text":"lights","start":149716,"end":151265},
-      {"text":"out,","start":151265,"end":152324},
-      {"text":"it's","start":152324,"end":153382},
-      {"text":"less","start":153382,"end":154622},
-      {"text":"dangerous","start":154622,"end":156437}
+      {
+        "text": " it",
+        "start": 139180,
+        "end": 139520
+      },
+      {
+        "text": " makes",
+        "start": 139660,
+        "end": 139940
+      },
+      {
+        "text": " me",
+        "start": 139940,
+        "end": 139940
+      },
+      {
+        "text": " smile",
+        "start": 139940,
+        "end": 141120
+      }
     ]
   },
   {
-    "line_start": 156437,
-    "line_end": 163302,
+    "line_start": 141120,
+    "line_end": 142920,
     "words": [
-      {"text":"Here","start":156437,"end":157677},
-      {"text":"we","start":157677,"end":158523},
-      {"text":"are","start":158523,"end":159582},
-      {"text":"now,","start":159582,"end":160640},
-      {"text":"entertain","start":160640,"end":162455},
-      {"text":"us","start":162455,"end":163302}
+      {
+        "text": " I",
+        "start": 141120,
+        "end": 141540
+      },
+      {
+        "text": " found",
+        "start": 141540,
+        "end": 141760
+      },
+      {
+        "text": " it",
+        "start": 141760,
+        "end": 142440
+      },
+      {
+        "text": " hard,",
+        "start": 142440,
+        "end": 142920
+      }
     ]
   },
   {
-    "line_start": 163302,
-    "line_end": 169543,
+    "line_start": 143040,
+    "line_end": 145020,
     "words": [
-      {"text":"I","start":163302,"end":163880},
-      {"text":"feel","start":163880,"end":165120},
-      {"text":"stupid","start":165120,"end":166670},
-      {"text":"and","start":166670,"end":167728},
-      {"text":"contagious","start":167728,"end":169543}
+      {
+        "text": " it's",
+        "start": 143040,
+        "end": 143580
+      },
+      {
+        "text": " hard",
+        "start": 143580,
+        "end": 143860
+      },
+      {
+        "text": " to",
+        "start": 143860,
+        "end": 144060
+      },
+      {
+        "text": " find",
+        "start": 144060,
+        "end": 144340
+      },
+      {
+        "text": " Oh",
+        "start": 144340,
+        "end": 145020
+      }
     ]
   },
   {
-    "line_start": 169543,
-    "line_end": 176408,
+    "line_start": 145020,
+    "line_end": 149120,
     "words": [
-      {"text":"Here","start":169543,"end":170783},
-      {"text":"we","start":170783,"end":171630},
-      {"text":"are","start":171630,"end":172688},
-      {"text":"now,","start":172688,"end":173746},
-      {"text":"entertain","start":173746,"end":175561},
-      {"text":"us","start":175561,"end":176408}
+      {
+        "text": " well,",
+        "start": 145020,
+        "end": 145740
+      },
+      {
+        "text": " whatever,",
+        "start": 145740,
+        "end": 146300
+      },
+      {
+        "text": " never",
+        "start": 146300,
+        "end": 146300
+      },
+      {
+        "text": " mind",
+        "start": 146300,
+        "end": 147140
+      },
+      {
+        "text": " Hello,",
+        "start": 147140,
+        "end": 147680
+      },
+      {
+        "text": " hello,",
+        "start": 147680,
+        "end": 147920
+      },
+      {
+        "text": " hello,",
+        "start": 147920,
+        "end": 148300
+      },
+      {
+        "text": " how",
+        "start": 148300,
+        "end": 149120
+      }
     ]
   },
   {
-    "line_start": 176408,
-    "line_end": 181069,
+    "line_start": 149120,
+    "line_end": 153200,
     "words": [
-      {"text":"A","start":176408,"end":176986},
-      {"text":"mulatto,","start":176986,"end":178673},
-      {"text":"an","start":178673,"end":179520},
-      {"text":"albino","start":179520,"end":181069}
+      {
+        "text": " low?",
+        "start": 149120,
+        "end": 149700
+      },
+      {
+        "text": " Hello,",
+        "start": 149700,
+        "end": 150040
+      },
+      {
+        "text": " hello,",
+        "start": 150040,
+        "end": 150280
+      },
+      {
+        "text": " hello,",
+        "start": 150280,
+        "end": 151280
+      },
+      {
+        "text": " how",
+        "start": 151280,
+        "end": 151740
+      },
+      {
+        "text": " low?",
+        "start": 151740,
+        "end": 152000
+      },
+      {
+        "text": " Hello,",
+        "start": 152000,
+        "end": 152340
+      },
+      {
+        "text": " hello,",
+        "start": 152340,
+        "end": 153200
+      }
     ]
   },
   {
-    "line_start": 181069,
-    "line_end": 187099,
+    "line_start": 153200,
+    "line_end": 156740,
     "words": [
-      {"text":"A","start":181069,"end":181648},
-      {"text":"mosquito,","start":181648,"end":183463},
-      {"text":"my","start":183463,"end":184310},
-      {"text":"libido,","start":184310,"end":185859},
-      {"text":"yeah","start":185859,"end":187099}
+      {
+        "text": " hello,",
+        "start": 153200,
+        "end": 153820
+      },
+      {
+        "text": " how",
+        "start": 153820,
+        "end": 154440
+      },
+      {
+        "text": " low?",
+        "start": 154440,
+        "end": 154440
+      },
+      {
+        "text": " Hello,",
+        "start": 154440,
+        "end": 155340
+      },
+      {
+        "text": " hello,",
+        "start": 155340,
+        "end": 155840
+      },
+      {
+        "text": " hello",
+        "start": 155840,
+        "end": 156040
+      },
+      {
+        "text": " With",
+        "start": 156040,
+        "end": 156740
+      }
     ]
   },
   {
-    "line_start": 187099,
-    "line_end": 189216,
+    "line_start": 156740,
+    "line_end": 159360,
     "words": [
-      {"text":"Hey,","start":187099,"end":188157},
-      {"text":"yey","start":188157,"end":189216}
+      {
+        "text": " the",
+        "start": 156740,
+        "end": 157880
+      },
+      {
+        "text": " lights",
+        "start": 157880,
+        "end": 158220
+      },
+      {
+        "text": " out,",
+        "start": 158220,
+        "end": 158600
+      },
+      {
+        "text": " it's",
+        "start": 158760,
+        "end": 159360
+      }
     ]
   },
   {
-    "line_start": 189216,
-    "line_end": 196680,
+    "line_start": 159360,
+    "line_end": 161200,
     "words": [
-      {"text":"And","start":189216,"end":190274},
-      {"text":"I","start":190274,"end":190852},
-      {"text":"forget","start":190852,"end":192402},
-      {"text":"just","start":192402,"end":193642},
-      {"text":"why","start":193642,"end":194700},
-      {"text":"I","start":194700,"end":195278},
-      {"text":"taste","start":195278,"end":196680}
+      {
+        "text": " less",
+        "start": 159360,
+        "end": 159820
+      },
+      {
+        "text": " dangerous",
+        "start": 159820,
+        "end": 160160
+      },
+      {
+        "text": " Here",
+        "start": 160160,
+        "end": 160260
+      },
+      {
+        "text": " we",
+        "start": 160260,
+        "end": 160500
+      },
+      {
+        "text": " are",
+        "start": 160840,
+        "end": 161200
+      }
     ]
   },
   {
-    "line_start": 196680,
-    "line_end": 205243,
+    "line_start": 161200,
+    "line_end": 163460,
     "words": [
-      {"text":"Oh","start":196680,"end":197527},
-      {"text":"yeah,","start":197527,"end":198766},
-      {"text":"I","start":198766,"end":199345},
-      {"text":"guess","start":199345,"end":200747},
-      {"text":"it","start":200747,"end":201593},
-      {"text":"makes","start":201593,"end":202995},
-      {"text":"me","start":202995,"end":203842},
-      {"text":"smile","start":203842,"end":205243}
+      {
+        "text": " now,",
+        "start": 161200,
+        "end": 161880
+      },
+      {
+        "text": " entertain",
+        "start": 161880,
+        "end": 162240
+      },
+      {
+        "text": " us",
+        "start": 162240,
+        "end": 162440
+      },
+      {
+        "text": " I",
+        "start": 162440,
+        "end": 162660
+      },
+      {
+        "text": " feel",
+        "start": 162740,
+        "end": 163460
+      }
     ]
   },
   {
-    "line_start": 205243,
-    "line_end": 213695,
+    "line_start": 163460,
+    "line_end": 164280,
     "words": [
-      {"text":"I","start":205243,"end":205822},
-      {"text":"found","start":205822,"end":207223},
-      {"text":"it","start":207223,"end":208070},
-      {"text":"hard,","start":208070,"end":209310},
-      {"text":"it's","start":209310,"end":210368},
-      {"text":"hard","start":210368,"end":211608},
-      {"text":"to","start":211608,"end":212455},
-      {"text":"find","start":212455,"end":213695}
+      {
+        "text": " stupid",
+        "start": 163460,
+        "end": 164280
+      }
     ]
   },
   {
-    "line_start": 213695,
-    "line_end": 220238,
+    "line_start": 165920,
+    "line_end": 166840,
     "words": [
-      {"text":"Oh","start":213695,"end":214541},
-      {"text":"well,","start":214541,"end":215781},
-      {"text":"whatever,","start":215781,"end":217596},
-      {"text":"never","start":217596,"end":218998},
-      {"text":"mind","start":218998,"end":220238}
+      {
+        "text": " and",
+        "start": 165920,
+        "end": 166840
+      }
     ]
   },
   {
-    "line_start": 220238,
-    "line_end": 226559,
+    "line_start": 169560,
+    "line_end": 170480,
     "words": [
-      {"text":"Hello,","start":220238,"end":221639},
-      {"text":"hello,","start":221639,"end":223041},
-      {"text":"hello,","start":223041,"end":224443},
-      {"text":"how","start":224443,"end":225501},
-      {"text":"low?","start":225501,"end":226559}
+      {
+        "text": " contagious",
+        "start": 169560,
+        "end": 170480
+      }
     ]
   },
   {
-    "line_start": 226559,
-    "line_end": 232881,
+    "line_start": 178060,
+    "line_end": 179460,
     "words": [
-      {"text":"Hello,","start":226559,"end":227961},
-      {"text":"hello,","start":227961,"end":229363},
-      {"text":"hello,","start":229363,"end":230764},
-      {"text":"how","start":230764,"end":231823},
-      {"text":"low?","start":231823,"end":232881}
+      {
+        "text": " Here",
+        "start": 178060,
+        "end": 179460
+      }
     ]
   },
   {
-    "line_start": 232881,
-    "line_end": 239203,
+    "line_start": 182760,
+    "line_end": 184160,
     "words": [
-      {"text":"Hello,","start":232881,"end":234283},
-      {"text":"hello,","start":234283,"end":235684},
-      {"text":"hello,","start":235684,"end":237086},
-      {"text":"how","start":237086,"end":238144},
-      {"text":"low?","start":238144,"end":239203}
+      {
+        "text": " we",
+        "start": 182760,
+        "end": 184160
+      }
     ]
   },
   {
-    "line_start": 239203,
-    "line_end": 243408,
+    "line_start": 200579,
+    "line_end": 201980,
     "words": [
-      {"text":"Hello,","start":239203,"end":240604},
-      {"text":"hello,","start":240604,"end":242006},
-      {"text":"hello","start":242006,"end":243408}
+      {
+        "text": " are",
+        "start": 200579,
+        "end": 201980
+      }
     ]
   },
   {
-    "line_start": 243408,
-    "line_end": 252427,
+    "line_start": 201980,
+    "line_end": 202360,
     "words": [
-      {"text":"With","start":243408,"end":244647},
-      {"text":"the","start":244647,"end":245706},
-      {"text":"lights","start":245706,"end":247255},
-      {"text":"out,","start":247255,"end":248314},
-      {"text":"it's","start":248314,"end":249372},
-      {"text":"less","start":249372,"end":250612},
-      {"text":"dangerous","start":250612,"end":252427}
+      {
+        "text": " now,",
+        "start": 201980,
+        "end": 202360
+      }
     ]
   },
   {
-    "line_start": 252427,
-    "line_end": 259292,
+    "line_start": 202360,
+    "line_end": 203080,
     "words": [
-      {"text":"Here","start":252427,"end":253667},
-      {"text":"we","start":253667,"end":254513},
-      {"text":"are","start":254513,"end":255572},
-      {"text":"now,","start":255572,"end":256630},
-      {"text":"entertain","start":256630,"end":258445},
-      {"text":"us","start":258445,"end":259292}
+      {
+        "text": " entertain",
+        "start": 202360,
+        "end": 203080
+      }
     ]
   },
   {
-    "line_start": 259292,
-    "line_end": 265533,
+    "line_start": 203080,
+    "line_end": 203640,
     "words": [
-      {"text":"I","start":259292,"end":259870},
-      {"text":"feel","start":259870,"end":261110},
-      {"text":"stupid","start":261110,"end":262660},
-      {"text":"and","start":262660,"end":263718},
-      {"text":"contagious","start":263718,"end":265533}
+      {
+        "text": " us",
+        "start": 203080,
+        "end": 203640
+      }
     ]
   },
   {
-    "line_start": 265533,
-    "line_end": 272398,
+    "line_start": 212820,
+    "line_end": 224920,
     "words": [
-      {"text":"Here","start":265533,"end":266773},
-      {"text":"we","start":266773,"end":267620},
-      {"text":"are","start":267620,"end":268678},
-      {"text":"now,","start":268678,"end":269736},
-      {"text":"entertain","start":269736,"end":271551},
-      {"text":"us","start":271551,"end":272398}
+      {
+        "text": " A",
+        "start": 212820,
+        "end": 213920
+      },
+      {
+        "text": " mulatto,",
+        "start": 213920,
+        "end": 214340
+      },
+      {
+        "text": " an",
+        "start": 214340,
+        "end": 215180
+      },
+      {
+        "text": " albino",
+        "start": 215180,
+        "end": 215900
+      },
+      {
+        "text": " A",
+        "start": 215900,
+        "end": 216620
+      },
+      {
+        "text": " mosquitto,",
+        "start": 216620,
+        "end": 217140
+      },
+      {
+        "text": " my",
+        "start": 217140,
+        "end": 217840
+      },
+      {
+        "text": " libido",
+        "start": 217860,
+        "end": 218660
+      },
+      {
+        "text": " A",
+        "start": 218660,
+        "end": 219820
+      },
+      {
+        "text": " denial,",
+        "start": 220200,
+        "end": 220200
+      },
+      {
+        "text": " a",
+        "start": 220200,
+        "end": 220700
+      },
+      {
+        "text": " denial",
+        "start": 220700,
+        "end": 221040
+      },
+      {
+        "text": " A",
+        "start": 221040,
+        "end": 221660
+      },
+      {
+        "text": " denial,",
+        "start": 222060,
+        "end": 222080
+      },
+      {
+        "text": " a",
+        "start": 222080,
+        "end": 222660
+      },
+      {
+        "text": " denial",
+        "start": 222660,
+        "end": 223080
+      },
+      {
+        "text": " A",
+        "start": 223080,
+        "end": 223680
+      },
+      {
+        "text": " denial,",
+        "start": 223940,
+        "end": 224300
+      },
+      {
+        "text": " a",
+        "start": 224300,
+        "end": 224920
+      }
     ]
   },
   {
-    "line_start": 272398,
-    "line_end": 277059,
+    "line_start": 224920,
+    "line_end": 230060,
     "words": [
-      {"text":"A","start":272398,"end":272977},
-      {"text":"mulatto,","start":272977,"end":274663},
-      {"text":"an","start":274663,"end":275510},
-      {"text":"albino","start":275510,"end":277059}
+      {
+        "text": " denail",
+        "start": 224920,
+        "end": 225620
+      },
+      {
+        "text": " A",
+        "start": 225620,
+        "end": 226660
+      },
+      {
+        "text": " denial,",
+        "start": 226660,
+        "end": 227820
+      },
+      {
+        "text": " a",
+        "start": 228060,
+        "end": 229260
+      },
+      {
+        "text": " denial",
+        "start": 229260,
+        "end": 230060
+      }
     ]
   },
   {
-    "line_start": 277059,
-    "line_end": 281849,
+    "line_start": 230060,
+    "line_end": 236060,
     "words": [
-      {"text":"A","start":277059,"end":277638},
-      {"text":"mosquito,","start":277638,"end":279453},
-      {"text":"my","start":279453,"end":280300},
-      {"text":"libido","start":280300,"end":281849}
+      {
+        "text": " A",
+        "start": 230060,
+        "end": 230520
+      },
+      {
+        "text": " denail",
+        "start": 230520,
+        "end": 230520
+      },
+      {
+        "text": " all",
+        "start": 230520,
+        "end": 231100
+      },
+      {
+        "text": " my",
+        "start": 231100,
+        "end": 231500
+      },
+      {
+        "text": " love,",
+        "start": 231500,
+        "end": 232240
+      },
+      {
+        "text": " my",
+        "start": 232240,
+        "end": 232840
+      },
+      {
+        "text": " love,",
+        "start": 232840,
+        "end": 233940
+      },
+      {
+        "text": " my",
+        "start": 234120,
+        "end": 234700
+      },
+      {
+        "text": " love",
+        "start": 234700,
+        "end": 236060
+      }
     ]
   },
   {
-    "line_start": 281849,
-    "line_end": 286105,
+    "line_start": 244650,
+    "line_end": 250630,
     "words": [
-      {"text":"A","start":281849,"end":282428},
-      {"text":"denial,","start":282428,"end":283977},
-      {"text":"a","start":283977,"end":284555},
-      {"text":"denial","start":284555,"end":286105}
+      {
+        "text": " Well,",
+        "start": 244650,
+        "end": 245240
+      },
+      {
+        "text": " there's",
+        "start": 245240,
+        "end": 246120
+      },
+      {
+        "text": " no",
+        "start": 246120,
+        "end": 246680
+      },
+      {
+        "text": " theatre",
+        "start": 246680,
+        "end": 248240
+      },
+      {
+        "text": " in",
+        "start": 248240,
+        "end": 249340
+      },
+      {
+        "text": " the",
+        "start": 249340,
+        "end": 249380
+      },
+      {
+        "text": " table,",
+        "start": 249380,
+        "end": 249380
+      },
+      {
+        "text": " you",
+        "start": 249380,
+        "end": 249380
+      },
+      {
+        "text": " it",
+        "start": 249380,
+        "end": 249700
+      },
+      {
+        "text": " all",
+        "start": 249700,
+        "end": 250040
+      },
+      {
+        "text": " know",
+        "start": 250040,
+        "end": 250630
+      }
     ]
   },
   {
-    "line_start": 286105,
-    "line_end": 290361,
+    "line_start": 250980,
+    "line_end": 256500,
     "words": [
-      {"text":"A","start":286105,"end":286683},
-      {"text":"denial,","start":286683,"end":288233},
-      {"text":"a","start":288233,"end":288811},
-      {"text":"denial","start":288811,"end":290361}
+      {
+        "text": " There,",
+        "start": 250980,
+        "end": 251420
+      },
+      {
+        "text": " there's",
+        "start": 251540,
+        "end": 252300
+      },
+      {
+        "text": " a",
+        "start": 252300,
+        "end": 252300
+      },
+      {
+        "text": " days",
+        "start": 252300,
+        "end": 252320
+      },
+      {
+        "text": " I'm",
+        "start": 252320,
+        "end": 253520
+      },
+      {
+        "text": " disturbing,",
+        "start": 253520,
+        "end": 254300
+      },
+      {
+        "text": " there",
+        "start": 255080,
+        "end": 255400
+      },
+      {
+        "text": " are",
+        "start": 255400,
+        "end": 255700
+      },
+      {
+        "text": " no\u5e7e've",
+        "start": 255700,
+        "end": 256500
+      }
     ]
   },
   {
-    "line_start": 290361,
-    "line_end": 294616,
+    "line_start": 256770,
+    "line_end": 258860,
     "words": [
-      {"text":"A","start":290361,"end":290939},
-      {"text":"denial,","start":290939,"end":292489},
-      {"text":"a","start":292489,"end":293067},
-      {"text":"denial","start":293067,"end":294616}
+      {
+        "text": " You",
+        "start": 256770,
+        "end": 257360
+      },
+      {
+        "text": " it",
+        "start": 257360,
+        "end": 257740
+      },
+      {
+        "text": " all",
+        "start": 257740,
+        "end": 258079
+      },
+      {
+        "text": " know",
+        "start": 258079,
+        "end": 258860
+      }
     ]
   },
   {
-    "line_start": 294616,
-    "line_end": 298872,
+    "line_start": 258860,
+    "line_end": 262560,
     "words": [
-      {"text":"A","start":294616,"end":295195},
-      {"text":"denial,","start":295195,"end":296744},
-      {"text":"a","start":296744,"end":297323},
-      {"text":"denial","start":297323,"end":298872}
+      {
+        "text": " It'll",
+        "start": 258860,
+        "end": 259620
+      },
+      {
+        "text": " teach",
+        "start": 259620,
+        "end": 260079
+      },
+      {
+        "text": " us",
+        "start": 260079,
+        "end": 261019
+      },
+      {
+        "text": " a",
+        "start": 261019,
+        "end": 261500
+      },
+      {
+        "text": " lot",
+        "start": 261500,
+        "end": 261839
+      },
+      {
+        "text": " of",
+        "start": 261839,
+        "end": 261839
+      },
+      {
+        "text": " men",
+        "start": 261839,
+        "end": 262560
+      }
     ]
   },
   {
-    "line_start": 298872,
-    "line_end": 301000,
+    "line_start": 263360,
+    "line_end": 266080,
     "words": [
-      {"text":"A","start":298872,"end":299451},
-      {"text":"denial","start":299451,"end":301000}
+      {
+        "text": " They'll",
+        "start": 263360,
+        "end": 263700
+      },
+      {
+        "text": " understand",
+        "start": 263700,
+        "end": 266080
+      }
+    ]
+  },
+  {
+    "line_start": 266080,
+    "line_end": 268900,
+    "words": [
+      {
+        "text": " Let",
+        "start": 266080,
+        "end": 267480
+      },
+      {
+        "text": " me",
+        "start": 267480,
+        "end": 267920
+      },
+      {
+        "text": " know",
+        "start": 267920,
+        "end": 268900
+      }
+    ]
+  },
+  {
+    "line_start": 268900,
+    "line_end": 270720,
+    "words": [
+      {
+        "text": " let",
+        "start": 268900,
+        "end": 269540
+      },
+      {
+        "text": " me",
+        "start": 269540,
+        "end": 269780
+      },
+      {
+        "text": " know",
+        "start": 269780,
+        "end": 270720
+      }
+    ]
+  },
+  {
+    "line_start": 270720,
+    "line_end": 272560,
+    "words": [
+      {
+        "text": " let",
+        "start": 270720,
+        "end": 271560
+      },
+      {
+        "text": " me",
+        "start": 271560,
+        "end": 271720
+      },
+      {
+        "text": " know",
+        "start": 271720,
+        "end": 272560
+      }
+    ]
+  },
+  {
+    "line_start": 272560,
+    "line_end": 274500,
+    "words": [
+      {
+        "text": " let",
+        "start": 272560,
+        "end": 273620
+      },
+      {
+        "text": " me",
+        "start": 273620,
+        "end": 273860
+      },
+      {
+        "text": " know",
+        "start": 273860,
+        "end": 274500
+      }
+    ]
+  },
+  {
+    "line_start": 274500,
+    "line_end": 274600,
+    "words": [
+      {
+        "text": " let",
+        "start": 274500,
+        "end": 274500
+      },
+      {
+        "text": " me",
+        "start": 274500,
+        "end": 274500
+      },
+      {
+        "text": " know",
+        "start": 274500,
+        "end": 274600
+      }
+    ]
+  },
+  {
+    "line_start": 274600,
+    "line_end": 276440,
+    "words": [
+      {
+        "text": " let",
+        "start": 274600,
+        "end": 275640
+      },
+      {
+        "text": " me",
+        "start": 275640,
+        "end": 275880
+      },
+      {
+        "text": " know",
+        "start": 275880,
+        "end": 276440
+      }
+    ]
+  },
+  {
+    "line_start": 276440,
+    "line_end": 278120,
+    "words": [
+      {
+        "text": " let",
+        "start": 276440,
+        "end": 277700
+      },
+      {
+        "text": " me",
+        "start": 277700,
+        "end": 277980
+      },
+      {
+        "text": " know",
+        "start": 277980,
+        "end": 278120
+      }
+    ]
+  },
+  {
+    "line_start": 278120,
+    "line_end": 278780,
+    "words": [
+      {
+        "text": " let",
+        "start": 278120,
+        "end": 278120
+      },
+      {
+        "text": " me",
+        "start": 278120,
+        "end": 278120
+      },
+      {
+        "text": " know",
+        "start": 278120,
+        "end": 278780
+      }
+    ]
+  },
+  {
+    "line_start": 278780,
+    "line_end": 280800,
+    "words": [
+      {
+        "text": " let",
+        "start": 278780,
+        "end": 279740
+      },
+      {
+        "text": " me",
+        "start": 279740,
+        "end": 279960
+      },
+      {
+        "text": " know",
+        "start": 279960,
+        "end": 280800
+      }
     ]
   }
 ]
