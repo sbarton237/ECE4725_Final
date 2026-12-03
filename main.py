@@ -4,7 +4,7 @@ import pygame
 import json
 import RPi.GPIO as GPIO
 
-#import matrix
+import matrix
 
 dir = "/home/pi/Final/"
 
@@ -69,14 +69,20 @@ def make_lines(lyrics, font, screen_width, y_pos):
 
             width = inactive.get_width()
             words_data.append({"start": w["start"], "end": w["end"], "inactive": inactive, "active": active, "width": width})
-            total_line_width += width + space_width
+            total_line_width += width
 
-        total_line_width -= space_width
+        if total_line_width > screen_width:
+            pass
 
-        current_x = (screen_width - total_line_width) // 2
+        current_x = 10
+        current_y = 80
+
         for w_data in words_data:
-            w_data["pos"] = (current_x, y_pos)
-            current_x += w_data["width"] + space_width
+            w_data["pos"] = (current_x, current_y)
+            current_x += w_data["width"]
+            if current_x > screen_width - 10:
+                current_x = 10
+                current_y += 40
         done_lines.append({"start": line["line_start"], "end": line["line_end"], "words": words_data})
 
     return done_lines
@@ -217,7 +223,7 @@ try:
             else:
                 current_time = paused_time - song_start_time
                 
-            #matrix.draw(sounds.get(song), current_time, karaoke)
+            matrix.draw(sounds.get(song), current_time, karaoke)
             
             lines = lines_dict.get(song)
             active_line = None
@@ -241,13 +247,13 @@ try:
                 song_start_time = 0
                 paused_time = 0
         else:
-            #matrix.clear()
+            matrix.clear()
             text = font.render(songs.get(song), True, WHITE)
             rect = text.get_rect(center=(160, 120))
             lcd.blit(text, rect)
         pygame.display.flip()
         clock.tick(60)
 finally:
-    #matrix.clear()
+    matrix.clear()
     pygame.mixer.quit()
     GPIO.cleanup()
