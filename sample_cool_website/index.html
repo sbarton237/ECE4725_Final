@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>Starter Template for Bootstrap</title>
+    <title>Karaoke Machine</title>
 
     <!-- Bootstrap core CSS -->
     <link href="dist/css/bootstrap.min.css" rel="stylesheet">
@@ -75,7 +75,7 @@
 
       <div style="text-align:center;">
               <h2>Introduction</h2>
-              <p style="text-align: left;padding: 0px 30px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum lorem nulla, consectetur at leo vel, pretium bibendum nisl. Cras blandit quam a enim ultrices, eu convallis enim posuere. Donec eleifend enim sed purus consectetur, vitae cursus lectus varius. Vivamus consectetur felis nec est venenatis posuere. Phasellus vitae aliquet erat. In laoreet lacinia mollis. Quisque iaculis nisl fermentum pharetra lobortis. Donec rhoncus dui sem, ac molestie leo tristique vel. Phasellus in nibh feugiat, fringilla lectus in, elementum magna. Etiam quis dui condimentum, tempus ex in, dapibus est. Cras ut congue augue. Donec ac enim ex. Ut id tristique risus, vel porttitor quam. Sed ultricies enim eu nibh porttitor, vel sodales enim feugiat. Fusce volutpat venenatis magna ac ultrices. Curabitur eget urna ut nulla mattis convallis non eu diam.</p>
+              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
       </div>
 
     <hr id='obj'>
@@ -100,28 +100,66 @@
 
       <div style="text-align:center;">
               <h2>Design</h2>
-              <p style="text-align: left;padding: 0px 30px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum lorem nulla, consectetur at leo vel, pretium bibendum nisl. Cras blandit quam a enim ultrices, eu convallis enim posuere. Donec eleifend enim sed purus consectetur, vitae cursus lectus varius. Vivamus consectetur felis nec est venenatis posuere. Phasellus vitae aliquet erat. In laoreet lacinia mollis. Quisque iaculis nisl fermentum pharetra lobortis. Donec rhoncus dui sem, ac molestie leo tristique vel. Phasellus in nibh feugiat, fringilla lectus in, elementum magna. Etiam quis dui condimentum, tempus ex in, dapibus est. Cras ut congue augue. Donec ac enim ex. Ut id tristique risus, vel porttitor quam. Sed ultricies enim eu nibh porttitor, vel sodales enim feugiat. Fusce volutpat venenatis magna ac ultrices. Curabitur eget urna ut nulla mattis convallis non eu diam.</p>
+              <h3>Audio</h3>
+              <p style="text-align: left;padding: 0px 30px;">Each of our five songs was split ahead of time on a laptop using Demucs, which separates a track into four parts: vocals, drums, bass, and other. The resulting WAV files are stored on the Pi in one folder per song. When the program starts, it loads all four parts of every song into memory as pygame mixer Sound objects. Each part is assigned its own mixer channel, so pressing start plays all four parts at the same time and the speaker output is the mix of the four.</p>
+              <p style="text-align: left;padding: 0px 30px;">Because every part is its own channel, karaoke mode is simple. Toggling karaoke sets the volume of the vocals channel to 0 while it keeps playing silently. The vocal audio data is still available to the LED code, so the vocal bars keep moving and cue the singer even though the vocals can't be heard. Toggling back restores the volume to full. Pause and resume use the mixer's pause and unpause, and the playback clock is adjusted by the length of the pause.</p>
+              <p style="text-align: left;padding: 0px 30px;">That playback clock is the shared timing source for the whole system. When a song starts, we record the pygame tick count, and the current song position in milliseconds is the current ticks minus that start time. The lyrics display and the LED matrix both use this same position, which keeps the lights, lyrics, and audio aligned.</p>
+              <p style="text-align: left;padding: 0px 30px;">Our first speaker was a wired speaker on the Pi's audio jack. The LED matrix library requires the Pi's onboard audio to be disabled, which made simultaneous audio and lights impossible. We switched to a Bluetooth speaker, which removed the conflict.</p>
+        
+              <h3>LED</h3>
+              <p style="text-align: left;padding: 0px 30px;">We used a 32x32 RGB LED matrix panel wired directly to the Pi GPIO pins according to Table 1. The panel's wiring matches the library's "adafruit-hat" pin mapping, so we configured the library with that mapping. Since the panel has 32 rows, it needs all four row-select lines (A to D). Line D is on GPIO 20 and must be connected, otherwise half the panel would not light correctly. Because the matrix uses GPIOs that overlap with the PiTFT's built-in buttons, we moved song control to four external buttons on a breadboard. We also set gpio_slowdown to 4 so the fast Pi 4 does not write to the panel too quickly, and set drop_privileges to False.</p>
+              <table class="table table-bordered" style="width:60%; margin: 0 auto;">
+                <caption>Table 1: Raspberry Pi to LED matrix wiring</caption>
+                <thead>
+                  <tr><th>Pi GPIO</th><th>Matrix pin</th><th>Signal</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>GPIO 5</td><td>1</td><td>Red, top half</td></tr>
+                  <tr><td>GPIO 13</td><td>2</td><td>Green, top half</td></tr>
+                  <tr><td>GPIO 6</td><td>3</td><td>Blue, top half</td></tr>
+                  <tr><td>GPIO 12</td><td>5</td><td>Red, bottom half</td></tr>
+                  <tr><td>GPIO 16</td><td>6</td><td>Green, bottom half</td></tr>
+                  <tr><td>GPIO 23</td><td>7</td><td>Blue, bottom half</td></tr>
+                  <tr><td>GPIO 22</td><td>9</td><td>Row select A</td></tr>
+                  <tr><td>GPIO 26</td><td>10</td><td>Row select B</td></tr>
+                  <tr><td>GPIO 27</td><td>11</td><td>Row select C</td></tr>
+                  <tr><td>GPIO 20</td><td>12</td><td>Row select D</td></tr>
+                  <tr><td>GPIO 17</td><td>13</td><td>Clock</td></tr>
+                  <tr><td>GPIO 21</td><td>14</td><td>Latch</td></tr>
+                  <tr><td>GPIO 4</td><td>15</td><td>Output enable</td></tr>
+                  <tr><td>GND</td><td>4, 8, 16</td><td>Ground</td></tr>
+                </tbody>
+              </table>
+              <p style="text-align: left;padding: 0px 30px;">The panel is divided into four blocks of 8 columns, one per part: bass (blue), drums (red), vocals (purple), and other (green). Each block holds six one-pixel-wide bars, one per frequency bucket, with a one-pixel margin on each side so neighboring blocks are visually separated. The six buckets are 0 to 200 Hz, 200 to 400, 400 to 600, 600 to 800, 800 to 1000, and above 1000 Hz. A bar grows upward from the bottom row, and a taller bar means a louder sound in that bucket.</p>
+              <p style="text-align: left;padding: 0px 30px;">For each part, every frame we take a window of 2048 samples from the left channel starting at the current song position, then compute a real FFT of that window. The magnitudes are scaled to a 0 to 1 range (relative to full-scale 16-bit audio) so that 0 dB corresponds to clipping. For each frequency bucket we take the largest magnitude among the FFT bins in that range, convert it to decibels, and map it to a height. The mapping is 2 dB per pixel over a 60 dB range, clamped to a maximum of 30 pixels. Quieter than -60 dB shows nothing. Near the very end of a song, when fewer than 2048 samples remain, the bars are set to zero.</p>
+              <p style="text-align: left;padding: 0px 30px;">Bars are drawn with the rgbmatrix library into an off-screen frame canvas, which is then swapped onto the display on vertical sync. This double buffering avoids flicker. The draw function runs once per iteration of the main loop (at most 60 times per second), and the matrix is cleared when the user returns to song selection or quits.</p>
+        
+              <h3>Lyrics</h3>
+              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
+        
+              <h3>Buttons</h3>
+              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
       </div>
 
     <hr id='drawings'>
 
       <div style="text-align:center;">
               <h2>Drawings</h2>
-              <p style="text-align: left;padding: 0px 30px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum lorem nulla, consectetur at leo vel, pretium bibendum nisl. Cras blandit quam a enim ultrices, eu convallis enim posuere. Donec eleifend enim sed purus consectetur, vitae cursus lectus varius. Vivamus consectetur felis nec est venenatis posuere. Phasellus vitae aliquet erat. In laoreet lacinia mollis. Quisque iaculis nisl fermentum pharetra lobortis. Donec rhoncus dui sem, ac molestie leo tristique vel. Phasellus in nibh feugiat, fringilla lectus in, elementum magna. Etiam quis dui condimentum, tempus ex in, dapibus est. Cras ut congue augue. Donec ac enim ex. Ut id tristique risus, vel porttitor quam. Sed ultricies enim eu nibh porttitor, vel sodales enim feugiat. Fusce volutpat venenatis magna ac ultrices. Curabitur eget urna ut nulla mattis convallis non eu diam.</p>
+              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
       </div>
 
     <hr id='testing'>
 
       <div style="text-align:center;">
               <h2>Testing</h2>
-              <p style="text-align: left;padding: 0px 30px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum lorem nulla, consectetur at leo vel, pretium bibendum nisl. Cras blandit quam a enim ultrices, eu convallis enim posuere. Donec eleifend enim sed purus consectetur, vitae cursus lectus varius. Vivamus consectetur felis nec est venenatis posuere. Phasellus vitae aliquet erat. In laoreet lacinia mollis. Quisque iaculis nisl fermentum pharetra lobortis. Donec rhoncus dui sem, ac molestie leo tristique vel. Phasellus in nibh feugiat, fringilla lectus in, elementum magna. Etiam quis dui condimentum, tempus ex in, dapibus est. Cras ut congue augue. Donec ac enim ex. Ut id tristique risus, vel porttitor quam. Sed ultricies enim eu nibh porttitor, vel sodales enim feugiat. Fusce volutpat venenatis magna ac ultrices. Curabitur eget urna ut nulla mattis convallis non eu diam.</p>
+              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
       </div>
 
     <hr id='result'>
 
       <div style="text-align:center;">
               <h2>Result</h2>
-              <p style="text-align: left;padding: 0px 30px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum lorem nulla, consectetur at leo vel, pretium bibendum nisl. Cras blandit quam a enim ultrices, eu convallis enim posuere. Donec eleifend enim sed purus consectetur, vitae cursus lectus varius. Vivamus consectetur felis nec est venenatis posuere. Phasellus vitae aliquet erat. In laoreet lacinia mollis. Quisque iaculis nisl fermentum pharetra lobortis. Donec rhoncus dui sem, ac molestie leo tristique vel. Phasellus in nibh feugiat, fringilla lectus in, elementum magna. Etiam quis dui condimentum, tempus ex in, dapibus est. Cras ut congue augue. Donec ac enim ex. Ut id tristique risus, vel porttitor quam. Sed ultricies enim eu nibh porttitor, vel sodales enim feugiat. Fusce volutpat venenatis magna ac ultrices. Curabitur eget urna ut nulla mattis convallis non eu diam.</p>
+              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
       </div>
 
     <hr>
