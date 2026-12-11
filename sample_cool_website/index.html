@@ -152,6 +152,17 @@
 
       <div style="text-align:center;">
               <h2>Testing</h2>
+        
+              <h3>Audio</h3>
+              <p style="text-align: left;padding: 0px 30px;">We first tested splitting by running Demucs on all five songs and listening to each part to confirm it contained usable vocal, bass, drum, and other content. We next tested playback by playing all four parts of a single song together and comparing the result to the original recording, then added the remaining songs one at a time from easiest to hardest. We tested karaoke mode by toggling it during playback, confirming the vocals disappear and return without interrupting the song or the vocal LED bars. We tested pause and resume at several points in each song and checked that the lyrics stayed aligned afterward. The audio jack conflict with the LED library was found during testing, and switching to the Bluetooth speaker fixed it.</p>
+        
+              <h3>LED</h3>
+              <p style="text-align: left;padding: 0px 30px;">We first wired the panel using Table 1 and tested it by running the library examples before involving audio. Then we ran the real FFT on a song and checked that behavior matched what we heard: the bass block responding most in the lowest buckets, the drums block flashing on hits, and the vocal block following the singing. We tested with at least two different songs to confirm the bars respond sensibly across different audio.</p>
+        
+              <h3>Lyrics</h3>
+              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
+        
+              <h3>Buttons</h3>
               <p style="text-align: left;padding: 0px 30px;">Lorem</p>
       </div>
 
