@@ -107,7 +107,7 @@
               <p style="text-align: left;padding: 0px 30px;">Our first speaker was a wired speaker on the Pi's audio jack. The LED matrix library requires the Pi's onboard audio to be disabled, which made simultaneous audio and lights impossible. We switched to a Bluetooth speaker, which removed the conflict.</p>
         
               <h3>LED</h3>
-              <p style="text-align: left;padding: 0px 30px;">We used a 32x32 RGB LED matrix panel wired directly to the Pi GPIO pins according to Table 1. The panel's wiring matches the library's "adafruit-hat" pin mapping, so we configured the library with that mapping. Since the panel has 32 rows, it needs all four row-select lines (A to D). Line D is on GPIO 20 and must be connected, otherwise half the panel would not light correctly. Because the matrix uses GPIOs that overlap with the PiTFT's built-in buttons, we moved song control to four external buttons on a breadboard. We also set gpio_slowdown to 4 so the fast Pi 4 does not write to the panel too quickly, and set drop_privileges to False.</p>
+              <p style="text-align: left;padding: 0px 30px;">We used a 32x32 RGB LED matrix panel wired directly to the Pi GPIO pins according to Table 1 (The full wiring diagram is in the Drawings section). The panel's wiring matches the library's "adafruit-hat" pin mapping, so we configured the library with that mapping. Since the panel has 32 rows, it needs all four row-select lines (A to D). Line D is on GPIO 20 and must be connected, otherwise half the panel would not light correctly. Because the matrix uses GPIOs that overlap with the PiTFT's built-in buttons, we moved song control to four external buttons on a breadboard. We also set gpio_slowdown to 4 so the fast Pi 4 does not write to the panel too quickly, and set drop_privileges to False.</p>
               <table class="table table-bordered" style="width:60%; margin: 0 auto;">
                 <caption>Table 1: Raspberry Pi to LED matrix wiring</caption>
                 <thead>
@@ -145,7 +145,16 @@
 
       <div style="text-align:center;">
               <h2>Drawings</h2>
-              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
+              <p style="text-align: left;padding: 0px 30px;">
+                Figure 1 shows the full system wiring. The LED matrix connects to the Pi
+                through the GPIO lines listed in Table 1, the four buttons connect to
+                GPIO 2, 3, 18, and 19, and the matrix is powered by its own 6V
+                supply. The PiTFT uses the Pi's display pins. Diagram made with Cirkit Designer.
+              </p>
+              <img class="img-responsive center-block" src="pics/karaoke.png"
+                     alt="Wiring diagram showing the Raspberry Pi connected to the LED matrix, PiTFT, four buttons, and a 6V power supply"
+                     style="max-width:90%;">
+              <h4>Figure 1: System wiring diagram</h4>
       </div>
 
     <hr id='testing'>
