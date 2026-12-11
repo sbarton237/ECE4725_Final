@@ -67,7 +67,7 @@
 
       <hr>
       <div class="center-block">
-          <iframe width="640" height="360" src="https://www.youtube.com/watch?v=et91Gea6CPk" frameborder="0" allowfullscreen></iframe>
+          <iframe width="640" height="360" src="https://www.youtube.com/embed/et91Gea6CPk" frameborder="0" allowfullscreen></iframe>
           <h4 style="text-align:center;">Demonstration Video</h4>
       </div>
 
@@ -130,8 +130,8 @@
                   <tr><td>GND</td><td>4, 8, 16</td><td>Ground</td></tr>
                 </tbody>
               </table>
-              <p style="text-align: left;padding: 0px 30px;">The panel is divided into four blocks of 8 columns, one per part: bass (blue), drums (red), vocals (purple), and other (green). Each block holds six one-pixel-wide bars, one per frequency bucket, with a one-pixel margin on each side so neighboring blocks are visually separated. The six buckets are 0 to 200 Hz, 200 to 400, 400 to 600, 600 to 800, 800 to 1000, and above 1000 Hz. A bar grows upward from the bottom row, and a taller bar means a louder sound in that bucket.</p>
-              <p style="text-align: left;padding: 0px 30px;">For each part, every frame we take a window of 2048 samples from the left channel starting at the current song position, then compute a real FFT of that window. The magnitudes are scaled to a 0 to 1 range (relative to full-scale 16-bit audio) so that 0 dB corresponds to clipping. For each frequency bucket we take the largest magnitude among the FFT bins in that range, convert it to decibels, and map it to a height. The mapping is 2 dB per pixel over a 60 dB range, clamped to a maximum of 30 pixels. Quieter than -60 dB shows nothing. Near the very end of a song, when fewer than 2048 samples remain, the bars are set to zero.</p>
+              <p style="text-align: left;padding: 0px 30px;">The panel is divided into four blocks of 8 columns, one per part, from left to right: vocals (purple), drums (red), bass (blue), and other (green). Each block holds six one-pixel-wide bars, one per frequency bucket, with the lowest bucket on the left. The first and last column of each block stay dark, so neighboring blocks are separated by a two-pixel gap. The six buckets are 0 to 200 Hz, 200 to 400, 400 to 600, 600 to 800, 800 to 1000, and above 1000 Hz. A bar grows upward from the bottom row, with the top of the panel at 0 dB and the bottom at -60 dB, so a taller bar means a louder sound in that bucket.</p>
+              <p style="text-align: left;padding: 0px 30px;">For each part, every frame we take a window of 2048 samples from the left channel starting at the current song position, then compute a real FFT of that window. The magnitudes are scaled to a 0 to 1 range (relative to full-scale 16-bit audio) so that 0 dB corresponds to clipping. For each frequency bucket we take the largest magnitude among the FFT bins in that range, convert it to decibels, and map it to a height. The mapping is 2 dB per pixel over a 60 dB range, clamped to a maximum of 30 pixels. Near the very end of a song, when fewer than 2048 samples remain, the bars are set to zero. Because each bar uses only the loudest bin in its bucket, and anything below -60 dB is not drawn, a bucket without a strong component stays dark. In practice only the buckets holding the strongest content light up at any moment, so each block shows one or two bars rather than all. </p>
               <p style="text-align: left;padding: 0px 30px;">Bars are drawn with the rgbmatrix library into an off-screen frame canvas, which is then swapped onto the display on vertical sync. This double buffering avoids flicker. The draw function runs once per iteration of the main loop (at most 60 times per second), and the matrix is cleared when the user returns to song selection or quits.</p>
         
               <h3>Lyrics</h3>
@@ -155,6 +155,19 @@
                      alt="Wiring diagram showing the Raspberry Pi connected to the LED matrix, PiTFT, four buttons, and a 6V power supply"
                      style="max-width:90%;">
               <h4>Figure 1: System wiring diagram</h4>
+
+            <p style="text-align: left;padding: 0px 30px;">
+              Figure 2 shows how the 32x32 matrix is divided. Each part gets an 8-column
+              block of six bars.The top of the panel is 0 dB and the bottom is -60 dB. Bars are lit only when
+              their bucket is above -60 dB, so at any moment most bar slots stay dark and
+              only the buckets with the strongest content light up. The frame shown is an
+              example.
+            </p>
+            <img class="img-responsive center-block" src="pics/led.png"
+                 alt="Layout of the 32x32 LED matrix with four blocks of six frequency bars for vocals, drums, bass, and other, showing an example frame where only a few bars are lit"
+                 style="max-width:70%;">
+            <h4>Figure 2: LED matrix layout with an example frame</h4>
+        
       </div>
 
     <hr id='testing'>
@@ -166,7 +179,7 @@
               <p style="text-align: left;padding: 0px 30px;">We first tested splitting by running Demucs on all five songs and listening to each part to confirm it contained usable vocal, bass, drum, and other content. We next tested playback by playing all four parts of a single song together and comparing the result to the original recording, then added the remaining songs one at a time from easiest to hardest. We tested karaoke mode by toggling it during playback, confirming the vocals disappear and return without interrupting the song or the vocal LED bars. We tested pause and resume at several points in each song and checked that the lyrics stayed aligned afterward. The audio jack conflict with the LED library was found during testing, and switching to the Bluetooth speaker fixed it.</p>
         
               <h3>LED</h3>
-              <p style="text-align: left;padding: 0px 30px;">We first wired the panel using Table 1 and tested it by running the library examples before involving audio. Then we ran the real FFT on a song and checked that behavior matched what we heard: the bass block responding most in the lowest buckets, the drums block flashing on hits, and the vocal block following the singing. We tested with at least two different songs to confirm the bars respond sensibly across different audio.</p>
+              <p style="text-align: left;padding: 0px 30px;">We first wired the panel using Table 1 and tested it by running the library examples before involving audio. Then we ran the real FFT on a song and checked that behavior matched what we heard: the bass block responding to the bass line, the drums block flashing on hits, and the vocal block following the singing. We tested with at least two different songs to confirm the bars respond sensibly across different audio. Only the buckets containing the strongest frequency content lit up at any moment, and the buckets in between stayed dark. This is because each bar uses the loudest FFT bin in its bucket and anything below -60 dB is not drawn. </p>
         
               <h3>Lyrics</h3>
               <p style="text-align: left;padding: 0px 30px;">Lorem</p>
@@ -210,7 +223,7 @@
           <ul>
               <li>Raspberry Pi 4 - $35.00</li>
               <li>Capacitive PiTFT - $45.00</li>
-              <li>32x32 RGB LED Matrix Panel - $40.00</li></a>
+              <li>32x32 RGB LED Matrix Panel - $40.00</li>
               <li>Buttons and Jumper Wires - Provided in lab</li>
           </ul>
           <h3>Total: $120.00</h3>
