@@ -145,8 +145,28 @@
 
       <div style="text-align:center;">
               <h2>Drawings</h2>
+
               <p style="text-align: left;padding: 0px 30px;">
-                Figure 1 shows the full system wiring. The LED matrix connects to the Pi
+                Figure 1 is a block diagram showing what changes in the system when our buttons are pressed. There's different 
+                responses to each button (except quit) depending on whether a song is playing or not. This diagram shows the changes
+                in variables. The main loop actions all depend on these variables to decide what to show on the PiTFT, the audio is 
+                all controlled by setting volume and whether the mix is paused or not inside the callbacks. Made with Whimsical.
+              </p>
+              <img class="img-responsive center-block" src="pics/block.png"
+                     alt="Block diagram showing what occurs when each button is pressed, both for if a song is playing or if song is not currently playing"
+                     style="max-width:90%;">
+              <h4>Figure 1: Block diagram of button responses</h4>
+
+              <p style="text-align: left;padding: 0px 30px;">
+                Figure 2 shows the assignments of each GPIO, whether it is for a button, the LED Display, or the PiTFT. 
+              </p>
+              <img class="img-responsive center-block" src="pics/gpios.png"
+                     alt="Pinout diagram showing the pin number, gpio number, and assignment (if it exists) for each GPIO."
+                     style="max-width:90%;">
+              <h4>Figure 2: GPIO pinout diagram</h4>
+
+              <p style="text-align: left;padding: 0px 30px;">
+                Figure 3 shows the full system wiring. The LED matrix connects to the Pi
                 through the GPIO lines listed in Table 1, the four buttons connect to
                 GPIO 2, 3, 18, and 19, and the matrix is powered by its own 6V
                 supply. The PiTFT uses the Pi's display pins. Diagram made with Cirkit Designer.
@@ -154,10 +174,10 @@
               <img class="img-responsive center-block" src="pics/karaoke.png"
                      alt="Wiring diagram showing the Raspberry Pi connected to the LED matrix, PiTFT, four buttons, and a 6V power supply"
                      style="max-width:90%;">
-              <h4>Figure 1: System wiring diagram</h4>
+              <h4>Figure 3: System wiring diagram</h4>
 
             <p style="text-align: left;padding: 0px 30px;">
-              Figure 2 shows how the 32x32 matrix is divided. Each part gets an 8-column
+              Figure 4 shows how the 32x32 matrix is divided. Each part gets an 8-column
               block of six bars.The top of the panel is 0 dB and the bottom is -60 dB. Bars are lit only when
               their bucket is above -60 dB, so at any moment most bar slots stay dark and
               only the buckets with the strongest content light up. The frame shown is an
@@ -166,7 +186,7 @@
             <img class="img-responsive center-block" src="pics/led.png"
                  alt="Layout of the 32x32 LED matrix with four blocks of six frequency bars for vocals, drums, bass, and other, showing an example frame where only a few bars are lit"
                  style="max-width:70%;">
-            <h4>Figure 2: LED matrix layout with an example frame</h4>
+            <h4>Figure 4: LED matrix layout with an example frame</h4>
         
       </div>
 
