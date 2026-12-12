@@ -75,7 +75,15 @@
 
       <div style="text-align:center;">
               <h2>Introduction</h2>
-              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
+              <p style="text-align: left;padding: 0px 30px;">This project is a small
+                karaoke machine that holds 5 different songs. Users can choose which
+                song they want to play, and then choose to just listen to it or put it
+                in karaoke mode, where the vocals will be muted and you'll just here
+                the instrumentals. Beyond displaying the lyrics of each song (including
+                highlighting the current word), our project also uses an LED display
+                to show approximate frequencies and volumes of the vocals, base, drums,
+                and other (which is everything else).
+              </p>
       </div>
 
     <hr id='obj'>
@@ -135,7 +143,7 @@
               <p style="text-align: left;padding: 0px 30px;">Bars are drawn with the rgbmatrix library into an off-screen frame canvas, which is then swapped onto the display on vertical sync. This double buffering avoids flicker. The draw function runs once per iteration of the main loop (at most 60 times per second), and the matrix is cleared when the user returns to song selection or quits.</p>
         
               <h3>Lyrics</h3>
-              <p style="text-align: left;padding: 0px 30px;">Lorem</p>
+              <p style="text-align: left;padding: 0px 30px;">The first step for displaying the lyrics was to create a JSON to hold information about what needed to be displayed. The structure I decided on was to have it organized by line, which would have a start time, end time, and lyrics. Lyrics held all the words, and each word also had a start and end time so we'd know what to display. Manually finding the start and end time seemed like an impossible task, especially since we have everything in milliseconds to feel more accurate. As a starting point, I used <a href="https://github.com/openai/whisper">whisper</a>, which is an AI transcription tool. This thing isn't very accurate, but it had a good idea of when a sound started and started. We used a python script to transform its output JSON into the format we decided on, then we went through the output with the actual lyrics. We adjusted the words they got wrong, split words they combined, and combined words they split.</p>
         
               <h3>Buttons</h3>
               <p style="text-align: left;padding: 0px 30px;">Lorem</p>
@@ -156,7 +164,7 @@
                      alt="Block diagram showing what occurs when each button is pressed, both for if a song is playing or if song is not currently playing"
                      style="max-width:90%;">
               <h4>Figure 1: Block diagram of button responses</h4>
-
+              <br>
               <p style="text-align: left;padding: 0px 30px;">
                 Figure 2 shows the assignments of each GPIO, whether it is for a button, the LED Display, or the PiTFT. 
               </p>
@@ -164,7 +172,7 @@
                      alt="Pinout diagram showing the pin number, gpio number, and assignment (if it exists) for each GPIO."
                      style="max-width:90%;">
               <h4>Figure 2: GPIO pinout diagram</h4>
-
+              <br>
               <p style="text-align: left;padding: 0px 30px;">
                 Figure 3 shows the full system wiring. The LED matrix connects to the Pi
                 through the GPIO lines listed in Table 1, the four buttons connect to
@@ -175,7 +183,7 @@
                      alt="Wiring diagram showing the Raspberry Pi connected to the LED matrix, PiTFT, four buttons, and a 6V power supply"
                      style="max-width:90%;">
               <h4>Figure 3: System wiring diagram</h4>
-
+              <br>
             <p style="text-align: left;padding: 0px 30px;">
               Figure 4 shows how the 32x32 matrix is divided. Each part gets an 8-column
               block of six bars.The top of the panel is 0 dB and the bottom is -60 dB. Bars are lit only when
