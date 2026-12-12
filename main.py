@@ -55,9 +55,8 @@ with open(dir + songs.get(3) + "/lyrics.json") as f:
 with open(dir + songs.get(4) + "/lyrics.json") as f:
     lyrics4 = json.load(f)
 
-def make_lines(lyrics, font, screen_width, y_pos):
+def make_lines(lyrics, font, screen_width):
     done_lines = []
-    space_width = font.size(" ")[0]
 
     for line in lyrics:
         words_data = []
@@ -70,9 +69,6 @@ def make_lines(lyrics, font, screen_width, y_pos):
             width = inactive.get_width()
             words_data.append({"start": w["start"], "end": w["end"], "inactive": inactive, "active": active, "width": width})
             total_line_width += width
-
-        if total_line_width > screen_width:
-            pass
 
         current_x = 10
         current_y = 80
@@ -88,11 +84,11 @@ def make_lines(lyrics, font, screen_width, y_pos):
 		
     return done_lines
 
-lines0 = make_lines(lyrics0, font, 320, 105)
-lines1 = make_lines(lyrics1, font, 320, 105)
-lines2 = make_lines(lyrics2, font, 320, 105)
-lines3 = make_lines(lyrics3, font, 320, 105)
-lines4 = make_lines(lyrics4, font, 320, 105)
+lines0 = make_lines(lyrics0, font, 320)
+lines1 = make_lines(lyrics1, font, 320)
+lines2 = make_lines(lyrics2, font, 320)
+lines3 = make_lines(lyrics3, font, 320)
+lines4 = make_lines(lyrics4, font, 320)
 
 lines_dict = {0: lines0, 1: lines1, 2: lines2, 3: lines3, 4: lines4}
 
